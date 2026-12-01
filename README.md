@@ -1,7 +1,7 @@
 # Daily Papers
 The project automatically fetches the latest papers from arXiv.
 
-Last update: 2026-11-13
+Last update: 2026-12-01
 
 Displaying the latest papers from categories: math.NT, math.RT
 
@@ -9,1114 +9,1117 @@ Displaying the latest papers from categories: math.NT, math.RT
 
 ---
 
-### \[<a href='https://arxiv.org/abs/2611.14517v1'>2611.14517</a>\]&nbsp; **The closure of the nonreal roots of bounded-height polynomials is connected exactly at pronic heights**
+### \[<a href='https://arxiv.org/abs/2611.41684v1'>2611.41684</a>\]&nbsp; **Auslander-Reiten translation and the representation dimension of tame algebras**
 
 
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Bernat Espigule &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.CV &nbsp;&nbsp;|&nbsp;&nbsp; 
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Liang Chen, Zhenxian Chen, Yongyi Wen, Weiheng Xia &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
 
 
-> **Comment:** 45 pages, 8 figures, with a 35-page supplement (80 pages in all). Computational companion: Zenodo, doi:10.5281/zenodo.24117729
+> **Comment:** 30 pages
 
-<details><summary>Abstract</summary><p>Let C_h be the closure of the nonreal roots of integer polynomials with coefficients of modulus at most h. With the nonzero real roots included, the closure is connected at every height; without them, connectedness becomes arithmetic. We prove that C_h is connected exactly when h=q(q-1) is a pronic number 2, 6, 12, 20, ..., and has at least five components otherwise. At height two this confirms a twenty-year-old numerical observation of Shmerkin and Solomyak on double zeros of power series: apart from 1/2 they form the interval $[1/ρ,1)=C_2\cap(0,1)$, with $ρ$ the tribonacci constant. Disconnection is almost always infinite. For (p-1)^2<h<=p^2-3, $h\neq p(p-1)$, infinitely many components with nonempty interior accumulate at $\pm p$ and $\pm 1/p$, and when h<p(p-1) these four points are themselves components. Next to each square q^2>=16, at least two of the three heights q^2-2, q^2-1, q^2 have infinitely many components accumulating at a common point of (1/(q+1),1/q). Explicit series give infinitely many components at every nonpronic height below 167 other than 1, 3, 4, 9, 25, 63 and 81, and in general at most sqrt(X)+1 nonpronic heights h<=X can have finitely many components, although C_h is a Peano compactum at every height. The proofs compare values and derivatives of all admissible power series near a real double zero; the comparison sets are open and closed in the whole core, so components separated near the axis cannot reconnect elsewhere. On the real axis, the double zeros at heights 1, 3, 4, 7 form sets with infinitely many components; at height one this proves a conjecture of Shmerkin and Solomyak and one of Solomyak on the connectedness locus for pairs of affine maps.</p></details>
+<details><summary>Abstract</summary><p>We prove that a finite-dimensional algebra is tame if and only if, in each dimension, Auslander--Reiten translation fixes all but finitely many isomorphism classes of indecomposable modules. This also proves Crawley-Boevey's conjecture that homogeneous tubes characterize tame representation type. We also prove that every tame algebra has representation dimension at most three. Consequently, tame algebras satisfy the Auslander--Reiten conjecture and the finitistic dimension conjecture.</p></details>
 
 ---
 
-### \[<a href='https://arxiv.org/abs/2611.14507v1'>2611.14507</a>\]&nbsp; **Local Rigidity of Bergman Logarithmic Flatness on Compact Hermitian Symmetric Spaces**
+### \[<a href='https://arxiv.org/abs/2611.41633v1'>2611.41633</a>\]&nbsp; **The Kodaira dimension of modular varieties of tube type**
 
 
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Zhiqin Lu, Yuang Shi &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.DG &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 45 pages. Comments are welcome!
-
-<details><summary>Abstract</summary><p>We prove the local rigidity of Bergman logarithmic flatness near the standard metrics associated with fixed invariant positive polarizations on compact Hermitian symmetric spaces. Every sufficiently small smooth deformation preserving Bergman logarithmic flatness is induced by a holomorphic automorphism and a constant rescaling. This establishes a Bergman analogue of the local rigidity results for Szegő logarithmic flatness obtained by Lu--Tian (Duke Math. J., 2004) and, more recently, Loi--Palmieri--Zuddas (2026).</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.14502v1'>2611.14502</a>\]&nbsp; **Zeros of Katz's p-adic Eisenstein series E2**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Abdellah Sebbar, Khalil Besrour &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>For every prime $p\geq5$, the zeros of Katz's $p$-adic Eisenstein series $E_2$ on elliptic curves with good ordinary reduction have exactly $\lfloor p/12\rfloor+1$ distinct $j$-invariants. We prove that all these invariants lie in finite unramified extensions of $\mathbf{Q}_p$. Their reductions are given by a classical formula involving the supersingular polynomial, and each nonelliptic residue class contains a unique simple zero. For the Legendre family, hypergeometric congruences determine the polynomial of the lifted invariants modulo every power of $p$. We also study isogenies between the zeros. Each $p$-power isogeny class contains at most one zero $j$-invariant, and any two distinct isogenous zero invariants are algebraic over $\mathbf{Q}$. At a fixed cyclic degree, the nonelliptic isogenies give points in a finite divisor over $\mathbf{Q}$ on the corresponding modular curve. Its degree bounds their number and their fields of definition, and excludes several small degrees. The only zeros with complex multiplication have $j=0$ or $1728$. Whether a non-CM zero can have an algebraic $j$-invariant remains open.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.14486v1'>2611.14486</a>\]&nbsp; **The distribution of small gaps between zeros of the Riemann zeta function**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Youness Lamzouri &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 11 pages
-
-<details><summary>Abstract</summary><p>Let $0<γ_1\leq γ_2\leq \cdots$ be the ordinates of the non-trivial zeros $ρ_n$ of the Riemann zeta function in the upper half-plane, counted with multiplicity. Selberg proved unconditionally that there exists $λ_0<1$ such that a positive proportion of the zeros $ρ_n$ satisfy $γ_{n+1}-γ_n\leq 2πλ_0/\log γ_n$. Simonič, Trudgian and Turnage-Butterbaugh were the first to obtain an explicit value in Selberg's theorem, showing that $λ_0=1- 10^{-3\cdot 10^{13}}$ is admissible. This was considerably improved by Zhao who showed that $λ_0= 1-2.36\cdot 10^{-6}$ is admissible. In this paper, we use a different approach, based on an unconditional variant of Montgomery's pair correlation method, to obtain a substantial improvement of these results, showing unconditionally that $λ_0=0.7892<4/5$ is admissible.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.14481v1'>2611.14481</a>\]&nbsp; **Divisor Folding and Finite-Group Trace Obstructions**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Abhishek Shankar &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>For a symmetric integer frequency set of size $n$ with Fourier floor $K$, we study a positive trace weighted by the reciprocal of the regularized Fourier multiplier. If restriction to frequencies divisible by $p$ leaves $n/p+O(K^2)$ frequencies, then for $n\ge K^4$ and $p\ll n/K^3$ the original trace differs by $O(n)$ from $p$ times the core trace at the inherited regularization. The transfer reaches cores of size $\asymp K^3$ and preserves vanishing triple density with diverging normalized triple count. We construct exactly regular finite abelian spectra at these scales for which the linear core trace bound fails by a power. The examples use unions of classical semiprimitive cyclotomic classes and also give obstructions in both reflection parities in odd characteristic. Finally, we bound the overlap of lifts of a core by its smallest positive Fourier height and the symmetry of the lifts. These bounds exclude balanced lifts of the binary examples in a range of cyclic extensions and quantify the asymmetry required in odd prime split extensions.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.14468v1'>2611.14468</a>\]&nbsp; **Bayesian inverse problems and epidemic-threshold uncertainty for a heterogeneous SIS reaction-diffusion model**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Duc-Lam Duong &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.AP &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>We study Bayesian inference of persistence from early observations of a heterogeneous susceptible--infected--susceptible (SIS) reaction--diffusion model with standard incidence. We show that the leading prevalence dynamics depend on the unknown coefficients only through the difference between the transmission and recovery rates and the infected diffusivity. The same pair determines the principal eigenvalue whose sign governs persistence, so early prevalence can inform the threshold even when the individual rates remain uncertain. We prove global weak well-posedness and quantitative parameter stability for the SIS system and use the resulting observation-map estimates to establish Bayesian well-posedness. For an initial infection of size $\varepsilon$, we derive a uniform second-order expansion that describes how the separate rates enter prevalence. Incidence depends explicitly on transmission at leading order. When the noise standard deviation is proportional to $\varepsilon$, we prove $O(\varepsilon)$ convergence in Hellinger distance of the nonlinear posteriors to their low-prevalence limits for both prevalence alone and joint prevalence and incidence data. We bound the principal eigenvalue using the growth rate of the infected $L^2$ norm between two times. This rate gives a lower bound for the full nonlinear system, and the upper bound separates spatial transients from nonlinear saturation. Uniform spectral estimates and bounds on infection size and measurement error give sufficient conditions for persistence and extinction. We also bound the error in posterior persistence probabilities under forward and eigenvalue approximation, accounting for posterior mass near the threshold. Numerical examples illustrate threshold inference and the predicted \(O(\varepsilon)\) convergence of the nonlinear posteriors to their low-prevalence limits in Hellinger distance.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.14464v1'>2611.14464</a>\]&nbsp; **Progression-free sets in class $2$ and arbitrary finite groups**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Luca Sabatini &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.GR &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 14 pages, comments are welcome
-
-<details><summary>Abstract</summary><p>We study progression-free sets in arbitrary finite groups. We transfer sharp upper bounds from abelian groups to nilpotent groups of class $2$, and from nilpotent groups to arbitrary groups. Combining a recent result of Raghavan with the author's theorem on large subgroups of class $2$ gives $$ r_3(G) \, \leq \, C \, |G|\exp\left( -c\frac{(\log|G|)^{1/6}}{(\log\log|G|)^{1/3}}\right) $$ for every finite group as $|G|\to\infty$. This improves the estimates obtained by using the abelian subgroup supplied by Pyber's theorem.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2609.13570v2'>2609.13570</a>\]&nbsp; **Cutoff for q-deformed classical card shuffles in the type A Iwahori--Hecke algebra**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Samira Arfaee, Bryan Wong &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.PR &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 38 pages
-
-<details><summary>Abstract</summary><p>We study the mixing behavior of three q-deformed card shuffles on $\mathcal{H}_q(S_n)$: the short systematic scan introduced in \cite{DiaconisRam2000}, the $q$--deformed random--to--random shuffle introduced in \cite{AxelrodFreedBraunerChiangComminsLang2024}, and the $q$--deformed $k$--star transposition shuffle, whose $q=1$ counterpart was studied in \cite{ArfaeeNestoridi}. The first two chains were diagonalized in \cite{DiaconisRam2000} and \cite{AxelrodFreedBraunerChiangComminsLang2024}, respectively. Here, we diagonalize the $q$--deformed $k$--star transposition shuffle and use the spectra of the three chains to study their mixing behavior. For fixed $q>1$, we prove that all three exhibit total variation and $\ell^2$ cutoff. For the short systematic scan, these improve both the upper and lower bounds of Diaconis and Ram \cite{DiaconisRam2000}.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.14378v1'>2611.14378</a>\]&nbsp; **Parabolic semiinfinite sheaves on affine flag varieties**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Simon Riche, Quan Situ &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 53 pages
-
-<details><summary>Abstract</summary><p>We study sheaves on affine flag varieties of reductive algebraic groups in parabolic semiinfinite settings, generalizing some constructions and results from the work of Gaitsgory and of Achar, Dhillon, and the first author (for the case of the Borel subgroup) and of Dhillon and Lysenko (for characteristic-$0$ coefficients and a particular case of parabolic semiinfinite condition). In particular we define perverse t-structures and Raskin equivalences in this context, and study an analogue of the Gaitsgory sheaf. In future work, these $\infty$-categories will be related to representation-theoretic $\infty$-categories associated with the Langlands dual group.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.14337v1'>2611.14337</a>\]&nbsp; **Ramification of torsion packets on curves with good-reduction Jacobians**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Arata Minamide &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.AG &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>Let $p\ge5$ be a prime number, $k$ an algebraically closed field of characteristic $p$. Write $R=W(k)$ for the ring of Witt vectors over $k$, and $K$ for the field of fractions of $R$. Let $X$ be a smooth, proper, geometrically connected curve over $K$ of genus greater than one. Write $J$ for the Jacobian variety of $X$. Fix an algebraic closure $\overline{K}$ of $K$. In the present paper, we prove that if $J$ has good reduction over $R$, then every point $x\in X(\overline{K})$ such that $[σx-x]$ is torsion for each $σ\in \mathrm{Gal}(\overline{K}/K)$ is $K$-rational.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.14316v1'>2611.14316</a>\]&nbsp; **Reconstructing Numerical Semigroups from Circulant Spectral Dimensions**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Juan Diego Velez Caicedo, Carlos A. Cadavid &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.CO &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 18 pages; contains effective stable-range bounds, exact examples, and a finite-rank algorithm
-
-<details><summary>Abstract</summary><p>The polynomial algebra generated by the spectral moments of a family of circulant graphs consists of all eventually polynomial sequences in the graph order; as an unfiltered algebra, it therefore carries little information about the jumps. We show that its natural power-sum weight filtration retains substantially finer arithmetic data. For a finite jump set $S$ with $\gcd(S)=1$ and $M=\max S$, the relevant invariant is the numerical semigroup $Σ_S=\langle M,M-s,M+s:s\in S\rangle$, which arises from the lengths of closed walks winding around the cycle. We prove that the eventual global filtered dimension is $MD+\lfloor D/2\rfloor+1-M(M+1)-g(Σ_S)$. Restricting graph orders to $n\equiv a\pmod q$, for $q\mid M$, replaces the genus term by the number of gaps of $Σ_S$ in the class $-a\pmod q$; the class $a=0$ gives the genus of the quotient semigroup $Σ_S/q$. These formulas yield an inverse reconstruction theorem: the unrestricted dimensions determine $M$, and the dimensions in all classes modulo $M$ at one common stable degree determine the Apéry set and hence $Σ_S$. We give effective thresholds, exact examples, and a finite-rank algorithm valid in every degree. Reconstruction of the semigroup need not identify the original jump set.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2412.06351v2'>2412.06351</a>\]&nbsp; **Class number of real quadratic fields of explicit discriminant**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Riccardo Bernardini &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 13 pages
-
-<details><summary>Abstract</summary><p>In this paper, we study the class numbers of a family of real quadratic fields $\mathbb{Q}(\sqrt{D})$ whose discriminants possess a specific exponential structure. More precisely, the discriminant $D$ is given by $(b(4bs+1)^k+s)^2 + (4bs+1)^k$, where $b$, $s$ and $k$ are positive integers, and $D$ is assumed to be square-free. This non-Richaud-Degert family is characterized by a predictable continued fraction expansion for $\sqrt{D}$, which allows for an explicit expression of its fundamental unit. When the parameters $b$ and $s$ are fixed, the corresponding regulators grow asymptotically like $(\log D)^2$. By analyzing the associated partial twisted zeta functions at $z=0$ and applying algebraic methods inspired by the strategies of Biró, we derive explicit criteria under which the class number $h(D)$ is strictly greater than $1$. Our work contributes to the long-standing mathematical tradition that aims to solve the "class number one problem" for explicit families of real quadratic fields.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.14303v1'>2611.14303</a>\]&nbsp; **Whittaker supermodules for the Takiff superalgebra \mathfrak{osp}(1|2)**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Wei Wang, Yongjie Wang, Chuchao Xu &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 28 pages
-
-<details><summary>Abstract</summary><p>In this article, we classify all simple Whittaker supermodules over the Takiff Lie superalgebra \(\mathfrak g=\mathfrak{osp}(1|2)\otimes\mathbb C[t]/(t^2)\), associated with Whittaker characters defined on the even part of its positive nilpotent subalgebra.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2610.41600v2'>2610.41600</a>\]&nbsp; **Joint universality of the Riemann zeta-function with arbitrary real shift parameters**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Łukasz Pańkowski &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>We prove joint universality of the Riemann zeta-function for shifts $ζ(s+id_jτ)$ with arbitrary nonzero real parameters $d_j$ whose absolute values are pairwise distinct, and show that these conditions are optimal. As a consequence, we establish generalized strong recurrence for every finite family of nonzero real parameters, meaning that the corresponding shifts of the Riemann zeta-function simultaneously approximate each other. The only cases for which generalized strong recurrence remains unproved are those involving both zero and nonzero shift parameters, for which it is equivalent to the Riemann hypothesis. Our proof combines Emsalem's generalization of the six exponentials theorem with a generalization of Pecherskii's rearrangement theorem that may be of independent interest.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.14290v1'>2611.14290</a>\]&nbsp; **Intermediate Growth and Rigidity in Primitive Circulant Spectral Algebras**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Juan D. Vélez, Carlos A. Cadavid &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.CO &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 13 pages, no figures
-
-<details><summary>Abstract</summary><p>At prime graph orders, the complete nontrivial and primitive Fourier spectra of a circulant coincide. We show that this agreement conceals a strong algebraic separation when the graph order varies. For any nonempty finite jump set $S$, let $A_S^{\mathrm{prim}}$ be the algebra of arithmetic functions obtained by evaluating symmetric power sums on the primitive spectrum, filtered by power-sum weight. Removing the common Euler-totient term gives a reduced, locally finite algebra $B_S$, and we prove a filtration-preserving isomorphism $A_S^{\mathrm{prim}}\cong B_S[T_2]$. Thus $A_S^{\mathrm{prim}}$ is non-Noetherian and has Krull dimension one. Its filtered dimensions satisfy $\exp(c_S\sqrt{D/\log D})\leq ρ_S^{\mathrm{prim}}(D) \leq\exp(C_S\sqrt D)$ for large $D$, and its associated-graded Hilbert series is nonrational. Despite agreement on every prime order, the primitive and full spectral evaluation algebras intersect only in $\mathbb{Q}$. More strongly, no nonconstant primitive spectral function is eventually quasirational on residue classes. We give an exact finite-matrix rank formula and determine the quotient obtained by restricting to integers with large prime factors.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2609.40207v2'>2609.40207</a>\]&nbsp; **Semi-stable models, local heights and quadratic Chabauty for $X_0(N)^*$**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Nikola Adžaga, Maarten Derickx, Timo Keller &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** upgraded a sufficient condition for existence of heights supported at p into a necessary and sufficient condition; fixed minor errors and added some figures
-
-<details><summary>Abstract</summary><p>Quadratic Chabauty computations for $X_0(N)^*$ are complicated by local height contributions at primes of bad reduction. For squarefree $N$, we explain a strategy for constructing a global $p$-adic height for which all the contributions at the primes of bad reduction vanish. As our first main result, we show that such a $p$-adic height exists for all squarefree levels $N>714$. In order to do this, we first give an explicit description of the minimal regular model of $X_0(N)^*$ at primes of bad reduction, and show this model is semi-stable. Each component of this model gives rise to a linear condition which ensures that the contribution at that component vanishes. Using embeddings of quadratic orders into quaternion algebras, we obtain an upper bound for the number of these conditions; when the genus of $X_0(N)^*$ is greater than one more than this bound, there is enough freedom to choose a suitable correspondence, simplifying quadratic Chabauty computations. As an application, we determine the rational points on several curves $X_0(N)^*$ for which this was not done before.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.14248v1'>2611.14248</a>\]&nbsp; **The zero-sum constant $\mathsf{s}_p^*$ and inverse problem**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Cong Lin &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.CO &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** The authors used a large language model during the preparation of this manuscript for assistance with mathematical exploration, checking arguments, organization and language editing. The authors are responsible for the mathematical statements, proofs, references and final text
-
-<details><summary>Abstract</summary><p>Let $p$ be an odd prime. We denote by $\mathsf{s}_{p}^{*}$ the smallest integer $l$ such that, out of any given $l$ integers coprime with $p$, one can select $p$ integers satisfying that the sum of the $p$ integers is a multiple of $p$, but not a multiple of $p^{2}$. It was conjectured that $\mathsf{s}_p^*=2p+1$. In this paper we prove this conjecture and solve the corresponding inverse problem. More precisely, we characterize all sequences of $2p$ integers coprime to $p$ in which every $p$-term subsequence with sum a multiple of $p$ also has sum a multiple of $p^2$.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.14226v1'>2611.14226</a>\]&nbsp; **Counting Rational Points on Cayley's Cubic Surface**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Xiaodong Zhao &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>We study rational points of bounded maximum-coordinate height on the split four-nodal Cayley cubic surface over \(\mathbb Q\), with its nine lines removed. Writing \(U\) for this open subset and \(N_U(B)\) for its counting function, we establish $$ N_U(B)\sim c_{\mathrm{Peyre}}B(\log B)^6. $$ The argument starts from the universal-torsor parametrization and combines two counting methods over complementary ranges of the auxiliary variables. The two-dimensional lattice count is controlled by averages of reciprocal shortest-vector lengths and character-moment bounds, while Poisson summation treats the complementary parameter range. The main contribution is the uniform control needed to combine these methods when the size parameters of the auxiliary variables vary independently: the estimates retain every coprimality condition, the original height weight, and the full set of auxiliary tuples contributing to the geometric error. Divisibility estimates without an additional power of the height parameter control the sieve tail and justify removing the sieve after taking the height limit. We track the derivative losses and boundary contributions throughout the summation, and identify the common continuous main term with Peyre's constant by computing the effective-cone volume and the real and finite local densities.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.14198v1'>2611.14198</a>\]&nbsp; **A Complete Classification of Maximal Hyperelliptic Curves Related to Chebyshev Polynomials**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Saeed Tafazolian, Jaap Top &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 11 pages
-
-<details><summary>Abstract</summary><p>Let $\varphi_d$ be the Chebyshev polynomial with $\varphi_d(t+t^{-1})=t^d+t^{-d}$, and let $H_d$ be the hyperelliptic curve $y^2=\varphi_d(x)$. We determine all pairs $(d,p)$, with $p\nmid2d$ prime, for which $H_d$ is maximal over some finite field of characteristic $p$, together with all such fields. For $p\equiv1\pmod4$ only partial results were known. In this case, for odd $d$ we show that the Jacobian of $H_d$ is supersingular if and only if $H_d$ is maximal over a finite extension of $\mathbb{F}_p$, and that this happens precisely when $d=\ell^n$ with $\ell\equiv1\pmod4$ prime and $p$ a generator of $(\mathbb{Z}/\ell^n\mathbb{Z})^\times$; we also compute the Frobenius polynomial. Necessity comes from the Shimura--Taniyama formula together with the non-vanishing of the value at $0$ of certain Dirichlet L-series and information about the action of Frobenius on $2$-torsion. The case of even $d$ and $p\equiv1\pmod 4$ follows from the odd case, by a short reduction.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2610.21622v2'>2610.21622</a>\]&nbsp; **Local Tate duality for syntomic cohomology in positive characteristic**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Christopher Lazda &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 39 pages, comments welcome!
-
-<details><summary>Abstract</summary><p>Let $k$ be a local field of characteristic $p>0$. We show that syntomic cohomology over $k$, with coefficients, and defined using Dodd's theory of $F$-gauges, satisfies local Tate duality. We also prove that syntomic cohomology over the ring of integers of $k$, again with coefficients, is Lagrangian with respect to the duality pairing. Finally, we show that, for $p>2$, these results recover Shatz's duality and Milne's orthogonality results for the cohomology of finite flat group schemes of $p$-power order over $k$.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.14167v1'>2611.14167</a>\]&nbsp; **The exponent $3/4$ for the exceptional sets of the equations $K/n=1/x+1/y+1/z$**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Dmytro Trybushnyi &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 36 pages, 1 figure. Lean 4 formalization: doi:10.5281/zenodo.24017156
-
-<details><summary>Abstract</summary><p>For $K\ge4$ let $E_K(N)$ be the number of integers $2\le n\le N$ for which $K/n=1/x+1/y+1/z$ has no solution in positive integers; $K=4$ is the Erdős-Straus equation. We prove that $E_K(N)\le N\exp(-c((\log N)^3/K)^{1/4})$ with absolute constants $c,B>0$, uniformly for $4\le K\le(\log N)^3/B$. This improves the exponent $2/3$ of Vaughan's bound of 1970. The bound is non-trivial for $K$ up to a constant times $(\log N)^3$, which is, up to a factor $(\log\log N)^{2+o(1)}$, the scale at which, by work of Pomerance and Weingartner, exceptional primes become common. The sieve is combinatorial: a truncated inclusion-exclusion over the classes of parametric solutions, whose second moment is the partition function of a two-copy polymer gas, bounded by a real form of the Kotecký-Preiss criterion. Averaging over the residue classes of the small primes gives the family its full mass, and summing each cluster in a random order bounds the cluster sums. Since a divisor of an exception is an exception, nothing about the small primes themselves is needed, and the sieve can use the classes of the whole family of parametric solutions, one triple per class. All constants are explicit, and the whole proof has been checked in the proof assistant Lean 4.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.14162v1'>2611.14162</a>\]&nbsp; **A complete classification of permutation binomials of the form $X^r(X^{2(q-1)}+a)$ over finite fields**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Zhichao Tang, Xiang Fan &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 26 pages
-
-<details><summary>Abstract</summary><p>Let $q$ be a prime power. We determine, for all positive integers $e$ and $r$, the coefficients $a\in\mathbb{F}_{q^e}$ for which $X^r(X^{2(q-1)}+a)$ permutes $\mathbb{F}_{q^e}$. For odd $q$ and $a\ne0$ there are no such permutations when $e\geqslant4$ is even. Over $\mathbb{F}_{q^2}$, with $r$ unrestricted, the permutation binomials are characterized by congruence and coprimality conditions on $r$ and equations of degree at most two for $(-a)^{(q+1)/2}$, together with one sporadic family over $\mathbb{F}_{11^2}$; this gives an explicit form of Hou's finiteness theorem for each fixed odd $r>3$. The remaining cases follow from the known classification for the exponent difference $q-1$. In the quadratic case, power sums whose binomial expansions are sparse by Lucas' theorem determine the exponent one $p$-adic digit at a time. In even degree at least four, an exponent congruence reduces the problem to the existence of a collision, which we obtain by counting norm ratios on the projective line. A power substitution extends the classification to $X^r(X^{d(q-1)}+a)$ whenever $\gcd\bigl(d,(q^e-1)/(q-1)\bigr)=2$.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.14161v1'>2611.14161</a>\]&nbsp; **Sun's conjecture on a certain ternary quadratic form**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Shilun Wang &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>We establish an asymptotic form of Sun's conjecture concerning representations by the ternary quadratic polynomial $$ P(x,y,z)=x(5x+1)+\dfrac{y(5y+1)}{2}+\dfrac{z(5z+1)}{2}. $$ More precisely, we prove that every sufficiently large integer is represented by $P$, with an effectively computable threshold. The proof begins by reducing the representation problem to that of a positive definite ternary quadratic form. We then study its genus and associated theta series, using explicit representation identities to determine the Shimura lift of the relevant weight-$3/2$ cusp form. Through Waldspurger's formula, this allows us to relate its Fourier coefficients to central values of quadratic twists of a weight-two modular form. Finally, effective lower bounds for class numbers, together with subconvexity estimates, show that the cuspidal contribution is dominated by the genus average for all sufficiently large integers, yielding the desired result.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.14156v1'>2611.14156</a>\]&nbsp; **Parabolic induction and pullback of perverse sheaves on Vogan varieties**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Chi-Heng Lo, Mishty Ray &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>Let $M$ be a Levi subgroup of a quasisplit connected reductive group $G$ over a $p$-adic field. Vogan's geometric perspective on the local Langlands correspondence fixes a perfect pairing between the Grothendieck group of representations of $G$ and its pure inner forms with a fixed infinitesimal parameter and the Grothendieck group of equivariant perverse sheaves on the associated Vogan variety. Granting a list of desiderata for the enhanced local Langlands correspondence, we show that parabolic induction $\mathrm{Ind}_M^G$ is the transpose of geometric restriction $ξ^*$ with respect to this pairing if and only if the $p$-adic analogue of the Kazhdan--Lusztig hypothesis and the expected multiplicity formula for tempered induction both hold. The identity refines to one for each pure inner form of $G$.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2609.31417v2'>2609.31417</a>\]&nbsp; **A Proof of the Second brick-Brauer-Thrall Conjecture for $E$-infinite algebras**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Kaveh Mousavand, Charles Paquette &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 14 pages. For v2, we added Lemma 2.7, Proposition 2.8 as well as some remarks
-
-<details><summary>Abstract</summary><p>For any finite-dimensional algebra $A$ over an algebraically closed field, we prove that if $A$ is $E$-infinite, then the Second brick-Brauer-Thrall Conjecture holds for $A$. In fact, we show that if there is a rational ray outside the $τ$-tilting fan of $A$, then $A$ admits an infinite family of $θ$-stable bricks of dimension $d$, for some positive integer $d$ and weight $θ$. To show our main result, from any $τ$-regular component of $A$ with no dense orbit, we obtain a brick component that also has no dense orbit and whose points in general position are $θ$-stable modules for a given weight $θ$. As an important consequence, we conclude that $A$ is stably-discrete (also called multiplicity-free) if and only if $A$ is $E$-finite. Moreover, we prove that Demonet's (lattice point) Conjecture implies the stable Second brick-Brauer-Thrall Conjecture. For $E$-infinite algebras, our results settle several open conjectures. Together with our earlier work and recent developments, this leads to important reductions in the study of some challenging open problems.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2609.37252v2'>2609.37252</a>\]&nbsp; **On Boston's Unramified Conjecture for $\mathrm{GL}_2$ and McLeman's $(3,3)$-Conjecture**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Yufan Luo &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 16 pages, v2, the main theorem now covers cases with finite nontrivial inertia at $p$
-
-<details><summary>Abstract</summary><p>Let $p$ be an odd prime and let $A$ be a complete Noetherian commutative local ring with finite residue field of characteristic $p$. Let $G_{\mathbf{Q}}$ be the absolute Galois group of the rational number field and fix an inertia subgroup $I_p\subset G_{\mathbf{Q}}$ at $p$. We prove that every continuous odd representation $ρ:G_{\mathbf{Q}}\to\mathrm{GL}_2(A)$, unramified outside finitely many primes and with finite $ρ(I_p)$, has finite image if $p>3$ or $A$ has positive characteristic. For $p=3$, the conclusion also holds when the local representation at $3$ is reducible, or the local residual semisimplification has no mod-$3$ cyclotomic self-twist. In particular, this proves the two-dimensional odd case of Boston's unramified Fontaine--Mazur conjecture over $\mathbf{Q}$ for every odd $p$. Furthermore, we deduce finiteness results for conjugate self-dual representations of pro-$p$ Galois groups over imaginary quadratic fields under a ramification condition, and for representations of their unramified pro-$p$ groups of generator rank at most two. As an application, we resolve the sufficiency direction of McLeman's $(3,3)$-conjecture on $p$-class field towers for $p>3$. Namely, we prove that if $K$ is an imaginary quadratic field with $p$-class rank two and the Galois group $\mathrm{Gal}(K_{\varnothing}(p)/K)$ of the maximal unramified $p$-extension of $K$ has Zassenhaus type $(3,3)$, then the $p$-class field tower of $K$ is finite. For $p=3$, we also rule out infinite towers for ten of the thirteen fourth Zassenhaus quotients classified by Ahlqvist and Pink.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.14140v1'>2611.14140</a>\]&nbsp; **Davenport Constants of High-Dimensional Integer Sets**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Stefan Kuhlmann, Timm Oertel, Nicola Wengiel &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.CO &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>The Davenport constant of a finite set of integer vectors is the maximum length of an irreducible zero-sum sequence over that set. For nonempty sets closed under negation, it equals the largest $\ell_1$-norm of a Graver basis element of the matrix formed by those vectors. We study extremal and average-case versions in growing dimension, with applications to integer programming. For integer cubes $[-R,R]^d \cap \mathbb{Z}^d$ and the sign cube $\{-1,1\}^d$, totally unimodular encodings improve on the upper bounds from direct circuit decomposition, while random perturbations of Hadamard matrices give new lower bounds. A key ingredient is a uniform affine Bernoulli variant of Nguyen and Wood's surjectivity theorem. In every sufficiently large dimension the sign-cube lower bound is $d^{d/2}2^{-d-o(d)}$, and the integer-cube lower bound is $R^d d^{d/2}2^{-o(d)}$ uniformly for polynomially bounded integer radii. For random sign-cube sequences of even length conditioned on summing to zero, we prove a sharp threshold from irreducibility to reducibility at $d\log d/\log 4$, far below the extremal scale. For fixed $p$ and $R$, we determine exact exponential rates for lattice $\ell_p$-balls when $p=1$, $R\geq3$, or $2\leq p<\infty$, $\lfloor R^p\rfloor\geq3$. For each fixed integer $k\geq3$, we determine the exponential rate of the worst-case $\ell_1$-distance from an optimal LP vertex to the nearest integer optimum in standard-form programs with ternary matrices having at most $k$ nonzero entries per column.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.14125v1'>2611.14125</a>\]&nbsp; **Asymptotically good codes from Siegel modular varieties**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Yota Maeda &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 26 pages
-
-<details><summary>Abstract</summary><p>We construct asymptotically good codes by evaluating Siegel modular forms at superspecial points on congruence towers of Siegel modular varieties. For every genus $g\ge2$ and every fixed weight $w\ge g+1$, the construction gives such a family in sufficiently large characteristic, over a finite field which is independent of the level of the tower. The towers can be chosen so that this field is $\mathbb{F}_{p^2}$. We give an explicit lower bound for the asymptotic rate. The lower bound for the relative minimum distance follows from the Pieri formula on the space of flags in the Hodge bundle and an intersection argument along its strata. We also prove that, for $p\ge5$ and $0\le w\le p+1$, the kernel of evaluation in every genus consists precisely of the multiples of the ordinary Hasse invariant. For $g=2,3$, the geometry of the supersingular locus gives explicit bounds for the relative minimum distance and recovery sets whose sizes are bounded independently of the level.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.14123v1'>2611.14123</a>\]&nbsp; **A generalized Vojta-Rémond inequality over adelic curves**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Ningjun Jiang &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 24 pages
-
-<details><summary>Abstract</summary><p>We extend Dill's generalized Vojta-Rémond inequality to proper adelic curves of characteristic zero, under an explicit Siegel hypothesis. The geometric case is closely related to recent work on Mordell-Lang plus geometric Bogomolov for semi-abelian varieties. Our formulation retains Dill's generality for products of distinct projective varieties. The appendix establishes the Siegel input for arithmetic function fields with nef and big polarizations on the model.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.14073v1'>2611.14073</a>\]&nbsp; **Explicit plane models for all Galois quotients of the Hermitian curve**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Liming Ma, Yipeng Wang &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 10 pages
-
-<details><summary>Abstract</summary><p>Let $H=k(x,y)$ be the Hermitian function field $y^q+y=x^{q+1}$ over $k=\mathbb{F}_{q^2}$, and let $G$ be a subgroup of its $k$-automorphism group $\mathrm{PGU}(3,q)$. We give a uniform construction of a plane model for $H^G$. For each of $x$ and $y$, we multiply its distinct translates under the stabilizer $S$ in $G$ of their common pole, then sum the translates of that product over $G/S$. The two resulting functions $U,V$ generate $H^G$. In $H^G$, their only pole is the restriction of the common pole, with coprime orders $a=q/|G_x|$ and $b=(q+1)/|G_y|$, where $G_x,G_y$ are the subgroups of $G$ fixing $x,y$, respectively. Their plane equation has degree $\max(a,b)\leq q+1$ and can be recovered from finitely many Laurent coefficients of $U,V$ at the common pole of $x,y$. All steps are effective given matrix generators of $G$. The total delta invariant of this affine model is $g(H^{G_xG_y})-g(H^G)=\frac{1}{2}(a-1)(b-1)-g(H^G)$. Consequently $g(H^G)\leq\frac{1}{2}(a-1)(b-1)$; when $g(H^G)\geq2$, the model is smooth if and only if $G=G_xG_y$. The generator construction also applies to other function fields admitting two functions whose only pole is a common rational place, with coprime orders.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.14057v1'>2611.14057</a>\]&nbsp; **Gorenstein dimensions for stable Auslander algebras of Nakayama algebras**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Odysseas Giatagantzidis, Carolin Hartung, Nupur Jain, René Marczinzik, Martin Rubey, Sven Schmitz &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 34 pages, 7 figures
-
-<details><summary>Abstract</summary><p>Let $A$ be a Nakayama algebra and $\underline{\mathrm{Aus}}(A)$ its stable Auslander algebra. We introduce a new homological invariant, called the finitistic Gorenstein dimension, which coincides with the classical Gorenstein dimension whenever the latter is finite, and compute this invariant for $\underline{\mathrm{Aus}}(A)$ when $A$ has infinite global dimension. Combined with an accompanying criterion for the finiteness of the Gorenstein dimension of $\underline{\mathrm{Aus}}(A)$, our results provide a complete description of this dimension and verify the Gorenstein Symmetry Conjecture for this class of algebras. Furthermore, we show that the finitistic Gorenstein dimension of $ \underline{\mathrm{Aus}}(A) $ is also left-right symmetric, is explicitly related to the finitistic dimension of $A$, and can be attained among the injective dimensions of the projective $ \underline{\mathrm{Aus}}(A) $-modules corresponding to simple $A$-modules. Our proofs rely on computing injective dimensions in terms of distances in the coresolution forest of $A$, a combinatorial structure closely related to Ringel's coresolution quiver.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2504.21058v3'>2504.21058</a>\]&nbsp; **Symmetric compatibility of theta structures, with applications to change of level and isogenies**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Antoine Dequay, David Lubicz &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** cs.SC &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>Let $m,n,d >1$ be integers such that $n=md$ and let $(B, \mathscr{M}, Θ\_{\mathscr{M}})$ be a marked abelian variety of level $m$ over a field of odd characteristic. We study the theta structures of level $n$ for $\mathscr{M}^d$, and the theta structures on the abelian varieties $d$-isogenous to $B$, which are compatible with $Θ\_{\mathscr{M}}$. When $d$ is odd and coprime to $m$, they correspond to the isotropic subgroups of $B[n]$, and this correspondence underlies the known algorithms in theta coordinates. In general, this is no longer true. We introduce the notion of symmetric compatibility of a torsion point with a symmetric level subgroup, and we show that a subgroup of $B[n]$ isomorphic to $(\mathbb{Z}/n\mathbb{Z})^g$ comes from a compatible theta structure if and only if it is isotropic and all its points are symmetric compatible. We extend to every $d$ Mumford's notion of compatible pairs of theta structures, defined by Mumford for $d=2$, and prove that it is equivalent to our notion, which can be tested on theta coordinates; we also describe exactly the remaining ambiguity, which explains the sign choices met when the duplication formula is used to change the level. As applications, we obtain change of level and isogeny algorithms without assuming that $d$ is odd and coprime to $m$, using $O(n^{3g} \log(d))$ and $O(n^{2g} \log(d))$ operations in the base field respectively. In particular, they give change of level algorithms for even $d$, and $2$-isogenies in level $4$ theta coordinates with an explicit control of the theta structure of the codomain.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2410.11132v2'>2410.11132</a>\]&nbsp; **Heights of Drinfeld modular polynomials and Hecke images**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Florian Breuer, Fabien Pazuki, Zhenlin Ran &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>We obtain explicit upper and lower bounds on the size of the coefficients of the Drinfeld modular polynomials $Φ_N$ for any monic $N\in\mathbb{F}_q[t]$. These polynomials vanish at pairs of $j$-invariants of Drinfeld $\mathbb{F}_q[t]$-modules of rank 2 linked by cyclic isogenies of degree $N$. The main term in both bounds is asymptotically optimal as $\mathrm{deg}(N)$ tends to infinity. We also obtain precise estimates on the Weil height and Taguchi height of Hecke images of Drinfeld modules of rank 2.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2607.10602v2'>2607.10602</a>\]&nbsp; **The quantum double of the restricted quantum group $\mathbf{\overline{u}}_q(\mathfrak{sl_2})$**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Hua Sun, Yijie Shen, Xiaoming Li, Huixiang Chen &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.QA &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** This work will be incorporated into anther manscript, so this preprint is withdrawn
-
-<details><summary>Abstract</summary><p>In this paper, we construct the quantum double $D(\mathbf{\overline{u}}_q(\mathfrak{sl_2}))$ of the restricted quantum group $\mathbf{\overline{u}}_q(\mathfrak{sl_2})$. We describe the algebraic structure of $D(\mathbf{\overline{u}}_q(\mathfrak{sl_2}))$ by generators and relations. Moreover, we give the comultiplication $Δ$, the counit $\varepsilon$ and the antipode $S$, respectively. Finally, we classify all irreducible representations of $D(\mathbf{\overline{u}}_q(\mathfrak{sl_2}))$ when $p=2$.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.14014v1'>2611.14014</a>\]&nbsp; **When do all iterates of $x^2 + a$ have maximal Galois group?**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Michael Stoll &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 19 pages, one figure
-
-<details><summary>Abstract</summary><p>We provide an (in our opinion) simpler proof of the main results of [Stoll1992,Li2020,Li2021] on the question for which integers $a$ the Galois groups of all iterates of $x^2 + a$ are maximal (equivalently, the associated arboreal Galois representation is surjective). At the same time, we extend the results to rational parameters $a$. The main result states that for a subset of rational numbers of relative density $1/2$ in the complement of a certain open interval, the maximality of the Galois group of the second iterate is sufficient for the arboreal Galois representation to be surjective. We also discuss experimental evidence suggesting that a similar statement involving the fourth iterate may hold in general. The results were obtained in collaboration with Claude (Anthropic's AI model); they are also formalized in Lean (except for the experimental evidence).</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.13988v1'>2611.13988</a>\]&nbsp; **High degree covers and genericity**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Edmund Karasiewicz &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>It is known that the genuine irreducible Iwahori-spherical representations of a tame $n$-fold Brylinski-Deligne cover of a $p$-adic split connected reductive group are all generic, when the degree $n$ is suitably large. This has been established by studying the the structure of the Gelfand-Graev representation as a module under the action of the Iwahori-Hecke algebra. In this paper, we present a different proof based on metaplectic Moy-Prasad theory.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2610.08382v2'>2610.08382</a>\]&nbsp; **Special Loci in the Moduli of Curves**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** David Urbanik, Ziquan Yang &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.AG &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 59 pages, minor revision, comments welcome!
-
-<details><summary>Abstract</summary><p>We introduce new techniques to study mixed-characteristic special loci in moduli spaces and give several applications, focusing in particular on the moduli space $\mathsf{M}_g$ of curves. These applications include Zariski density results for split Jacobians, non-density results for supersingular loci, and lifting results for algebraic cycles, all under appropriate numerical conditions. Our methods generalize to more-or-less arbitrary moduli spaces mapping to Hodge-type Shimura varieties (and even some settings beyond the Shimura case), and relate to questions raised by Oort and de Jong.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2603.01684v2'>2603.01684</a>\]&nbsp; **A Dynamical Fekete-Szegő Theorem**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Turgay Bayraktar, Melike Efe &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.DS &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** v2: corrected proofs of Lemma 1 and Theorem 1; clarified the conjugate-localisation hypothesis; strengthened canonical-height convergence to uniform convergence; added Hausdorff convergence for real sets and corrected references. 12 pages
-
-<details><summary>Abstract</summary><p>Let $E\subset\mathbb{C}$ be a compact set, symmetric with respect to the real axis and regular for the Dirichlet problem. A classical theorem of Fekete and Szegő asserts that if $cap(E)\ge 1$ then every neighbourhood of $E$ contains infinitely many complete sets of conjugate algebraic integers. We prove a dynamical strengthening: $cap(E)\ge1$ if and only if every neighbourhood of the polynomially convex hull $Pc(E)$ contains filled Julia sets of monic integral polynomials of arbitrarily large degree. When $cap(E)=1$, we show that the minimal polynomials $P_n$ of distinct algebraic integers whose entire Galois orbits approach $E$ have filled Julia sets $K_{P_n}$ converging to $Pc(E)$ in the Klimek metric, and Brolin measures converging to the equilibrium measure $μ_E$. The key step is that algebraic numbers of small Rumely height $h_E$ have minimal polynomials that are asymptotically minimal on $E$. As an arithmetic application, we show that the Call--Silverman canonical heights $\hat{h}_{P_n}$ converge to $h_E$ uniformly on $\bar{\mathbb{Q}}$.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2608.30608v3'>2608.30608</a>\]&nbsp; **Effective Joint Equidistribution of Subspaces of Bounded Height in Rigid Adelic Spaces**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Ruida Di &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** The v3 paper give a more general counting estimates allow the height, positions, shapes to vary simultaneously. It also simply the v2 proof make it more clear. I also add some applications for the new results
-
-<details><summary>Abstract</summary><p>We prove effective joint equidistribution for subspaces of fixed dimension in a fixed rigid adelic space over a number field. The joint distribution records the rescaled height, the archimedean position, and the shapes of the subspace and its quotient. More generally, we obtain counting estimates for regions in which the height bound may depend on the position and both shapes. Under a Hölder-type bound for the measure of boundary layers, the estimates have explicit power-saving error terms. We apply these results to counting problems involving slopes, freeness, and semistability, and to Diophantine approximation with prescribed shapes.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.13897v1'>2611.13897</a>\]&nbsp; **On the strong Dixmier-Moeglin equivalence for the quantum semisimple groups**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Nirina Albert Razafimandimby &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>The Dixmier-Moeglin equivalence, when it holds for an algebra, characterizes its primitive ideals ( that is, the annihilators of irreducible representations) both algebraically and topologically within the prime spectrum. A stronger form, known as the strong Dixmier-Moeglin equivalence, was introduced by Bell, Launois, and Nolan in their work on 'A strong Dixmier-Moeglin equivalence for quantum Schubert cells'. In this paper, we prove that the generic quantized coordinate rings of connected, simply connected semisimple complex algebraic groups satisfy the strong Dixmier-Moeglin equivalence.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.13889v1'>2611.13889</a>\]&nbsp; **E-symmetric algebras II**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Grzegorz Bobiński, Carolin Hartung, Jan Schröer &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 27 pp
-
-<details><summary>Abstract</summary><p>We introduce generalized Jacobian algebras and show that a finite-dimensional algebra is E-symmetric if and only if it is generalized Jacobian. We also characterize E-symmetric algebras in terms of its simple modules. We show that Enomoto's counterexample to the Periodicity Conjecture is a generalized Jacobian algebra, which is not Jacobian in the classical sense.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2404.11561v15'>2404.11561</a>\]&nbsp; **Note on factorization categories**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Sergey Lysenko &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 155 pages, v.15: Section 6 improved, the introduction is improved
-
-<details><summary>Abstract</summary><p>We systematically study the commutative factorization categories over the Ran space uniformly for D-modules and the constructible setting. We summarize four different constructions of commutative factorization sheaves of categories on Ran and establish relations between them. We also generalize the Drinfeld-Plucker formalism from [14, 8]. We also study the commutative factorization categories Fact(C) with an additional grading of C. We apply our results to recast the construction of the factorizable Satake functor for a connected reductive group G uniformly for D-modules and the constructible context. We also relate the versions of the Satake functors for the Ran space with that of the configuration space of colored divisors on a curve.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.13877v1'>2611.13877</a>\]&nbsp; **Non-abelian $p$-adic Hodge theory and stacks**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Bhargav Bhatt &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.AG &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** Notes accompanying the Takagi Lectures in June 2026; 47 pages
-
-<details><summary>Abstract</summary><p>In the first half of these notes, we survey some aspects of the stack-theoretic perspective on $p$-adic Hodge theory, with an emphasis on the non-abelian aspects. In the second half, we report ongoing joint work on ``quantizing'' non-abelian $p$-adic Hodge theory.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2510.00892v3'>2510.00892</a>\]&nbsp; **An Effective Version of Kronecker's Theorem on the Splitting of Polynomials and the $p$-Curvature Conjecture for Order One Differential Equations**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Florian Fürnsinn, Lucas Pannier &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 33 pages
-
-<details><summary>Abstract</summary><p>We develop an effective version of Kronecker's Theorem on the splitting of polynomials, based on asymptotic arguments proposed by the Chudnovsky brothers, coming from Hermite-Padé approximation. In conjunction with Honda's proof of the $p$-curvature conjecture for order one equations with polynomial coefficients we use this to deduce an effective version of the Grothendieck $p$-curvature conjecture for order one equations. More precisely, we bound the number of primes for which the $p$-curvature of a given differential equation has to vanish in terms of the height and the degree of the coefficients, in order to conclude it has a non-zero algebraic solution. Using this approach, we describe an algorithm that decides algebraicity of solutions of differential equation of order one using $p$-curvatures, and report on an implementation in SageMath.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2607.12499v3'>2607.12499</a>\]&nbsp; **Standard modules and Dold--Kan correspondences for generalized Reedy categories**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Liping Li &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** Techinical issues and small errors fixed
-
-<details><summary>Abstract</summary><p>We develop a representation-theoretic approach to generalized Reedy categories through a systematic study of standard modules. For a broad class of these categories, we provide a uniform, computable framework that reduces abstract Hom-spaces between standard modules to elementary linear algebra and graph theory via incidence matrices and morphism fibers. As a primary application, we establish a uniform extension of the Dold--Kan correspondence for certain categories arising from rooted trees, and obtain an orthogonal decomposition for finite spiders, including the category of finite sets and partial injections. Crucially, this machinery unifies and provides a single conceptual framework for several classical, seemingly disparate results across algebraic topology and representation theory, including Kuhn's decomposition theorem for vector spaces and the Thévenaz--Webb semisimplicity theorem for Mackey functors.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2506.08685v4'>2506.08685</a>\]&nbsp; **A torsion theoretic interpretation for sheaves of modules and Grothendieck topologies on directed categories**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Zhenxing Di, Liping Li, Li Liang &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** The final version to be published
-
-<details><summary>Abstract</summary><p>We prove that every Grothendieck topology induces a hereditary torsion pair in the category of presheaves of modules on a ringed site, and obtain a homological characterization of sheaves of modules: a presheaf of modules is a sheaf of modules if and only if it is saturated with respect to torsion presheaves, or equivalently, it is right perpendicular to torsion presheaves in the sense of Geigle and Lenzing. We also study Grothendieck topologies on directed categories $\mathscr{C}$ satisfying certain finiteness condition, and show that every Grothendieck topology on $\mathscr{C}$ is a subcategory topology if and only if $\mathscr{C}$ is an artinian EI category. Consequently, in this case every sheaf category is equivalent to the presheaf category over a full subcategory of $\mathscr{C}$. Finally, we classify all Grothendieck topologies on a special type of noetherian EI categories, and extend the locally self-injective property of representations of $\mathrm{F}$ and $\mathrm{VI}$ to representations of their infinite full subcategories. Some potential applications in group representation theory are given at the end of this paper.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.13848v1'>2611.13848</a>\]&nbsp; **A Moment Proof of the Hollman-Xiang Conjectures on Kloosterman Polynomials**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Yi Li &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 29 pages
-
-<details><summary>Abstract</summary><p>Let $F=\F_{2^n}$ and let $$ \mathcal T_1=\{t\in F:\Tr_{F/\F_2}(t)=1\}. $$ For an integer $u=\sum_{i=0}^{n-1}u_i2^i$ of even binary weight, put $$ L_u(X)=\sum_{i=0}^{n-1}u_iX^{2^i}, \qquad L_{1,u}(t)=t+L_u(t^{-1}). $$ Hollmann and Xiang conjectured that $L_{1,u}$ permutes $\mathcal T_1$ if and only if $u\in\{0,3,6,10\}$. We prove the necessity by a moment method; the sufficiency is their Theorem~4.1. The quadratic moment yields a cyclic autocorrelation identity, while the cubic moment gives a two-variable group-algebra identity. An elimination argument reduces the coefficient word to a monomial or a complementary monomial, and explicit cubic and quartic moments complete the classification. We also prove Hollmann and Xiang's Conjecture~4.5. Namely, if $n>3$ and $$ L_{c,d}(x)=L_c(x)+L_d(x^{-1}) $$ is a Kloosterman polynomial on $\F_{2^n}$, then its positive linearized part $L_c$ is injective on both trace fibers. This second result follows from relative quadratic and cubic moment identities and a spectral-zero rigidity argument. Consequently every Kloosterman polynomial is obtained by composing one of $L_{1,0},L_{1,3},L_{1,6},L_{1,10}$ with a linearized map that is injective on both trace fibers.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2610.03134v2'>2610.03134</a>\]&nbsp; **Pellarin's Identity, Carlitz Period, and Anderson Generating Functions over Arbitrary Curves**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Chuangqiang Hu, Stephen S. -T. Yau, Lishan Yu &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 1 figure, 69 pages
-
-<details><summary>Abstract</summary><p>We establish three results for a rank-one Drinfeld module over the coefficient ring of a smooth, projective, geometrically connected curve over $ \mathbb F_q$, with a closed point at infinity of arbitrary degree. First, a Tate-algebra unit exists in the module of special functions precisely when this module is free of rank one, that is, when the period lattice is isomorphic to the module of regular differentials; this proves the Gazda--Maurischat conjecture. Second, under the unit-anchor normalization for an isogeny to a principal-period target, a strictly normalized shtuka product and one characteristic residue give the fundamental period; the same defect equation gives the logarithm residue formula. Third, finite étale torsion traces over the field of definition identify the first Frobenius twist of the normalized shtuka differential and express Pellarin's $ \mathcal L(1)$-series at a fundamental period. The source period lattice need not be free.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.13767v1'>2611.13767</a>\]&nbsp; **Diophantine approximation with prime denominators in short intervals**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Habibur Rahaman &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>For any real number $x$, let $\|x\|$ denote the distance from $x$ to the nearest integer, and let $α$ be any irrational number. We prove that, for $Y=X^γ$ with $7/12<γ\le 1$ and $0<θ<\min \{(12γ-7)/24, 1/9\}$, there exist infinitely many $X$ for which there are primes $p$ satisfying $$ \|αp\|<p^{-θ},\quad X-Y<p<X. $$ Moreover, we obtain an asymptotic formula for the number of such primes. Our result extends the admissible range of short intervals in the corresponding result of Baier and Roy from $2/3<γ\le 1$ to $7/12<γ\le 1$, reaching Huxley's classical range for primes in short intervals and also improves the exponent $θ$ in $2/3\le γ\le 3/4.$</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.13761v1'>2611.13761</a>\]&nbsp; **Finite Numerical Joyce Transport and Derived Hall Scattering Groupoid**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Wenyu Gao, Fan Xu &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 45pages, 1 figure
-
-<details><summary>Abstract</summary><p>Let $\mathcal{D}$ be a triangulated category over a finite field $k$ satisftying certain finiteness conditions. Let $Σ$ be a connected component of the space of numerical stability conditions on $\mathcal{D}$ with one element $σ\inΣ$ satisfying the support property and the finite counting condition. We prove that each of the Joyce elements with respect to $σ_1\inΣ$ is a finite rational Lie polynomial in those of any other $σ_0\inΣ$, so the generated Lie subalgebra $\mathfrak{L}_σ,σ\inΣ$ in the uncompleted derived Hall algebra $\mathcal{H}(\mathcal{D})$ is constant on $Σ$. Our proof combines completions on strict sectors with a uniform mass bound for successive local substitutions. We use the method of Hall scattering diagrams on phase categories to provide a realization of the transform of Joyce elements. For the finite-length case, we also give an alternative proof using finite-length hearts instead of phase categories. As an application, we explicit the generators of the Lie subalgebra $\mathfrak{L}$ in the Dynkin case.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2409.08842v3'>2409.08842</a>\]&nbsp; **Contravariant Koszul duality between non-positive and positive dg algebras**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Riku Fushimi &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 24 pages. v3: substantially revised and streamlined. To simplify the exposition, the G-graded setting and the appendix of v2 are omitted, and the main results have been reorganized
-
-<details><summary>Abstract</summary><p>We study contravariant Koszul duality between locally finite non-positive and positive dg algebras. We characterize a finiteness condition on the positive side, called pvd-finiteness, in terms of Hom-finiteness of the perfectly valued derived category, local finiteness of the Koszul dual, and the existence of an injective cogenerator in the canonical heart. Under this condition, Koszul duality exchanges perfect and perfectly valued derived categories, and it gives a bijection between quasi-isomorphism classes of locally finite non-positive and pvd-finite positive dg algebras. We also show that the derived category of a pvd-finite positive dg algebra is co-approximable in the sense of Rahul, and that the perfect and perfectly valued derived categories of such an algebra determine each other through finite cohomological functors. As applications, we give a Morita-type characterization of these triangulated categories and show that a bounded heart of such a category is a length category if and only if it is functorially finite.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2610.04096v3'>2610.04096</a>\]&nbsp; **The Benson--Etingof--Ostrik conjecture for finite tensor categories**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Kevin Coulembier, Johannes Flake &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>We prove that every finite symmetric tensor category over an algebraically closed field of positive characteristic admits a symmetric tensor functor to a higher Verlinde category. This was conjectured for arbitrary symmetric tensor categories of moderate growth by Benson, Etingof and Ostrik. The proof uses higher Frobenius functors, introduced by the authors in [CF1]. The main effort is directed towards a proof of a conjecture from [CF1] about thick tensor ideals in the representation category of elementary abelian $p$-groups, which implies that the higher Frobenius functors are symmetric monoidal. In fact, we prove a refinement of the latter conjecture that relates tensoring with restricted Steinberg modules to an iterated generalised cohomology of modules of elementary abelian $p$-groups.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.13723v1'>2611.13723</a>\]&nbsp; **Periods and CM motives of abelian type**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Bruno Kahn, Noriyuki Otsubo &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>We associate algebraic Hecke characters to certain invertible motives for absolute Hodge cycles with coefficients in a number field $K$, reversing a viewpoint of Schappacher. These motives $N$ include abelian motives and a new notion of algebraic motive. This Hecke character determines the complex and the $p$-adic periods of $N$, and is determined by the latter; this gives a proof of the Mumford-Tate conjecture for $N$. When $K$ and $N$ are abelian, we prove a refinement of the Gross-Deligne conjecture, as well as $l$-adic and $p$-adic variants. We also formulate a version of the algebraic relations between rational values of the gamma function given by Koblitz and Ogus in terms of a distribution with values in the Picard group of the category of (abelian) Chow motives.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.13720v1'>2611.13720</a>\]&nbsp; **On the equidistribution of eigenfunctions of higher dimensional cat maps modulo prime powers**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Subham Bhakta, Igor E. Shparlinski &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>The so-called $\mathit{Cat\ Map}$, which is a linear map generated by symplectic matrices $A \in \mathrm{Sp}(2d,\mathbb Z)$ modulo an integer $N\ge 1$ is a classical discrete model of quantum ergodicity. For $d=1$ it has been investigated by P. Kurlberg and Z. Rudnick (2001), J. Bourgain (2007) and A. Ostafe, I. E. Shparlinski and J. F. Voloch (2023). The significantly more difficult case of $d>1$ has been studied by P. Kurlberg, A. Ostafe, Z. Rudnick and I. E. Shparlinski (2025). All these works apply only to almost all $N$ and are unable to provide an explicit sequence of such ``good'' values of $N$. The authors (2026) have given such a construction with a polynomial decay on the corresponding matrix coefficients. Here we use some new ideas and improve this bound.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.06973v2'>2611.06973</a>\]&nbsp; **Explicit bounds for the number of solutions to Roth-type inequalities over adelic curves**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** YuXi Li, GuanHeng Zhao &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 23 pages; fixed some gaps in the proof of Proposition 5.4, modified several paragraphs, and added a section to the Appendix as a supplement
-
-<details><summary>Abstract</summary><p>In this paper, we provide an upper bound on the number of a special system of Roth-type Diophantine inequalities over proper adelic curves. By refining the technique from previous work, we successfully eliminate the large-height restriction on the solutions. Furthermore, the constraints on the parameters within the inequality are further relaxed. We also give a constructive quantitative generalization of the Vojta-Dolce-Zucconi system, replacing compactness-based extraction by a discrete pigeonhole argument and a finite grid partition, so that the resulting bound has explicit dependence on the relevant parameters.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2610.11024v2'>2610.11024</a>\]&nbsp; **Riemann functions for almost primes and their counting errors**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Martin Belton &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>The real-axis jump of the prime-zeta function gives an integral form of Gram's series for Riemann's $R$-function. Applying the same operation to the almost-prime Dirichlet series defines functions $R_k$, with $R_1=R$. We prove absolute convergence, recover the classical fixed-order Selberg-Delange expansion, and identify the complementary Perron contribution to the exact count. A convergent incomplete-gamma endpoint expansion, together with the remaining lower cut, gives an exact representation of $R_k$, with explicit formulas for ranks one through four and a coefficient recurrence for every fixed rank. We then study the errors $R_k-N_k$. Under the Riemann hypothesis, their normalized mean-square zero spectra retain multiplicities; with simple zeros, the leading oscillations agree for every fixed $k$. An additional weighted logarithmic-gap moment gives a second-order spectrum and a positive constant in the $(\log\log X)^{-2}$ mean-square cancellation rate for consecutive values of $k$. The global spectral passages are justified by a uniform finite contour and a Gaussian-Laplace block estimate.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.13639v1'>2611.13639</a>\]&nbsp; **Quantum Langlands correspondence for Painlevé II**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Sibasish Banerjee, Babak Haghighat, Jie Sun &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** hep-th &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 64 pages
-
-<details><summary>Abstract</summary><p>We construct an irregular KZ-BPZ correspondence for quantum Painlevé II from a rank-three Wakimoto-Whittaker module. The irregular KZ equation and the quantum isomonodromy equation form a joint affine system whose Drinfeld-Sokolov reduction yields scalar BPZ equations. We obtain matrix-integral solutions of this system for one fundamental insertion. An exact quantum Langlands duality exchanges the fundamental insertion with the zero of the dual Whittaker differential and allows affine solutions to be reconstructed from the BPZ equations. This duality interchanges the classical and Nekrasov-Shatashvili limits, which yield the Painlevé II Lax connection and an irregular Gaudin oper, respectively.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.13606v1'>2611.13606</a>\]&nbsp; **A Threshold-Crossing Condition for the Least Colossally Abundant Counterexample to Robin's Inequality**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Bruce Zimov &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>We study the constraints that a hypothetical least Colossally Abundant (CA) counterexample to Robin's Inequality would place on the non-trivial zeros of $ζ(s)$. In the single-prime case we express the least CA counterexample $N$ as $M\cdot p$, where $M$ is its CA predecessor and $p$ is prime. Using the von Mangoldt explicit formula for $ψ(x)$, we express $\ln p$ in terms of a sum over the non-trivial zeros of $ζ(s)$ and split that expression into its baseline contribution $\mathcal{R}_0(p)$ and its off-line distortion. When both converge, we show that the off-line distortion is negative whenever $1+1/(e^{\mathcal{R}_0(p)}+e^{2\mathcal{R}_0(p)}+\cdots+e^{(v+1)\mathcal{R}_0(p)})\le\ln(\ln M+\mathcal{R}_0(p))/\ln\ln M$, where $v$ is the $p$-adic valuation of $M$. In the case where the least CA counterexample is the product of its CA predecessor and two primes (the semiprime case), the logarithm of the product of the two primes is the sum of two von Mangoldt expansions. An analogous inequality implies that at least one of the off-line distortions of the two expansions is negative.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.13604v1'>2611.13604</a>\]&nbsp; **A counterexample to the Erdős--Mahler conjecture**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Diego Marques &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 15 pages
-
-<details><summary>Abstract</summary><p>We disprove a 1939 conjecture of Erdős and Mahler by constructing, for every real $τ\ge4$, a Cantor set of numbers of irrationality exponent $τ$, each having infinitely many regular continued-fraction convergents of the form $2^a/3^b$.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.13601v1'>2611.13601</a>\]&nbsp; **Regular loci of affine Springer fibers at very special parahoric level**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Ryosuke Shimada &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 12pages
-
-<details><summary>Abstract</summary><p>For split groups, we prove that centralizers act transitively on regular loci of affine Springer fibers at very special parahoric level. As an application, we prove Chi's conjecture on the number of top-dimensional irreducible components of affine Lusztig varieties.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.13593v1'>2611.13593</a>\]&nbsp; **Nonnegative weak tilings and the Coven-Meyerowitz condition (T2)**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Gergely Kiss, Caleb Marshall, Máté Matolcsi, Gábor Somlai &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.CO &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 26 pages. Comments welcome!
-
-<details><summary>Abstract</summary><p>We develop a general method, in finite cyclic groups, for constructing nonnegative rational functions $f$, normalized by $f(0)=1$, that satisfy the Coven-Meyerowitz condition $(T1)$ but fail $(T2)$, such that $f$ is a weak complement for a set tile $A$. Motivated by the unsupported-divisor questions in arXiv:2507.11672, we show that if a set tile $A$ admits an unsupported divisor, then a suitable dilation of $A$ admits such a rational weak complement $f$. Using this method, we construct an explicit example in the group $\mathbb{Z}_{180}$. The weak complements in our explicit perturbative constructions are not positive definite because of restrictions on the Fourier support of the perturbations. Thus these constructions do not resolve the proposed extension of the Coven-Meyerowitz conditions to positive-definite weak tilings (arXiv:2411.03854, Problem 1.2).</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2412.15481v2'>2412.15481</a>\]&nbsp; **Consecutive moderate gaps between zeros of the Riemann zeta function**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Steven M. Gonek, Anurag Sahay &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 15 pages, 26 references; new version incorporating referee comments and recent events
-
-<details><summary>Abstract</summary><p>Let $0<γ_1\leq γ_2 \leq \cdots $ denote the ordinates of nontrivial zeros of the Riemann zeta function with positive imaginary parts. For $c>0$ fixed (but possibly small), $T$ large, and $γ_n\leq T$, we call a gap $γ_{n+1}-γ_n$ between consecutive ordinates ``moderate'' if $γ_{n+1}-γ_n \geq 2πc/\log T$. We investigate whether infinitely often there exists $r$ consecutive moderate gaps between ordinates $γ_{n+1}-γ_n, γ_{n+2}-γ_{n+1}, \ldots , γ_{n+r}- γ_{n+r-1}$.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2608.11009v2'>2608.11009</a>\]&nbsp; **Square root crystals and the square root of $B(\infty)$**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Eric Marberg, Travis Scrimshaw &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 56 pages, 9 figures; v2: extensive corrections and improvements, most notably fixing errors in definition of crystal morphisms (Definition 2.12)
-
-<details><summary>Abstract</summary><p>We introduce a general monoidal category of $\mathbf{N}$-root crystals and then study the special case of square root $\mathfrak{gl}_n$-crystals. The latter objects include Yu's crystals on semistandard set-valued tableaux. Prior work of the first author, Tong, and Yu showed that regular square root $\mathfrak{gl}_n$-crystals can be a useful tool for proving Grothendieck positivity results. The objects studied here go beyond the regular case and allow us to construct a square root analog of the direct limit crystal $B(\infty)$. We give several descriptions of our square root of $B(\infty)$, using marginally large tableaux, the Lusztig or PBW parameterization, and the Nakashima--Zelevinsky polyhedral model. We show that this crystal has a simple character formula, exhibits a nontrivial Demazure filtration, and recovers Yu's semistandard set-valued tableau crystals after taking appropriate tensor products. We also investigate a number of differences between square root crystals and classical crystal constructions.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2607.23453v4'>2607.23453</a>\]&nbsp; **Tiling a triangle into a prime number of congruent triangles**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Michael Beeson, Grigore Roşu &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.MG &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 40 pages, ten figures. This version is essentially the same as the previous version, except that all proofs have been verified in Lean, and a pointer is given to the Lean repository with an index to the theorem names
-
-<details><summary>Abstract</summary><p>We prove that if a triangle is cut into $N$ congruent triangles and $N$ is prime, then $N=2$, $N=3$, or $N\equiv 1 \pmod 4$, and every such $N$ occurs. In particular, if $N > 3$ then $N$ is not a prime congruent to $3$ modulo $4$. All the proofs in this paper have been formalized in Lean. The argument divides into cases according to possible shapes of the tiled triangle. Let $α,β,γ$ be the angles of the tile. Prior to this posting, there remained several open shapes. The two most difficult shapes were $(2α,β,α+β)$, the {\em triquadratic} shape, and $(β,β,3α)$, the {\em isosceles-$β$} shape, in which $3α+2β= π$ and $α$ is not a rational multiple of $π$. A previous version of this paper relied on incorrect proofs of those cases, which have been retracted, and are replaced here by correct proofs. For each of those two shapes the number of tiles has the form $N = j^2 N_0$, where $N_0 > 1$ is determined by the shape of the tile and $j$ is a positive integer; so $N$ is prime, or even squarefree, only if $j = 1$. We prove by geometric reasoning that neither shape admits a tiling with $j = 1$, which shows that for both shapes $N$ is never prime, and indeed never squarefree. The shape $(β,β,3α+β)$ (where $3α+ 3β= π$) has been settled by Bonfioli. In this paper, we settle the remaining cases, by number-theoretic arguments based on the area equation. Those proofs rule out $N$ prime, but not $N$ squarefree, and we give examples to show that tilings with squarefree $N$ do sometimes exist.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2512.16646v2'>2512.16646</a>\]&nbsp; **Topological flatness of orthogonal spin local models**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Jie Yang &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** Accepted by Journal of Algebra
-
-<details><summary>Abstract</summary><p>Let $p$ be an odd prime and $F$ be a complete discretely valued field with residue field of characteristic $p$. For any parahoric level structure of the split even orthogonal similitude group $\mathrm{GO}_{2n}$ over $F$, we prove a preliminary form of the Pappas-Rapoport flatness conjecture: the associated spin local model is topologically flat.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2301.12981v3'>2301.12981</a>\]&nbsp; **$2$-adic integral models of some Shimura varieties with parahoric level structure**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Jie Yang &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** Final version, accepted by Forum of Mathematics, Sigma
-
-<details><summary>Abstract</summary><p>We construct integral models over $p=2$ for some Shimura varieties of abelian type with parahoric level structure, extending the previous work of Kim-Madapusi, Kisin, Pappas, and Zhou. These integral models are canonical in the sense of Pappas-Rapoport.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2311.17746v6'>2311.17746</a>\]&nbsp; **Seifert surfaces in the four-ball and composition of binary quadratic forms**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Menny Aka, Peter Feller, Alison Beth Miller, Andreas Wieser &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.GT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** v3, to appear in JLMS
-
-<details><summary>Abstract</summary><p>We use composition of binary quadratic forms to systematically create pairs of Seifert surfaces that are non-isotopic in the four-ball. Our main topological result employs Gauss composition to classify the pairs of binary quadratic forms that arise as the Seifert forms of pairs of disjoint Seifert surfaces of genus one. The main ingredient of the proof is number-theoretic and of independent interest. It establishes a geometric approach to Gauss composition via planes in the space of two-by-two matrices.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.13468v1'>2611.13468</a>\]&nbsp; **A cyclotomic Artin-Tate formula and sphere packing for K3 surfaces**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Asher Auel, Sair Shaikh &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.AG &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 15 pages, comments welcome!
-
-<details><summary>Abstract</summary><p>We give new necessary conditions on the Weil polynomial of a K3 surface over a finite field using techniques from the theory of sphere packing. By comparing the Artin-Tate formula over a finite extension, we derive a special values formula at roots of unity that involves the discriminant of the Frobenius coinvariant lattice. Known bounds on the minimum discriminants of even rootless lattices then imply nontrivial lower bounds on these special values. Applying these new conditions to Kedlaya and Sutherland's list of candidate Weil polynomials of K3 surfaces over the field with 2 elements rules out over 50% of the candidates.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.13459v1'>2611.13459</a>\]&nbsp; **Bounding the security of the Bromberg-Shpilrain-Vdovina hash function**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Eilidh McKemmie &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>The Bromberg-Shpilrain-Vdovina hash functions are a family of Cayley hash functions indexed by an integer parameter $k\ge 2$. Hashes are matrices in $SL_2(p)$ where $p$ is a large prime. We present an attack which finds collisions of length $O(\log p)$ whose average-case time complexity is $O(p^{0.28})$ when $k=2$ and $O(p^{0.36})$ when $k=3$ under an assumption in the spirit of Zaremba's Conjecture on continued fractions. This is an improvement on the more general attacks of Mullan-Tsaban and Slaughter which have average-case time complexity $O(\sqrt{p})$. For any $k$, the average-case time complexity of our attack is $O(p^{1-δ_k+o(1)})$ where $δ_k$ is the Hausdorff dimension of a certain Cantor set. This tends to $O(\sqrt{p})$ as $k\to\infty$, so our attack has time complexity comparable to Mullan-Tsaban and Slaughter's attacks as $k$ grows. We give examples of collisions for large primes found by our attack when $k=2, 3$.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.13446v1'>2611.13446</a>\]&nbsp; **Differential Monodromy, $q$-Opers, and Universal $(G,q)$-Wronskians**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Anton M. Zeitlin &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 106 pages
-
-<details><summary>Abstract</summary><p>We give a geometric formulation of the $q$DE/ODE/IM correspondence for families of differential operators associated with simple Lie algebras of ADE type. Under analytic hypotheses, the $q$-connection associated with shifted monodromy defines a twisted $(G,q)$-oper and has Steinberg form in the frame of solutions normalized by prescribed asymptotics in a sector at infinity. We identify the central connection between the normalized solution frames at zero and infinity with a universal meromorphic $(G,q)$-Wronskian. Its generalized minors give $Q$-functions satisfying the ADE $QQ$-relations. When $q$ is not a root of unity, we parametrize shifted monodromy by quantum-affine $q$-characters evaluated on shifted $Q$-ratios, using the same character formulas that describe normalized transfer-matrix eigenvalues. We verify the analytic hypotheses for generic untwisted Feigin--Frenkel--Hernandez affine opers, thereby relating these affine opers to twisted $(G,q)$-opers.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.13445v1'>2611.13445</a>\]&nbsp; **G-radical-square-zero algebras**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Takahiro Honma, Satoshi Usui &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 36 pages
-
-<details><summary>Abstract</summary><p>In this paper, we first provide necessary and sufficient conditions for a Krull-Schmidt triangulated category with Auslander-Reiten triangles to have square-zero radical. One of these conditions is that the middle term of every Auslander-Reiten triangle is either zero or indecomposable. We then call an artin algebra {\it G-radical-square-zero} if the stable category of Gorenstein-projective modules has square-zero radical. We characterize when a G-radical-square-zero algebra is CM-finite and, in this case, give an additive generator of the stable category. For certain Iwanaga-Gorenstein G-radical-square-zero algebras, we further show that the stable category admits an additive generator consisting of higher syzygies of simple modules.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2610.36638v2'>2610.36638</a>\]&nbsp; **Young's lattice, invariant ideals, and weak identities**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Vladimir Dotsenko, Artem Lopatin &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 21 pages. v2: minor bibliography and acknowledgement edits
-
-<details><summary>Abstract</summary><p>For a $d$-dimensional vector space $V$ over a field of characteristic zero, we show that $GL(V)$-stable ideals of the universal enveloping algebra of the free two-step nilpotent Lie algebra $\mathfrak n_2(V)$ are in natural correspondence with filters in Young's lattice of integer partitions with at most $d$ rows. The same classification holds for $GL(V)$-stable Poisson ideals of $S(V\oplusΛ^2(V))$ with its natural Poisson bracket. As applications, we determine all weak polynomial identities of the $n$-th Weyl algebra relative to its standard generating subspace and of the universal enveloping algebra of the $(2n+1)$-dimensional Heisenberg Lie algebra relative to the Lie algebra itself.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.13385v1'>2611.13385</a>\]&nbsp; **Cluster-theoretic Newton--Okounkov polytopes of flag varieties of types $A_4$ and $B_2$**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Shin Hong, Jeongsoo Kim, Eunjeong Lee &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.CO &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>Newton--Okounkov bodies have been used for studying toric degenerations of flag varieties. We classify the Newton--Okounkov polytopes associated with cluster valuations and the anticanonical line bundle on full flag varieties of types $A_4$ and $B_2$. In type $A_4$, the $672$ seeds of cluster type $D_6$ yield $162$ affine unimodular equivalence classes, which coincide with the combinatorial equivalence classes. We determine the subgroup of exchange-graph automorphisms preserving every polytope class. It is a Klein four group of index six in the automorphism group of the exchange graph of cluster type $D_6$. In type $B_2$, we give defining inequalities for all six seeds. At the anticanonical weight, the two combinatorial equivalence classes split into three affine unimodular equivalence classes. Their respective class-preserving automorphism groups have orders four and two.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2610.38386v2'>2610.38386</a>\]&nbsp; **Moments of Magic Squares: Line-Sum Conditions, a Permutation Threshold, and Random Energies**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Kyle Elliott Mathewson &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.CO &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 29 pages, 3 figures, 4 tables; ancillary verification scripts, C enumerators, and exact lattice certificates included
-
-<details><summary>Abstract</summary><p>Every semi-magic square of order $n$ satisfies the axial moment identities $\sum_{i,j}s_{ij}j^m=\sum_{i,j}s_{ij}i^m=M(n)\sum_jj^m$ for all $m\ge1$, where $M(n)=n(n^2+1)/2$. For real matrices the converse requires $1\le m\le n-1$, whereas for arrangements of $\{1,\dots,n^2\}$ fewer moments suffice once $n\ge14$. We define the permutation threshold $k^*(n)$ as the least $k$ such that every arrangement satisfying these identities for $1\le m\le k$ is semi-magic. In terms of the column-sum deviations $γ_j$, the degree-$k$ conditions state that $\sum_jγ_jt^j$ is divisible by $(t-1)^{k+1}$, linking $k^*(n)$ to the Prouhet--Tarry--Escott problem. While Schur's bound on real zeros gives $k^*(n)\le\sqrt{2(n-1)\log(n^4/4)}$, we prove the converse realisability bound $k^*(n)\ge(\sqrt2-o(1))\sqrt n$ (and $k^*(n)\ge(\sqrt6-o(1))\sqrt n$ when $4\mid n$) by perturbing semi-magic squares with complementary row pairs via horizontal swaps. We also show that $k^*(n)=n-1$ for $3\le n\le13$, $k^*(n)=n-2$ for $14\le n\le17$, and $k^*(n)\le n-3$ for $n\ge18$, and determine $k^*(n)$ for $18\le n\le40$ with computer assistance. Finally, at the $k=1$ level of the hierarchy, we specialise the Mantel--Hubert quadratic assignment variance formula to obtain exact means, variances, and limit laws under a uniform random arrangement for the full line-sum energy $E_{\mathrm{full}}$, for the four-term energy $E_4$ combining the first moments and the two diagonals, and for Loly's moment of inertia, and find that $|L_4|=14,639,440$ arrangements of order $4$ satisfy $E_4=0$.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2610.05018v2'>2610.05018</a>\]&nbsp; **The commuting scheme of $\mathfrak{g}_2$ and a degree formula for commuting schemes**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Pallav Goyal &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.AG &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** Bad characteristic cases and degree formula added, Macaulay2 scripts moved to Github repository
-
-<details><summary>Abstract</summary><p>Over a field of characteristic zero, we show that the commuting scheme of the exceptional Lie algebra $\mathfrak{g}_2$ is Cohen-Macaulay and normal (in particular, reduced). We determine its Hilbert series, show that it has degree $1825$ and is not Gorenstein, and determine an explicit linear system of parameters. A crucial ingredient of (one of) our proofs is a root theoretic formula for the degree of the commuting scheme of any reductive Lie algebra whose Borel subalgebra has a complete-intersection commuting scheme, which includes all classical Lie algebras of small rank as well as $E_6$ and $G_2$. Finally, we give a criterion that implies Cohen-Macaulayness and reducedness of the commuting scheme in any given positive characteristic and use it to show that the commuting scheme is Cohen-Macaulay and reduced for every prime $5\leq p\leq1000$. We also resolve the `bad' characteristic cases and show that the commuting scheme is reduced and Cohen-Macaulay over fields of characteristic $3$, and reduced but not Cohen-Macaulay over fields of characteristic $2$ where it has degree $438$.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2511.02498v2'>2511.02498</a>\]&nbsp; **Linear relations among radicals**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Antonella Perucca &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** v2: Theorem 3 and its applications in the paper have been corrected
-
-<details><summary>Abstract</summary><p>Let $K$ be a field, fix an algebraic closure $\overline{K}$, and let $G$ be a subgroup of $\overline{K}^\times$. We are able to give a closed formula for the ratio between the degree $[K(G):K]$ and the index $|GK^\times:K^\times|$, provided that the latter is finite. Our formula explains all the $K$-linear relations among radicals, which (beyond the ones stemming from the multiplicative group $GK^\times/K^\times$) are generated by relations among roots of unity and single radicals. Our work builds on results by Rybowicz, which in turn are based on work by Kneser and Schinzel.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.13239v1'>2611.13239</a>\]&nbsp; **A decomposition theorem for minimal W-algebras of type A**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Thibault Juillard &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 49 pages, comments are welcome
-
-<details><summary>Abstract</summary><p>To any simple Lie algebra, one can associate a minimal affine W-algebra. It is a vertex algebra which is obtained from the universal affine vertex algebra by a chiral Hamiltonian reduction procedure. This reduction is determined by data coming from the minimal nilpotent orbit. It is a chiral quantisation of the Slodowy slice associated to this minimal orbit. In this paper, when the simple Lie algebra is of type A, we prove that the minimal W-algebra is isomorphic to a commutant subalgebra in a localisation of the universal affine vertex algebra. Then, we establish a decomposition theorem à la Losev: the localised universal affine vertex algebra decomposes as the tensor product of the minimal affine W-algebra and another vertex subalgebra. As a direct corollary, we retrieve the celebrated result of inverse Hamiltonian reduction for the minimal W-algebra. We also prove an analogue of this result for the corresponding finite W-algebra. In both cases, our approach relies on the geometry of the associated Slodowy slice.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.13155v1'>2611.13155</a>\]&nbsp; **The $\mathbb Q$-gonality of $X_1(42)$ is $12$**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Sourajyoti Maiti &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Shuji Horinaga, Yota Maeda &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.AG &nbsp;&nbsp;|&nbsp;&nbsp; 
 
 
 > **Comment:** 18 pages
 
-<details><summary>Abstract</summary><p>We prove that the $\mathbb F_5$-gonality and the $\mathbb Q$-gonality of the modular curve $X_1(42)$ are both $12$, improving the previous lower bound of $10$. Since $J_1(42)(\mathbb Q)$ is finite, it follows that $12$ is the least degree in which $X_1(42)$ has infinitely many points. The lower bound comes from an exhaustive search over Riemann--Roch spaces, following Derickx and van Hoeij, using a new reduction by the orbits of a cyclic group of automorphisms of order $12$ on places of degree at most $5$ ($743\,231$ Riemann--Roch spaces). An earlier search with the reductions from van Hoeij's code (about $3$ million Riemann--Roch spaces, about $6$ times more CPU time) gives the same result and serves as supporting evidence. We prove the reductions and record the data needed to reproduce the computations.</p></details>
+<details><summary>Abstract</summary><p>We study the Kodaira dimension of arithmetic quotients of classical domains of tube type. For the unitary groups of split Hermitian spaces and for the groups over definite quaternion algebras, we give bounds for general type that hold for every arithmetic subgroup. We also prove that every arithmetic quotient of the Siegel upper half space of genus $12$ is of general type, which extends the result by Tai. In the course of the proof, we construct low weight cusp forms for every arithmetic subgroup whose partial $L$-functions coincide with those of the Ikeda and Miyawaki lifts by means of automorphic representation theory. For domains of type DIII, including those that are not of tube type, we prove a sharp bound for canonicity of singularities on toroidal compactifications. Our proof method also extends a theorem of Ma on the Kodaira dimension of orthogonal modular varieties to rational projective similitudes.</p></details>
 
 ---
 
-### \[<a href='https://arxiv.org/abs/2611.13129v1'>2611.13129</a>\]&nbsp; **The uncertainty operator, the Weil ground state and the zeros of zeta: a numerical study and conditional positivity of the Weil quadratic form**
+### \[<a href='https://arxiv.org/abs/2611.41617v1'>2611.41617</a>\]&nbsp; **On k-sum-free subsets of {-n,...,n}**
 
 
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Ronnie Andrews, Alain Connes, Antonio La Gatta &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Peter Hegarty, Damiano Ognissanti &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.CO &nbsp;&nbsp;|&nbsp;&nbsp; 
 
 
-> **Comment:** 57 pages 7 Figures
+> **Comment:** 31 pages, no figures
 
-<details><summary>Abstract</summary><p>Applying the Dirichlet principle to the Weil quadratic form $QW_λ$ on $L^2([λ^{-1},λ],d^*u)$--using only the primes $p\leλ^2$ of the Euler product--yields canonical finite-dimensional Hermitian matrices whose ground state has a Mellin transform with zeros proved real in full generality when the lowest eigenvalue is simple and even. While $λ^2=13$ gave $50$ zeros of $ζ$, $λ^2=250$ ($λ\sim16$) gives the first $1000$ zeros with $>500$ correct decimals (the first with $1341$). We explain this via a correspondence between $QW_λ$ and Slepian's time-frequency uncertainty operator $U_λ=2-P_λ-\widehat P_λ$, diagonalized by prolate wave functions with eigenvalues $δ_n(λ)\sim c_nλ^{2n+1}e^{-4πλ^2}$ (Fuchs). Via $\mathcal{E}(f)(u)=u^{1/2}\sum_{n\ge1}f(nu)$ and Gevrey smoothing, $ε_λ\le Cδ_4(λ)(\logλ)^3$ is a theorem (Connes-Kastoris). Computations up to $λ^2=300$ ($ε_λ(1)\sim10^{-1618}$) show a striking logarithmic coincidence with the Fuchs ladder, confirming this simplicity and evenness. Prolate vectors reproduce all minuscule eigenvectors, and conditioning by them and the pole term removes the minuscule spectrum: $QW_λ$ is a direct sum of a finite-dimensional near-radical part (Fuchs ladder) and an infinite-dimensional positive part from the Sonin space ($U_λ=2$). Under this ladder hypothesis and $QW_λ\ge0$, we bound the ground-state distance to the target with Mellin transform $\frac14ξ(s+\frac12)$ (Hurwitz' theorem). Finally, the semilocal trace formula gives the uncertainty principle via Coburn's lemma and proves, under a hypothesis valid at $\infty$, that $QW_λ\ge c>0$ outside a finite-dimensional near-self-dual space, reducing Weil positivity to a Schur complement at the ladder's edge.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.05271v2'>2611.05271</a>\]&nbsp; **Alperin weight bijections and dimensions of simple modules**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Xin Huang, Hanxiao Li &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.GR &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** Corrected some typos; Propositions 4.3 and A.1 were added
-
-<details><summary>Abstract</summary><p>We propose a new refinement of the (blockwise) Alperin weight conjecture taking dimensions of simple modules (or degrees of irreducible Brauer characters) into consideration. This is similar to Giannelli's refinement of the (Alperin--)McKay conjecture. We prove this new refinement for blocks with a cyclic or Klein four defect group, for inertial blocks (which include the Broué--Puig nilpotent blocks), and for $p$-blocks of $p$-solvable groups.</p></details>
+<details><summary>Abstract</summary><p>For each k >= 1, we determine the maximum asymptotic density, as n goes to infinity, of a k-sum-free subset of {-n,...,n}, that is, of a set containing no non-trivial solutions to the equation kx=y+z. These are analogues of known results for subsets of {1,...,n}, and are genuinely new for k >= 4: for all such k, the maximum density is strictly less than for subsets of {1,...,n}, so not achieved by \pm S, where S is a maximum k-sum-free subset of {1,...,n}. Further, we obtain the approximate structure of all extremal k-sum-free sets in {-n,...,n}, up to O(1) elements for k >= 5, and up to o(n) elements for k=4, where the extremal sets have a different structure. We also present continuous analogues of our results, for measurable k-sum-free subsets of the real interval [-1,1]. Here, k=3 remains open and numerical evidence suggests a different structure for the extremal sets than when k >= 4. Section 5 contains a result on sums of dilates which may be of independent interest.</p></details>
 
 ---
 
-### \[<a href='https://arxiv.org/abs/2611.12874v1'>2611.12874</a>\]&nbsp; **FRT presentation of the $q$-Onsager comodule algebra and refined $q$-characters**
+### \[<a href='https://arxiv.org/abs/2611.41587v1'>2611.41587</a>\]&nbsp; **Durfee Cubes and Higher-Order $q$-Identities for Partitions**
 
 
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Pascal Baseilhac, Azat M. Gainutdinov &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.QA &nbsp;&nbsp;|&nbsp;&nbsp; 
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Marthinus Michael Dreeckmeier, Darlison Nyirenda &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.CO &nbsp;&nbsp;|&nbsp;&nbsp; 
 
-
-> **Comment:** 62pp
-
-<details><summary>Abstract</summary><p>We introduce a concept of counital comodule algebra $(B,δ_B,ε_B)$ over a Hopf ${\mathbb K}$-algebra $H$, where $δ_B: B\rightarrow B \otimes H$ and $ε_B: B\rightarrow {\mathbb K}$ are coaction and counit homomorphisms, respectively. This structure gives a canonical (counital) comodule algebra map $ι_B: B \rightarrow H$. In this paper, we study in details the case $B=O_q$, and $H$ is the quantum loop algebra ${\cal L}U_qsl_2$ for ${\mathbb K}={\mathbb C}$. Here, $O_q$ is the $q$-Onsager algebra with four presentations: (i) the $q$-Dolan-Grady type; (ii) the alternating type; (iii) the root vectors type; (iv) the Drinfeld type. For $(O_q,δ_{O_q},ε_{O_q})$, in fact a 3-parameter family of counital comodule algebras, we establish a Faddeev-Reshetikhin-Takhtajan (FRT) type presentation, which is written in terms of a K-operator satisfying a reflection algebra relation. The coaction $δ_{O_q}$ (resp. $ι_{O_q}$) sends the K-operator to a `dressed' K-operator (resp. K-matrix) using Ding-Frenkel type L-operators of ${\cal L}U_qsl_2$; the counit $ε_{O_q}$ sends the K-operator to the most general (non-diagonal) solution of the reflection equation. The FRT presentation allows to compute the image via $δ_{O_q}$ and $ι_{O_q}$ of the generating functions of $O_q$ for each presentation (ii)-(iv). Moreover, the images of Lu-Wang's generating functions of $O_q$ in the so-called Drinfeld second realization ${}^{Dr}\!{\cal L}U_qsl_2$ are obtained, as well as their images via the (ordinary) coproduct of ${}^{Dr}\!{\cal L}U_qsl_2$, which enhance two theorems by Przeździecki. Finally, we apply our FRT presentation to the construction of new type $q$-characters for ${\cal L}U_qsl_2$, in imaginary root vectors of $O_q$, refining those of Frenkel-Reshetikhin, and we explain representation-theoretic meaning of such refining.</p></details>
+<details><summary>Abstract</summary><p>In the study of $q$-series, there do not seem to be any product-sum $q$-identities with an exponent in the summation of order greater than 2. We generalise the notion of the Durfee square for partitions by introducing higher-dimensional Durfee cubes. We use this new concept to derive higher-order generalisations of classical product-sum $q$-identities for certain classes of restricted and unrestricted partitions.</p></details>
 
 ---
 
-### \[<a href='https://arxiv.org/abs/2611.12868v1'>2611.12868</a>\]&nbsp; **A complete symmetric rank-two modularity classification, obtained through a sharp uniform degree bound**
+### \[<a href='https://arxiv.org/abs/2611.41550v1'>2611.41550</a>\]&nbsp; **Invariants of seven-dimensional nilpotent Lie algebras**
 
 
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Cetin Hakimoglu-Brown &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Vyacheslav M. Boyko, Kristina Yu. Leleka &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math-ph &nbsp;&nbsp;|&nbsp;&nbsp; 
 
-
-> **Comment:** 249 pages. Computational companion archived at doi:10.5281/zenodo.24062300
-
-<details><summary>Abstract</summary><p>We classify modular Nahm sums with a rational symmetric positive-definite two-by-two matrix and rational shifts. Up to coordinate exchange, every modular datum belongs to three explicit rational-point families, is a product of two modular rank-one sums, or is one of thirty-four exceptional triples on twelve matrices. The list consists of Zagier's rank-two examples, the Vlasenko--Zwegers additions and split products; no further data occur. The proof first bounds the joint degree of the distinguished Nahm point by four, using an initial degree bound of twenty-four and exact local exclusions at the prime 7. Explicit height and exponent bounds then give exhaustive arithmetic classifications in degrees one through four. Exact polynomial elimination determines all rational shifts, and published identities of q-series establish modularity of the survivors. The degree bound is sharp. The finite steps are accompanied by exact certificates, verification programs and independently implemented checks. Computational companion: https://github.com/johnngy44/math/releases</p></details>
+<details><summary>Abstract</summary><p>Using the method of moving frames, we construct polynomial functional bases of invariants for all seven-dimensional complex nilpotent Lie algebras in Seeley's classification as corrected by Gong. The use of $K$-canonical bases simplifies the successive normalization of the components of the fundamental lifted invariant. The procedure is illustrated by examples, and the resulting bases of Casimir operators are listed in a single table. The infinitesimal invariance equations are used for independent verification.</p></details>
 
 ---
 
-### \[<a href='https://arxiv.org/abs/2611.12844v1'>2611.12844</a>\]&nbsp; **On $\mathrm{HH}^1$ of blocks of finite simple group algebras**
+### \[<a href='https://arxiv.org/abs/2611.41521v1'>2611.41521</a>\]&nbsp; **Second moments and non-vanishing of Rankin--Selberg $L$-functions in the weight aspect**
 
 
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Matthew Antrobus, Lleonard Rubio y Degrassi, Can Wen &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Hui Wang, Xin Wang &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
 
-
-> **Comment:** 21 pages, comments welcome
-
-<details><summary>Abstract</summary><p>Let $G$ be a sporadic simple group, $k$ a field of positive characteristic and assume $B$ is a block of $kG$ with non-trivial defect. In this paper we prove the first Hochschild cohomology group $\mathrm{HH}^1(B)$ is non-vanishing. Furthermore, we prove that for every wild block with abelian defect of a sporadic simple group, we have that $\mathrm{HH}^1(B)$ is a solvable Lie algebra of derived length two, with non-zero maximal toral rank.</p></details>
+<details><summary>Abstract</summary><p>Fix a normalized holomorphic Hecke cusp form $g$ of level one and let $f$ range over such forms. We prove an asymptotic formula with a power-saving error term for the twisted second moment of $L(1/2,f\otimes g)$, averaged smoothly over even weights near $K$ on the scale $L$. For each fixed $1/3<δ\leq1$, the formula holds uniformly for $K^δ\leq L\leq K$ and for twist indices up to a positive power of $K$ depending on $δ$. Using a mollifier constructed from the reciprocal of the Rankin--Selberg Euler product, we show that the harmonic proportion under smooth averaging and the natural proportion over $K<k\leq K+L$ of forms $f$ with $L(1/2,f\otimes g)\ne0$ have the same explicit asymptotic lower bound $1-(1+\min\{(3δ-1)/12,25/174\})^{-3}$.</p></details>
 
 ---
 
-### \[<a href='https://arxiv.org/abs/2611.12776v1'>2611.12776</a>\]&nbsp; **Why the non-abelian Gyarmati--Matolcsi--Ruzsa inequality does not generally work: mechanisms and explicit examples**
+### \[<a href='https://arxiv.org/abs/2611.41508v1'>2611.41508</a>\]&nbsp; **Modular Curves $X_0(N)$ with gonality $7$**
 
 
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Christian Elsholtz &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Petar Orlić &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
 
-<details><summary>Abstract</summary><p>For finite sets in a commutative semigroup, Gyarmati, Matolcsi and Ruzsa proved $$ |A_1+\dots+A_n|^{n-1}\ \le\ \prod_{i=1}^n|A_1+\dots+A_{i-1}+A_{i+1}+\dots+A_n| . $$ They asked whether in an arbitrary group $$ |A_1\cdots A_n|^{n-1}\ \le\ \prod_{i=1}^n\ \max_{a\in A_i}\,|A_1\cdots A_{i-1}\,a\,A_{i+1}\cdots A_n| , $$ where each omitted set is replaced by the largest slice obtained by fixing one of its elements. Nair, Namayandeh and Zhu proved that this inequality does not hold when $n=4$ and $G=D_4^{14}$, of group order $8^{14}$. We develop its double-coset mechanism and construct counterexamples in many other groups. For $n=4$, the smallest group found has order $518\,400$, namely $A_6^2\times C_2^2$; no absolute minimality is claimed. For $n=6$ there is a witness in a group of order $1728$, for $n=10$ a class-three $3$-group of order $243$ suffices, and for $n=4$ a single class-two $2$-group of order $2^{23}$ works. We also obtain torsion-free examples. The violation ratio $R_n=|A_1\cdots A_n|^{n-1}/\prod_iN_i$ is greater than one exactly when the inequality fails; explicit four-set constructions attain $R_4\approx1.29$ in $A_8^2$, and a larger ratio of about $1.43$ is reported for $A_{10}^2$. For every $n\ge4$, the inequality holds in all direct powers of $G$ precisely when $G$ is abelian. For $n\ge2$ the optimal exponent $θ_n$ is the infimum of $\log(\prod_iN_i)/\log|A_1\cdots A_n|$ over products of size at least two. We obtain $2\leθ_n\le n-1.0768$, and an infinite family in $C_3*C_3$ shows $θ_n\le n-1-δ$ for every $δ<5-2\log_25\approx0.3561$ and all sufficiently large $n$.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/1512.07079v2'>1512.07079</a>\]&nbsp; **Estimates for the Number of Solutions of Algebraic Diophantine Equations: From the Circle Method to the Manin Conjecture**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Victor Volfson &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 36 pages. v2: Part 1 is corrected version of the original paper; Part 2 is new material on analytic compensation for Manin log conjecture and certified intervals for integral points on log Fano varieties
-
-<details><summary>Abstract</summary><p>This work continues the research of the author on estimates for the number of solutions of algebraic diophantine equations by means of the circle method and develops this line in the geometric direction, towards counting integral points on log Fano varieties. It consists of two parts. Part 1 is the corrected version of the previous work. For diagonal equations $c_1x^{k_1} +...+c_sx^{k_s} = n$ with natural coefficients, upper asymptotic estimates for the number of natural solutions in the range $s \leq 2^k$, where the classical asymptotics is not applicable, are obtained by the circle method and the Hua lemma. The estimates are refined for $s = 2,3,4$ and various $k_i$; in the range $s > 2^k$ they agree with the classical ones. Part 2 develops the same line: from counting solutions of equations to counting integral points on log Fano varieties, where the circle method fails because of insuf ficient dimension. In the log case, the product in the Peyre constant diverges as a harmonic series. A method of analytic compensation is introduced that cancels the divergent term and returns the problem to the range of applicability of the standard scheme. The main result is a method for computing the Peyre log constant with guar anteed accuracy and certified intervals for the number of integral points whenever an estimate of the remainder of the asymptotics is known. The log constant is computable unconditionally, without the Manin conjecture; the conjecture is needed only to interpret it as the leading term of the asymptotics. An experimental verification for the algebraic torus and the Fermat cubic surface is presented.</p></details>
+<details><summary>Abstract</summary><p>In this paper we determine all modular curves $X_0(N)$ with $\mathbb Q$-gonality equal to $7$. It turns out that there is only one such curve, namely $X_0(133)$. We also fix two previously incorrect results about the gonality of $X_0(N)$.</p></details>
 
 ---
 
-### \[<a href='https://arxiv.org/abs/2611.12756v1'>2611.12756</a>\]&nbsp; **On the higher-order Titchmarsh divisor problem**
+### \[<a href='https://arxiv.org/abs/2611.41487v1'>2611.41487</a>\]&nbsp; **Multiplication from comultiplication in modified quantum groups**
 
 
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Guangwei Hu, Guangshi Lü, Zhiwei Wang, Jie Wu &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>For every fixed integer $k\geq2$ and every fixed nonzero integer $h$, we prove that, as $x\to\infty$, \begin{equation*} \sum_{x<n\leq2x}Λ(n)τ_k(n+h) \sim C_{k,h}x(\log x)^{k-1}, \end{equation*} where $τ_k$ is the $k$-fold divisor function and $C_{k,h}>0$ is a constant depending only on $k$ and $h$.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.12751v1'>2611.12751</a>\]&nbsp; **Functorial Homological Mirror Symmetry for Acyclic Cluster Varieties**
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Jiepeng Fang, Xuhua He &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.QA &nbsp;&nbsp;|&nbsp;&nbsp; 
 
 
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Josephine Hlavinka &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.AG &nbsp;&nbsp;|&nbsp;&nbsp; 
+> **Comment:** 17 pages
 
-
-> **Comment:** 54 pages, 8 figures. Comments welcome!
-
-<details><summary>Abstract</summary><p>We introduce the formalism of cluster models, a class of log Calabi-Yau varieties obtained from smooth quasi-affine toric varieties by iterated affine blowups along non-toric codimension 2 centers determined by a really full rank quiver. Cluster models include the truncated cluster varieties of Gross, Hacking, and Keel with respect to really full rank quivers, all really full rank acyclic cluster varieties, and all open toric subvarieties of $\mathbb{C}^n\times(\mathbb{C}^*)^m$. We then construct mirrors to cluster models via iterated Weinstein handle attachments to toric mirrors, so that the corresponding skeleta acquire compact pieces, and we prove homological mirror symmetry for all cluster models, compatibly with freezing, deleting, and contracting vertices of the quiver. This extends toric mirror symmetry and its naturalities beyond the cotangent bundle. In particular, we obtain homological mirror symmetry for all really full rank acyclic cluster varieties. We develop this package with a view towards conjectures of Marsh, Rietsch, and Williams about mirror symmetry for Grassmannians and closed positroid varieties. Motivated by these, we also conjecture that open positroid varieties are self-mirror. Assuming a natural ansatz, we prove this for a class of positroid varieties that includes nontrivial cells in every Grassmannian and all cells in finite-type Grassmannians. Towards this end we introduce a new combinatorial input, the notion of weak $k$-booleanness for permutations and braids.</p></details>
+<details><summary>Abstract</summary><p>We establish an identity relating the multiplication in a modified quantum group with the comultiplication in a larger one, both expressed in Lusztig's canonical bases. In symmetric type, the coefficients in the product of two canonical basis elements of the modified quantum group occur, term for term, in the coproduct of a single canonical basis element of the larger one. Combined with our earlier positivity theorem for comultiplication, this proves Lusztig's conjecture that the structure constants of the multiplication are Laurent polynomials with nonnegative integer coefficients for every symmetric Cartan datum.</p></details>
 
 ---
 
-### \[<a href='https://arxiv.org/abs/2208.14334v5'>2208.14334</a>\]&nbsp; **Doubly Sequenceable Groups**
+### \[<a href='https://arxiv.org/abs/2611.41485v1'>2611.41485</a>\]&nbsp; **Non-commutative crepant resolutions and stability conditions via reduction modulo regular sequences**
 
 
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Mohammad Javaheri &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.GR &nbsp;&nbsp;|&nbsp;&nbsp; 
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Issei Enomoto &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.AC &nbsp;&nbsp;|&nbsp;&nbsp; 
 
 
-> **Comment:** This is a revised version of a published article
+> **Comment:** 36 pages
 
-<details><summary>Abstract</summary><p>Given a sequence ${\bf g}: g_0,\dots,g_m$ in a finite group $G$ with $g_0=1_G$, let $\bar{\bf g}:\bar g_0,\dots,\bar g_m$ be the sequence of consecutive quotients of $\bf g$, defined by $\bar g_0=1_G$ and $\bar g_i=g_{i-1}^{-1}g_i$ for $1\le i\le m$. We say that $G$ is \emph{doubly sequenceable} if there exists a sequence $\bf g$ in $G$ such that every element of $G$ appears exactly twice in each of $\bf g$ and $\bar{\bf g}$; such a sequence is \emph{cyclic} if its last term is $1_G$. We show that every group that is abelian, of odd order, sequenceable, R-sequenceable, or terraced has a cyclic double sequencing, and that a group is terraced if and only if it has a palindromic cyclic double sequencing. We show that if $H$ is a group of odd order or a sequenceable group and $K$ is an abelian group, then $H\times K$ has a cyclic double sequencing. We also show that if $H$ has a cyclic double sequencing and $K$ is an abelian group with no direct summand of order $2$, then $H\times K$ has a cyclic double sequencing, and we extend this to terraced groups $H$ and abelian groups $K$ with at most six direct summands of order $2$. Consequently, complete double Latin squares exist for every order, and the double sequencing conjecture holds for all groups of order at most $87$ except possibly $64$, and for all sufficiently large groups.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.12724v1'>2611.12724</a>\]&nbsp; **A relative trace formula for the orthogonal Gan-Gross-Prasad model and the proof of its fundamental lemma**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Zhengyu Mao, Chen Wan &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>In this paper, we propose a comparison of relative trace formulas to study the Gan--Gross--Prasad conjecture. We unfold the relative trace formulas, match their regular orbits, and formulate the corresponding fundamental lemma and smooth transfer conjecture. Finally, we prove the fundamental lemma for the unit element of the Hecke algebra.</p></details>
+<details><summary>Abstract</summary><p>In this paper, we investigate the behavior of NCCRs, MMAs, and spaces of stability conditions under reduction modulo regular sequences. Let $R$ be a complete Gorenstein normal local domain, and let $t_1,\dots,t_m$ be an $R$-regular sequence. We set $\overline{R}:=R/(t_1,\ldots,t_m)$ and $\overline{(-)}:=(-)\otimes_R\overline{R}$, and assume that $\overline{R}$ is a normal domain of dimension at least two. First, we prove that, for a Cohen--Macaulay modifying $R$-module $M$, if $\overline{M}$ gives an NCCR of $\overline{R}$ (respectively, if $\overline{M}$ is a maximal modifying $\overline{R}$-module), then $M$ gives an NCCR of $R$ (respectively, $M$ is a maximal modifying $R$-module). These results can be regarded as a noncommutative analogue of the fact that a Noetherian local ring is regular if its quotient by a regular element is regular. Next, suppose that $\overline{R}$ is a three-dimensional isolated singularity and that there exists a Cohen--Macaulay maximal modifying $R$-module $M$ such that $\overline{M}$ is a maximal modifying $\overline{R}$-module. In this setting, we establish a reduction theory from higher-dimensional singularities $R$ to three-dimensional singularities $\overline{R}$. We first establish a natural bijection between maximal modifying $R$-modules and maximal modifying $\overline{R}$-modules that preserves mutation. Furthermore, using a construction similar to that of Iyama--Wemyss, we construct tilting modules over maximal modifying algebras of $R$. As an application, we obtain an Adachi--Iyama--Reiten-type correspondence between Cohen--Macaulay modifying $R$-modules and two-term silting complexes over $\underline{\mathrm{End}}_R(M)$. Finally, we prove that suitable subspaces of the spaces of Bridgeland stability conditions associated with $\mathrm{End}_R(M)$ and $\mathrm{End}_{\overline{R}}(\overline{M})$ are isomorphic.</p></details>
 
 ---
 
-### \[<a href='https://arxiv.org/abs/2611.12723v1'>2611.12723</a>\]&nbsp; **Classification of quasi-lisse simple affine vertex algebras**
+### \[<a href='https://arxiv.org/abs/2611.41480v1'>2611.41480</a>\]&nbsp; **Graded Higgs categories**
 
 
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Drazen Adamovic, Xuanzhong Dai, Kaiwen Sun &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Li Fan, Yilin Wu &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
 
 
-> **Comment:** 126 pages, latex
+> **Comment:** 59 pages
 
-<details><summary>Abstract</summary><p>We classify all noncritical levels $k$ for which the simple affine vertex algebra $L_k(\mathfrak{g})$ is quasi-lisse, for every finite-dimensional complex simple Lie algebra $\mathfrak{g}$. We prove that Fiebig's equivalence between the corresponding noncritical blocks of category $\mathcal{O}$ identifies the relevant parabolic Wakimoto modules and the homomorphisms from the corresponding universal affine vertex algebras. Combining this compatibility with a characterization of semisimple points in associated varieties, we establish that for coprime positive integers $p,q$, $L_{-h^\vee+p/q}(\mathfrak{g})$ is quasi-lisse if and only if $L_{-h^\vee+p/\gcd(q,r)}(\mathfrak{g})$ is quasi-lisse, where $r$ is the lacing number of $\mathfrak{g}$. The classification at the resulting levels is obtained using Drinfeld--Sokolov reduction, singular vectors and relations in the reductions of the maximal ideals of $V^k(\mathfrak{g})$. We also determine the associated varieties at the quasi-lisse levels for all $\mathfrak{g}$ of rank at most six and for $E_7$ and $E_8$.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.12679v1'>2611.12679</a>\]&nbsp; **Counter-examples to Conjectures on NCCRs via a Reductive McKay Correspondence**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Matthew Satriano, Jeremy Usatine &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.AG &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>We disprove three conjectures appearing in Van den Bergh's plenary ICM survey, posed by De Deyn and Van den Bergh, which concern the interplay between non-commutative crepant resolutions (NCCRs) and the stringy Euler characteristic. Our counter-examples are applications of a new McKay correspondence for reductive groups that we prove in this paper, extending the classical McKay correspondence for finite groups. We obtain explicit formulas for the stringy $E$-functions of reductive quotients in terms of the Weyl group action and stringy $E$-functions of toric varieties; we also obtain an equivalent formula expressed as an integral of the age function over Weyl-fixed loci of a compact real torus. For symmetric representations, our expressions are related to arithmetic Tutte polynomials, yielding combinatorial formulas for the stringy Euler characteristic.</p></details>
+<details><summary>Abstract</summary><p>Let $ A=\bigoplus_{p\leqslant0,q\leqslant0}A_p^q$ be a differential bigraded algebra and let $e\in A_0^0$ be a closed idempotent. We develop a graded version of relative cluster categories and Higgs categories in which the cohomological and Adams gradings are coupled by a non-decreasing function $ f:\mathbb Z\longrightarrow\mathbb Z.$ The associated family $\mathcal M_f = \mathrm{add}\{A(-p)[f(p)]\mid p\in\mathbb Z\}$ defines a silting subcategory and an adjacent $t$-structure. Under suitable relative Serre-duality and approximation hypotheses, we construct a graded Higgs category $\mathcal H_{f}^{\mathbb Z}(A,e)$ and prove that it is Frobenius extriangulated, with projective-injective subcategory $\mathcal P_f = \mathrm{add}\{eA(-p)[f(p)]\mid p\in\mathbb Z\}.$ Its stable category is triangle equivalent to the graded cluster category of the graded derived quotient $B=A/^{\mathbf L}AeA.$ It has relative Serre functor $(-)_α(a)[d].$ If $f(p)-f(p-a)=r$, $\forall p\in\mathbb{Z}$, then $\mathcal M_f$ is a $(d+r)$-cluster-tilting subcategory. Examples arise from Keller--Scherotzke's work on graded singular Nakajima categories and from Iyama--Takahashi's work on graded maximal Cohen-Macaulay modules over isolated singularities. Finally, when $B$ has positive Gorenstein parameter and $B_{0}$ is proper, we construct a finite Beilinson-type silting generator of its graded cluster category and obtain a derived Morita description.</p></details>
 
 ---
 
-### \[<a href='https://arxiv.org/abs/2611.12608v1'>2611.12608</a>\]&nbsp; **On the Cohomological Amplitude of the Locally Analytic Jacquet--Langlands Functor**
+### \[<a href='https://arxiv.org/abs/2611.41471v1'>2611.41471</a>\]&nbsp; **Modular knots obey the Chebotarev law for compact Lie groups**
 
 
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Yu Xiao &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.AG &nbsp;&nbsp;|&nbsp;&nbsp; 
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Jun Ueki &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.GT &nbsp;&nbsp;|&nbsp;&nbsp; 
 
 
-> **Comment:** 35 pages, no figures
+> **Comment:** 27 pages, 2 figures; a sequel to arXiv:2105.10745v6
 
-<details><summary>Abstract</summary><p>We prove a local cohomological bound $RΓ_{\mathrm{pro\acute et}}(X,\mathcal F)\in D^{[0,\dim X]}$ for a pro-étale sheaf with a derived $p$-complete integral lattice whose modulo $p^m$ reductions are filtered colimits of finite local systems on an affinoid topologically of finite type over $C$. For $G=\mathrm{GL}_n(F)$, with $n\geq2$ and $F/\mathbb Q_p$ finite, we apply these local bounds to variants of Scholze's Jacquet--Langlands functor $\mathrm{JL}_\mathscr{B}(Π):= RΓ_{\mathrm{pro\acute et}}(\mathbb{P}^{n-1}_C,\mathcal{F}_Π\otimes^{L, \square}_{\mathbb{Q}_p}\mathscr{B})$ for $\mathscr{B}\in\{\mathbb{Q}_p, \widehat{\mathscr{O}}, \mathbb{B}_J\}$ and Banach or compact-type LB representations $Π$ of $G$, obtaining $\mathrm{JL}_{\mathscr{B}}(Π)\in D^{[0,2(n-1)]}$ for each choice of $\mathscr{B}$. We also prove that for arbitrary continuous principal series $I(η)=(\mathrm{Ind}_B^Gη)^{\mathrm{cont}}$, we have $\mathrm{JL}(\mathrm{Ind}_B^Gη)\in D^{[0, n]}$, while $\mathrm{JL}_{\widehat{\mathscr{O}}}(I(η)),\mathrm{JL}_{\mathbb{B}_J}(I(η))\in D^{[0, n-1]}$.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2609.24114v3'>2609.24114</a>\]&nbsp; **Imaginary Non-CM Fields of $2$-Power Degree**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Farahnaz Amiri &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>We establish a new method for the study of imaginary non-CM fields of arbitrary \(2\)-power degree and class number one. In particular, we show that for degrees greater than \(16\), dihedral fields either lie in the ray class field of one of the three imaginary quadratic fields \(\mathbb{Q}(\sqrt{-2})\), \(\mathbb{Q}(\sqrt{-3})\),\(\mathbb{Q}(\sqrt{-19})\),\(\mathbb{Q}(\sqrt{-43})\), \(\mathbb{Q}(\sqrt{-67})\), whose conductor is supported only on primes dividing \(2\), with explicit upper bounds on the relevant exponents, or are Hilbert class fields of imaginary quadratic fields. We also give a complete classification of the \(161\) imaginary non-CM fields of degree \(16\) with class number one, providing explicit tables of defining polynomials, Galois groups, base fields, and conductors. These \(161\) non-CM fields, together with the six CM fields classified by Louboutin and Okazaki \cite{lou7}, complete the classification of all imaginary fields of degree \(16\) with class number one. For CM fields, the problem reduces to computing relative class numbers via analytic class number formulae, whereas for non-CM fields the absence of a totally real subfield of index \(2\) requires a different approach and leads to a richer variety of Galois groups and ramification patterns.</p></details>
+<details><summary>Abstract</summary><p>The modular knots are the closed orbits of the geodesic flow on the complement of a trefoil in $S^{3}$. McMullen proved that the closed orbits of a mixing pseudo-Anosov flow on a closed $3$-manifold obey the Chebotarev law for a compact Lie group whose identity component is semisimple. For the modular knots ordered by the trace, we remove the assumption on the group: the cusp, along which the linking numbers grow linearly while the hyperbolic lengths grow logarithmically, prevents any character from being a function of the length. For the generic and for the combinatorial ordering we determine the exceptions: by the criterion of Parry and Pollicott, the law fails exactly for the characters that are functions of the length, and then the Frobenius classes are still equidistributed in the fibers over the torus of these characters and in logarithmic density. For $\mathrm{SU}(2)$ the traces obey the Sato--Tate law.</p></details>
 
 ---
 
-### \[<a href='https://arxiv.org/abs/2603.17286v3'>2603.17286</a>\]&nbsp; **Counting subalgebras of $\mathfrak{o}^n$**
+### \[<a href='https://arxiv.org/abs/2611.41465v1'>2611.41465</a>\]&nbsp; **Unobstructed Deformation Rings, Residual Ramification, and Modular Degrees in the Level Aspect**
 
 
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Aaron Blas Pereda, Diego Sulca &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Bartu Bingol &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
 
 
-> **Comment:** 56 pages; added two sections on finite-field systems and the enumeration of irreducible unital subalgebras of $\mathfrak{o}^n$ of indices $q^{n+2}$ and $q^{n+3}$, and of unital subalgebras of index $q^9$
+> **Comment:** 16 pages, 8 tables
 
-<details><summary>Abstract</summary><p>Let $\mathfrak{o}$ be a compact discrete valuation ring with residue field $\mathbb{F}_q$. We study the cotype zeta function of finite-index subalgebras of $\mathfrak{o}^n$ by adapting an approach developed by Voll for more general algebras. For each $\emptyset\neq I\subseteq\{1,\ldots,n-1\}$, we express the generating series counting subalgebras whose elementary divisor valuations, listed in decreasing order, have jumps precisely at the positions in $I$ as a finite weighted sum of $\mathfrak{o}$-adic integrals. We compute these integrals in several cases, obtaining explicit formulas for the generating series associated with every singleton set $I$ in arbitrary rank. We also obtain the cotype zeta function of unital subalgebras of $\mathfrak{o}^4$. As a by-product, we obtain a universal lower bound for the abscissa of convergence of the subalgebra zeta function of any $\mathfrak{o}$-algebra that is free of rank $n$ as an $\mathfrak{o}$-module. We also establish several results concerning the uniformity problem for the subalgebra zeta function of \(\mathfrak{o}^n\). To do so, we study two systems of polynomial equations over the residue field and apply the results to derive the number of irreducible unital subalgebras of $\mathfrak{o}^n$ of index $q^e$, for $e\leq n+3$. Finally, we use the decomposition of subalgebras into local factors to obtain the number of unital subalgebras of $\mathfrak{o}^n$ of index $q^e$ for $e\leq 9$. For each fixed $n$, these subalgebra counts are universal polynomials in $q$.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.12549v1'>2611.12549</a>\]&nbsp; **The finite projective classification of complex spinors via momentum maps**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Bartłomiej Sikorski, Adam Sawicki &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math-ph &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>We describe the projective orbits of complex spinors from the point of view of the momentum map. We treat the irreducible spin modules in odd dimensions 1,3,5,7,9,11 and the half-spin modules in even dimensions 2,4,6,8,10,12,14, which are the only cases with finitely many orbits. In the Clifford--Fock model, we construct representatives as sums of pure basis spinors, and the coefficients are chosen so that the representative is a critical point of the squared norm of the momentum map. The resulting momentum values in a fixed Weyl chamber distinguish the orbits. Completeness follows from Vinberg's theory of graded Lie algebras and stabilizer actions, independently of the classical spinor classifications. We recover the classical counts of 1,1,1,2,3,5 orbits in the odd cases and 1,1,1,2,2,4,9 in the even cases, and compute the projective dimension of every orbit. In dimension fourteen we also determine the closure order of the orbits, using the fact that the minimum of the squared momentum norm increases strictly under degeneration.</p></details>
+<details><summary>Abstract</summary><p>Fix a prime $p \geq 5$. For elliptic curves $E/\mathbb{Q}$ with good reduction at $p$, we study how often the deformation ring $R_{E,p}$ of Ray and Weston is unobstructed. Ordering all curves by height, we prove that the number of unobstructed curves of height at most $X$ is bounded by a constant multiple of $X^{5/6}(\log X)^{-2/(p-1)}$. Using theorems of Mazur and Yasuda, we show that the local conditions defining the Ray-Weston family force $E[p]$ to be absolutely irreducible. Within this family, curves whose mod-$p$ representation is unramified at a bad prime are always obstructed and have $p$ dividing the modular degree. On the complement, data for all $2{,}164{,}260$ isogeny classes of conductor at most $500{,}000$, together with an Euler characteristic heuristic, suggest that $p$ divides the modular degree with the Cohen-Lenstra frequency of Watkins, with no detectable dependence on the number of bad primes.</p></details>
 
 ---
 
-### \[<a href='https://arxiv.org/abs/2608.20203v3'>2608.20203</a>\]&nbsp; **The arithmetic de Rham stack**
+### \[<a href='https://arxiv.org/abs/2611.41437v1'>2611.41437</a>\]&nbsp; **Cartier base change and specialization of smooth formal groups**
 
 
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Junhui Qin &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.AG &nbsp;&nbsp;|&nbsp;&nbsp; 
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Yuan Yang &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
 
 
-> **Comment:** 85 pages. New version with minor corrections. Comments welcome!
+> **Comment:** 17 pages
 
-<details><summary>Abstract</summary><p>We define and study the arithmetic de Rham stack $X^{\mathrm{arith}}$ of a scheme $X$ over a field of characteristic $p$, and analyze its relation with related stacks such as the Hyodo--Kato stack. We show that $X^{\mathrm{arith}}$ gives a stack-theoretic approach to rigid cohomology and its coefficients, known as overconvergent isocrystals and arithmetic $D$-modules, which avoids the long-standing problem of frame-choosing in earlier approaches. We finally give some arithmetic applications of our formalism, such as a proof of Berthelot's conjecture on the preservation of overconvergent isocrystals by smooth proper pushforward.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.12541v1'>2611.12541</a>\]&nbsp; **Independence of Hasse--Weil $L$-functions over rings of Dirichlet series**
-
-
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Sho Yoshikawa &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-
-> **Comment:** 23 pages
-
-<details><summary>Abstract</summary><p>We study linear and algebraic independence of Hasse--Weil $L$-functions of abelian varieties over $\mathbb{Q}$, with Dirichlet series as coefficients. For nonzero varieties that are pairwise non-isogenous over $\overline{\mathbb{Q}}$, we prove that their $L$-functions with arbitrary Dirichlet twists, together with all their derivatives and $1$, are linearly independent when the coefficient series use only primes from a set of natural density zero. For untwisted $L$-functions, this independence is equivalent to the condition that the varieties are pairwise non-isogenous over $\mathbb{Q}$. If the individual monodromy groups are connected, the result for varieties that are pairwise non-isogenous over $\overline{\mathbb{Q}}$ extends to larger coefficient rings: the prime supports of coefficients are unrestricted outside a prescribed set of positive upper natural density and meet it in a set of natural density zero. We also characterize algebraic independence of untwisted $L$-functions in terms of the multiplicities of the simple isogeny factors of the varieties. The proofs combine an arithmetic-function lemma of Kaczorowski--Molteni--Perelli with Frobenius density arguments and require no analytic continuation or automorphy.</p></details>
+<details><summary>Abstract</summary><p>Let $G$ be a smooth commutative formal group over a local domain of characteristic $p>0$. We prove that under specialization the dimensions of the $p^m$-torsion subgroups of $G$ can only increase, and that the Newton polygon of the $p$-divisible part, continued by a ray of slope one, can only rise. The proof compares the orders of the finite group schemes $\ker(\mathrm{Fr}^n)\cap G[p^m]$ on the two fibres. We then study Cartier modules over perfect rings. The quotients $M/V^nM$ of the Cartier module commute with extension of Witt scalars. This gives semicontinuity of the lengths of $M/(V^nM+p^mM)$ without error terms, and a second proof of the inequalities for families over $k[[t]]$. The full Cartier module does not commute with this base change, already for $\widehat{\mathbf{G}}_a$. Finally, we construct explicit families realizing the specializations $\widehat{\mathbf{G}}_m\times\widehat{W}_r\rightsquigarrow\widehat{W}_{r+1}$ and $\widehat{W}_a\times\widehat{W}_b\rightsquigarrow\widehat{W}_{a-1}\times\widehat{W}_{b+1}$ for $a\geq b+2$. For $\widehat{\mathbf{G}}_m\times\widehat{\mathbf{G}}_a\rightsquigarrow\widehat{W}_2$ we give a polynomial formal group law over $\mathbf{F}_p[t]$.</p></details>
 
 ---
 
-### \[<a href='https://arxiv.org/abs/2606.04508v2'>2606.04508</a>\]&nbsp; **Weighted Recursions for Hurwitz Class Numbers**
+### \[<a href='https://arxiv.org/abs/2611.41429v1'>2611.41429</a>\]&nbsp; **Quantum Grassmannians and Quantum Grothendieck Rings in Type A**
 
 
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Matthew Ortiz, Martin Raum, Olav K. Richter &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
-
-<details><summary>Abstract</summary><p>We establish new recursions for Hurwitz class numbers with polynomial weights. In contrast to previous recursions, our results decouple class numbers of even and odd discriminants. Our main tool is the vector-valued holomorphic projection operator applied to mock modular forms. We invoke representation theory to connect the relevant spaces of vector-valued modular forms to spaces of classical new and old forms. We thereby leverage the vanishing of spaces of vector-valued cusp forms not available in the scalar case.</p></details>
-
----
-
-### \[<a href='https://arxiv.org/abs/2611.12528v1'>2611.12528</a>\]&nbsp; **Ternary quadratic genera and generalized Hurwitz class numbers via quaternion orders**
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Jian-Rong Li &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
 
 
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Yifan Luo, Tianze Wang, Haigang Zhou &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+> **Comment:** 44 pages
 
-<details><summary>Abstract</summary><p>We classify the genera of primitive positive definite ternary quadratic forms in the extremal cases of Lehman's level and discriminant conditions. The genera are parametrized by their level, discriminant, and genus conductor, which also distinguishes local forms having the same isotropy. Using the correspondence with quaternion orders of level $(N_1,N_2)$, we express their weighted representation numbers and class numbers in terms of generalized modified Hurwitz class numbers. The formulas allow arbitrary admissible prime power exponents and include the additional genera obtained by Watson's transformation. As an application, we determine all $255$ one-class genera in these families and give an explicit representation formula for each. Of these formulas, $110$ concern nonsquarefree $N_1N_2$.</p></details>
+<details><summary>Abstract</summary><p>Hernandez and Leclerc established an isomorphism between the Grothendieck ring of the category $\mathcal C_\ell$ in type $A$ and a quotient of the homogeneous coordinate ring of a Grassmannian. Chang, Duan, Fraser, and the author further studied this isomorphism using semistandard Young tableaux and obtained explicit formulas for the basis of this quotient corresponding to simple modules, where the non-wrapping consecutive Plücker coordinates are set to $1$. The passage to the quantum setting is nontrivial since the non-wrapping consecutive quantum Plücker coordinates are not central in general and cannot simply be specialized to $1$ as in the classical case. We construct a cocycle twist of the quantum Grassmannian under which these coordinates become central and specialize them to suitable powers of the deformation parameter. We establish an explicit isomorphism between the resulting quotient and the quantum Grothendieck ring of $\mathcal C_\ell$ and determine the images of all dual canonical basis elements. Combining this isomorphism with the basis transition formula of Brundan, we obtain an explicit formula for the $(q,t)$-characters of arbitrary simple modules in $\mathcal C_\ell$ in terms of fundamental $(q,t)$-characters and Kazhdan--Lusztig polynomials of symmetric groups. We also construct a normalized quantum cyclic shift which acts on the dual canonical basis of the quantum Grassmannian by Schützenberger promotion and describe the images of the shifted basis elements in the central quotient. After localization at the images of the wrapping consecutive quantum Plücker coordinates, a frozen-variable correction of the normalized quantum cyclic shift yields quantum cluster quasi-automorphisms of the localized quotient and the localized quantum Grothendieck ring, which permute their respective localized dual canonical and canonical bases.</p></details>
 
 ---
 
-### \[<a href='https://arxiv.org/abs/2611.07303v2'>2611.07303</a>\]&nbsp; **Gaps in the Most Frequent Sizes of Integer Sumsets**
+### \[<a href='https://arxiv.org/abs/2611.41414v1'>2611.41414</a>\]&nbsp; **Hausdorff dimension of quantitative multiple recurrence sets for $β$-transformations I: integer bases and return times $2n$ and $3n$**
 
 
- &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-09 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Saad A. Awan, Steven J. Miller, Linh Nguyen, Steven Senger, Elvis Wong &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.CO &nbsp;&nbsp;|&nbsp;&nbsp; 
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Lingmin Liao, Wen Ping, Na Yuan &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.DS &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+<details><summary>Abstract</summary><p>Let $β>1$. The $β$-transformation on $[0,1)$ is defined by $T_βx=βx-\lfloor βx\rfloor$. Suppose $β=b$ is an integer. For fixed $v_1,v_2\ge0$, we obtain the Hausdorff dimension of the quantitative multiple recurrence set with return times $2n$ and $3n$, i.e., the set of points $x\in[0,1)$ for which $|T_b^{2n}x-x|<b^{-v_1n}$ and $|T_b^{3n}x-x|<b^{-v_2n}$ hold simultaneously for infinitely many $n\in\mathbb N$. In a companion paper, we consider general non-integer bases $β>1$ and study multiple recurrence sets with return times $pn$ and $qn$, for arbitrary fixed integers $1\leq p<q$ and general return rate functions $ψ_1,ψ_2:\mathbb N\to(0,\infty)$.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.41394v1'>2611.41394</a>\]&nbsp; **Stratified algebras, stratifying recollements and Iwanaga--Gorenstein algebras**
 
 
-> **Comment:** 19 pages. Lean 4 formalization included as ancillary files
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Yiping Chen, Tiago Cruz, Steffen Koenig &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
 
-<details><summary>Abstract</summary><p>Nathanson observed that, for four-element sets $A$ of integers, the most frequent sizes of the iterated sumset $hA$ are separated by triangular numbers. Senger proved this and suggested an analogue for larger sets. We establish this pattern for $k$-element subsets of $\{1,\ldots,q\}$, for every fixed $k\geq3$, where $h\geq2$ is either fixed or grows slower than $q^{1/(2k-1)}$. As $q\to\infty$, almost every such set has the largest possible $h$-fold sumset, and almost every exception has one of $h-1$ explicit smaller sizes. The differences between consecutive sizes among these $h$ values are consecutive $(k-2)$-dimensional simplex numbers.</p></details>
+
+> **Comment:** 25 pages, comments are welcome!
+
+<details><summary>Abstract</summary><p>The standardly stratified algebras with finite global dimension are known to be exactly the quasi-hereditary algebras. In this article, we investigate the more general class of standardly stratified algebras that are Iwanaga--Gorenstein. For Iwanaga--Gorenstein algebras we prove that the concepts of properly stratified and standardly stratified coincide. Our main strategy is to characterise standardly stratified algebras via iterated half recollements of bounded derived categories and to prove that stratifying recollements of unbounded derived categories that restrict to half recollements of bounded derived categories can be lifted to full recollements of bounded derived categories when all the algebras involved are Iwanaga--Gorenstein.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.41380v1'>2611.41380</a>\]&nbsp; **Gowers Uniformity and Pointwise (Non-)Convergence of Weighted Ergodic Averages**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Félix Brokering Pinilla, Ben Krause &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.DS &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 58p
+
+<details><summary>Abstract</summary><p>We study weighted ergodic averages of the form $$\frac{1}{N}\sum_{n=1}^{N}w(n)f(T^nx),$$ where $(X,μ,T)$ is a measure preserving system, $f\in L^{\infty}(μ)$ and $w\colon \mathbb{Z}\to \mathbb{C}$ is a bounded weight. If for some $s\geq 2$, $\varepsilon>0$ and a finite constant $C_{\varepsilon,s}>0$ $$\lVert w \rVert_{U^s[N]} \leq C_{\varepsilon,s}(\log N)^{-1/2^s-\varepsilon}$$ for all $N\geq 2$, then the averages above converge almost surely; we prove that this result is sharp by constructing a $1$-bounded weight whose Gowers norms are all simultaneously bounded by $(\log N)^{-1/2^s}$ up to an arbitrarily slowly growing factor, but whose weighted ergodic averages oscillate between $-1$ and $1$ almost everywhere in a suitable system. In fact, we show that the property of failure of pointwise convergence is highly "generic" among bounded weights. The core idea behind the construction is to use multiplicative characters to build character words which preserve earlier patterns on long blocks while gaining strong cancellation at every order.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.41233v1'>2611.41233</a>\]&nbsp; **Thin modules for Quantum Toroidal $\mathfrak{gl}_n$**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Maico Freitas, Evgeny Mukhin &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.QA &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** Latex, 47 pages
+
+<details><summary>Abstract</summary><p>We develop tools for a systematic study of irreducible thin modules over the quantum toroidal algebra $\mathcal{E}_n$ of type $\mathfrak{gl}_n$. As a result, we give a full classification and explicit construction of irreducible thin $\mathcal{E}_n$-modules whose restriction to every quantum affine $\mathfrak{sl}_2$ is a sum of finite-dimensional modules. We also apply our method to construct and study irreducible thin modules for the shifted quantum toroidal algebras $\mathcal{E}_{n,\boldsymbol{s}}$ of type $\mathfrak{gl}_n$.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.41193v1'>2611.41193</a>\]&nbsp; **The Harish-Chandra centre and the Azumaya locus of the second Witt--Jacobson Lie algebra**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Chao Ma, Alexander Premet &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 22 pages
+
+<details><summary>Abstract</summary><p>Let $\mathcal{L}$ be the derivation algebra of the truncated polynomial ring $k[X,Y]/(X^p, Y^p)$ over an algebraically closed field of characteristic $p>3$. We give an explicit presentation of the centre $Z$ of the universal enveloping algebra $U(\mathcal{L})$ and determine its singularities. As a consequence, we describe the Azumaya locus of $Z$.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.41164v1'>2611.41164</a>\]&nbsp; **Tilting and Cluster Tilting for Noncommutative Isolated Quadric Hypersurface Singularities**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Xuyang Chen, Haonan Li, Quanshui Wu &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 38 pages, 2 tables. Comments welcome
+
+<details><summary>Abstract</summary><p>We study tilting objects and cluster tilting modules for noncommutative isolated quadric hypersurface singularities $A$ over an algebraically closed field $\mathbb{k}$ of characteristic different from $2$. We prove that, for each $d\geq 2$, there exists a noncommutative isolated quadric hypersurface singularity of dimension $d$ admitting a graded $(d-1)$-cluster tilting module if and only if $d=2^n+1$ for some integer $n\geq 0$. Examples are constructed in every such dimension. In contrast, no commutative isolated quadric hypersurface singularity of dimension $d\geq 4$ admits a graded $(d-1)$-cluster tilting module. When the singularity $A$ has dimension at least $2$, we also construct a tilting object in $\mathrm{D}^{\mathrm{b}}(\mathrm{qgr}(A))$ by generalizing Kapranov's full strong exceptional sequence, thereby obtaining an equivalence between $\mathrm{D}^{\mathrm{b}}(\mathrm{qgr}(A))$ and the bounded derived category of a finite-dimensional algebra. When $A$ has dimension $2$, we use this tilting object to construct a noncommutative resolution of $A$ that is realized as a graded twist of a graded preprojective algebra of Euclidean type $\widetilde{A_1}$ or $\widetilde{D_4}$. We establish a correspondence between the graded isomorphism classes of these twisted preprojective algebras and the graded isomorphism classes of noncommutative isolated quadric surface singularities. Consequently, we classify these singularities in terms of conjugacy classes in the groups $\mathrm{PGL}_2(\mathbb{k})$ and $S_4$.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.41149v1'>2611.41149</a>\]&nbsp; **Diophantine approximation with restricted denominators, metric gaps, and GCD sums of rough numbers**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Manuel Hauke-Treuer, Marc Munsch &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+<details><summary>Abstract</summary><p>We consider the question of approximating random irrationals by rationals with denominators restricted to arbitrary sequences of distinct integers. In particular, we show that for every such sequence $(a_n)_n$, for Lebesgue almost every $α$, $\lVert a_nα\rVert \leq \frac{1}{n}$ for infinitely many $n$, and prove that this is sharp. For increasing integer sequences, this can be improved to $\lVert a_nα\rVert \leq \frac{1}{n (\log \log n)^2}$. We also prove that, for almost every \(α\) and every sufficiently large \(N\), $\lVert a_nα\rVert \leq \frac{(\log N)^{2 + \varepsilon}}{N}, n \leq N$ for all but finitely many $N$, which also improves the best-known bound on metric minimal spacings. One technical key innovation is to show that normalized GCD sums supported on sets of sufficiently rough numbers are bounded, a result that might be of independent interest.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.41105v1'>2611.41105</a>\]&nbsp; **On smooth projective hypersurfaces over Z**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Gaëtan Chenevier &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.AG &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 41 pages, 4 figures
+
+<details><summary>Abstract</summary><p>Assuming the Hasse-Weil conjecture for smooth hypersurfaces over $\mathbb{Z}$, we show that if there exists a degree $d$ hypersurface in $\mathbb{P}^{n-1}_{\mathbb{Z}}$ that is smooth over $\mathbb{Z}$, with $n,d \geq 3$, then we have $n(d-2)/d > 555.6408$. If $n$ is odd, this last constant may be replaced with $661.168$. The proof combines the Riemann-Weil explicit formula with a certain weighted Gaussian comparison for the distribution of Hodge numbers of smooth complex hypersurfaces. We finally discuss automorphic variants of the converse.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.41051v1'>2611.41051</a>\]&nbsp; **Algebraic independence of regulators of number fields Galois over the rational number field under the weak Schanuel conjecture**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Yoshichika Iizuka, Yutaka Konomi &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 39 pages
+
+<details><summary>Abstract</summary><p>Under the weak Schanuel conjecture, we show that, for two number fields that are Galois over $\mathbb{Q}$, the following two conditions are equivalent: the unit groups of both fields have positive rank and the maximal real subfields of the two fields are distinct; the regulators of the two fields are algebraically independent over $\mathbb{Q}$. Furthermore, under the same conjecture, we show that, for finitely many number fields that are Galois over $\mathbb{Q}$, if the unit groups of all these fields have positive rank and the unit group of the intersection of any two distinct fields has rank $0$, then the regulators of these fields are algebraically independent over $\mathbb{Q}$. Under the same conjecture, we also show that, for two number fields that are Galois over $\mathbb{Q}$, the maximal real subfields of the two fields are distinct if and only if the ratio of their regulators is a transcendental number.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.41042v1'>2611.41042</a>\]&nbsp; **Entropy, Mahler measure, operator determinants and Chern characters**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Christopher Deninger, Thu Hà Trieu &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.KT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+<details><summary>Abstract</summary><p>We give a much deeper conceptual explanation than previously known for certain a priori surprising relations between higher Deligne-Beilinson regulators on the one hand and entropies, Mahler measures and Fuglede-Kadison determinants on the other hand.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.41016v1'>2611.41016</a>\]&nbsp; **Bass--Serre coverings, profinite completions, and derivations of $A_\ell$-loops**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Raffaello Caserta &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.GR &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 20 pages, 1 table
+
+<details><summary>Abstract</summary><p>We develop a group-theoretic and profinite framework connecting finite faithful left-envelopes $(G,H,L)$ of left-loops, fusion systems over $H$, and Bass--Serre theory. Given $(G,H,L)$, we construct a discrete, virtually free, residually finite uniform tree lattice $\overline{G}=π_1(\mathcal{G},Γ)$ acting faithfully on a $2(|L|-1)$-regular tree with a left-envelope epimorphism $ψ:(\overline{G},H,\overline{L})\to(G,H,L)$ whose kernel $K=\kerψ$ is a free normal subgroup of both $\overline{G}$ and $\overline{L}$ of exact rank $(|L|-1)^2$. We prove that $ψ$ preserves the loop, left inverse (LIP), and $A_\ell$ properties, and the fusion system $\mathcal{F}_H(\overline{G})=\mathcal{F}_H(G)$. Profinite completion yields a continuous epimorphism $\widehatψ:\widehat{\overline{G}}\to G$, a clopen profinite (left-)loop section $\widehat{L}=\widehatψ^{-1}(L)$, and a canonical projective tower of finite faithful covers with the same fusion system. In the $A_\ell$-case, $\mathcal{F}_H(G)=\mathcal{F}_H(H)$ forces $\overline{G}=T\rtimes H$, where $T$ is free of rank $|L|-1$ and $H$ permutes a free basis. We establish an exact criterion for an inner derivation $F(T)=\{af(a)^{-1}:a\in T\}$ of any $T\rtimes H$ to be a loop, and prove a central obstruction: any derivation factoring through $T/[T,H]$ yielding an $A_\ell$-loop has abelian left inner mapping group $H(L_f)$, with $f(T)\subseteq Z(H)$ if $L_f^H=L_f$. Passing to finite quotients (wreath products $(\mathbb{Z}/m\mathbb{Z})^{|H|}\rtimes H$), we construct explicit infinite families of proper finite non-Bol $A_\ell$-loops with LIP and prescribed finite abelian left inner mapping group, including examples of orders $9, 16, 25$, and $64$.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.41010v1'>2611.41010</a>\]&nbsp; **Profinite and $p$-adic analytic Bruck loops as symmetric sections of congruence subgroups**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Raffaello Caserta &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.GR &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 20 pages, 1 table
+
+<details><summary>Abstract</summary><p>We construct profinite and $p$-adic analytic Bruck loops (hence $A_\ell$-loops) and projective towers of finite Bruck loops as symmetric sections of odd-order pro-$p$ groups with a continuous involution $τ$. First, we establish a global profinite Cartan--Glauberman decomposition: for any odd-order pro-$p$ group $G$ with continuous involution $τ$, multiplication $L\times H\to G$ ($L=\{g\in G:τ(g)=g^{-1}\}$, $H=G^τ$) is a homeomorphism, endowing $L$ with the profinite Bruck loop law $a\oplus b=(ab^2a)^{1/2}$ whose quotients by open $τ$-invariant normal subgroups form a projective system of finite Bruck loops. For congruence subgroups $G_1\le 1+pR$ of a finite-rank $\mathbb{Z}_p$-algebra $R$ with involution ($p\ge 3$), the Cayley transform $κ(x)=(1+x)(1-x)^{-1}$ ($x\in p\mathfrak{m}$) expresses $x\oplus_κy$ as an integral power series in $\mathbb{Z}\langle\langle x,y\rangle\rangle$ governed by Catalan numbers, avoiding square-root obstructions in $\mathbb{Q}_p$ and BCH denominators at small primes. For the finite quotients $L_k=L/(L\cap G_k)$ ($k\ge 2$), the nilpotency class of the faithful left inner mapping group satisfies $\mathrm{cl}(\mathrm{Inn}_\ell(L_k))\le \lfloor(k-2)/2\rfloor$, with equality when $[\bar{\mathfrak{m}},\bar{\mathfrak{m}}]$ is perfect and acts faithfully on $\bar{\mathfrak{m}}$. Thus $L_k$ is an abelian group for $k\le 3$, a proper Bruck/$A_\ell$-loop at $k=4$, and attains non-abelian $\mathrm{Inn}_\ell(L_k)$ at $k=6$. We treat three classical families: the $p$-adic $2$-sphere and hyperbolic disk on $p\mathbb{Z}_p[i]$ ($p\equiv 3\pmod 4$, order $p^{2(k-1)}$), higher spheres $\mathrm{SO}_n(\mathbb{Z}_p)_1/\mathrm{SO}_{n-1}(\mathbb{Z}_p)_1$ ($n\ge 4$), and polar decompositions in $\mathrm{GL}_n(\mathbb{Z}_p)_1/\mathrm{O}_n(\mathbb{Z}_p)_1$ and $\mathrm{SL}_n(\mathbb{Z}_p)_1/\mathrm{SO}_n(\mathbb{Z}_p)_1$ ($n\ge 3$).</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.17506v2'>2611.17506</a>\]&nbsp; **Correlation distribution for a class of Niho exponents via self-conjugate-reciprocal polynomials and Kloosterman sums**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Yongbo Xia, Chunlei Li, Xiangyong Zeng, Tor Helleseth &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** cs.IT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 43 pages
+
+<details><summary>Abstract</summary><p>Let $q=2^m$ for an even $m\geq 6$ and let $d=s(q-1)+1$ with $4s\equiv5\pmod{q+1}$. In this paper, the correlation distribution between a binary m-sequence of period $q^2-1$ and its $d$-decimation is considered. The cross-correlation function takes seven values $q(i-1)-1$ for $0\leq i\leq 6$, and we determine their frequencies based on the study of low-degree self-conjugate-reciprocal polynomials and three mixed Kloosterman sums, which are finally expressed in terms of $K_m(1)$ and $K_m(ω)$, where $K_m(\cdot)$ is the Kloomsterman sum on the finite field $\mathbb{F}_q$ and $ω$ is a primitive element of $\mathbb{F}_4$.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40977v1'>2611.40977</a>\]&nbsp; **Relative higher intertwiners and symbol calculus for quantum Borels**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Abdellah Sebbar &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.QA &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 32 pages
+
+<details><summary>Abstract</summary><p>Let $H$ be a Hopf algebra and let $M,N$ be left $H$-modules. The internal-Hom action turns $x\cdot f-\varepsilon(x)f$ into a natural measure of the failure of a linear map $f:M\to N$ to be equivariant. We use iterates of this defect to define an order filtration and prove that it is preserved by composition. A rigidity theorem shows that the filtration collapses to $\mathrm{Hom}_H(M,N)$ when the augmentation ideal is idempotent. This occurs for enveloping algebras of perfect Lie algebras and for Drinfeld--Jimbo quantum groups when $q_i^2\ne1$. To retain the root-direction information lost in the absolute filtration, we introduce relative higher intertwiners for a split Hopf projection $H\to K$. The Rees construction connects the category of finite-order relative higher intertwiners with its associated graded category, whose morphisms admit a faithful realization by principal symbols. Symbol composition is governed by the graded coproduct. An exact sequence identifies the obstruction to lifting a formal symbol with a class in $\mathrm{Ext}_H^1$. For a bosonization $H=R\#K$, relative order agrees with the braided augmentation order of $R$. For explicit quantum-Borel modules with $q$ not a root of unity, we determine the complete filtered endomorphism algebras. In every simply laced finite type, an acyclic orientation gives a quantum-space module with finite-order endomorphism algebra $k[X_1,\ldots,X_\ell]$; the order of $X_i$ is the number of directed paths ending at $i$. We also give a self-contained bar-cochain model for $\mathrm{Ext}_H^\bullet(M,N)$ with internal-Hom coefficients, without finite-dimensionality assumptions. An explicit Hopf Alexander--Whitney composition realizes the Yoneda product and respects the absolute order filtration, while adjoint coefficients recover the derived center.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40968v1'>2611.40968</a>\]&nbsp; **Möbius disjointness conjecture for Affine linear flow in short intervals**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Qingyang Liu, Jing Ma &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+<details><summary>Abstract</summary><p>In this paper we will generalize Liu and Sarnak's work on the Möbius Disjointness Conjecture of affine linear maps on a compact abelian group to short interval. The main result of this paper is that the Möbius Disjointness Conjecture of Sarnak holds in short intervals $(N-M, N]$ with $N^{5/8+\varepsilon}\leqslant M\leqslant N^{1-\varepsilon}$ for the affine linear flow $(T, X)$ given by $T(x) = Ax + b$, where $A$ is an automorphism of $X$ and $b \in X$, and for the special case $X = \mathbb{T}^2$ we can also give explicit convergence rates.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40886v1'>2611.40886</a>\]&nbsp; **Groups of intermediate growth arising from irrational rotations**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Zheng Kuang &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.GR &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+<details><summary>Abstract</summary><p>For each irrational angle $θ$, we fragment the associated minimal dihedral group action on the split circle to obtain a periodic group generated by five involutions. We give a sufficient condition for intermediate growth of the group that holds, in particular, when the denominators $q_n(θ)$ of the convergents of $θ$ satisfy $\log q_n(θ)=O(n^d)$ for some $d>0$. If $\log q_n(θ)=O(n)$, then the growth function of the group is at most $\exp(CR^α)$ for some $α<1$. We bound the numbers of traverses and portraits by hitting estimates for intervals of length comparable to $1/q_n$. If the partial quotients are unbounded, then the orbital graphs at points with trivial stabilizer in the dihedral group action are not linearly repetitive. For almost every angle, the group has intermediate growth with this bound and these graphs are not linearly repetitive. We realize the fragmented action by a tile inflation process over the Bratteli diagram described by the author and express the conditions using return times on the modular surface.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.32871v2'>2611.32871</a>\]&nbsp; **Gorenstein symmetry can fail for noetherian rings**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Liran Shaul &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RA &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 51 pages, comments are welcome! v2: added Section 6 about the Auslander condition
+
+<details><summary>Abstract</summary><p>We construct a two-sided noetherian ring $A$ which has injective dimension $1$ as a left module over itself and infinite injective dimension as a right module over itself. This shows that Gorenstein symmetry can fail for two-sided noetherian rings. We show that such an example exists over any field of characteristic different from $2$, that it has a dualizing complex, and that its derived category of right modules does not satisfy injective generation in the sense of Rickard-Keller. Finally, we show that our example satisfies the Auslander condition, giving a negative answer to a question of Huang.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2508.14480v2'>2508.14480</a>\]&nbsp; **Quadratic points on modular curves $X_0(N)$ for $N\leq 100$**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Filip Najman, Ivan Novak &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 18 pages. v2: published version, together with the published corrections (the case N=93 added, it is missing from the published version; and with misprints corrected in Corollary 3.3, Remark 4.5 and the tables for X_0(86), X_0(88) and X_0(99))
+
+<details><summary>Abstract</summary><p>We determine the quadratic points on the modular curves $X_0(N)$ for $N\leq 100$ for which this has not been previously done, namely the cases $$N\in\{66,70,78,82,84,86,87,88,90,93,96,99\}.$$ We accomplish this by improving on the ``going down method," which uses the fact that we have a moduli description of all the (infinitely many) quadratic points on $X_0(n)$ for some divisor $n$ of $N$.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40834v1'>2611.40834</a>\]&nbsp; **On Lucas zeta functions and Laxton groups**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Iwao Kimura &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 28 pages
+
+<details><summary>Abstract</summary><p>Let $R$ be an integral domain, let $P,Q \in R$ with $Q$ a unit, and put $f(t)=t^2-Pt+Q$ in the polynomial ring $R[t]$. A two-sided sequence $w=(w_n)$ in $R$ with $w_{n+2}=Pw_{n+1}-Qw_n$ corresponds to the element $w_1-w_0t$ of the quotient of $R[t]$ by the ideal generated by $f(t)$. For two such sequences $v$ and $w$, the product of this ring gives a product $v*w$. The sequences whose element is invertible form, modulo scalars, the Laxton group. For real $P$ and $Q$ with $P^2-4Q>0$, we study how its group structure is reflected in the Lucas zeta functions $ζ_w(s)=\sum_{n\ge1} w_n^{-s}$ of a complex variable $s$, for sequences with $w_n>0$ ($n\ge1$). Let $θ_1$ and $θ_2$ be the roots of $f$, with $θ_1$ larger than the absolute value of $θ_2$, and put $A_w=w_1-w_0θ_2$ and $B_w=w_1-w_0θ_1$. The ratio $λ_w=B_w/A_w$ gives an isomorphism of the Laxton group over the real numbers onto the multiplicative group of nonzero real numbers, and $ζ_w$ depends on $w$ only through $A_w$ and $λ_w$. At a negative integer $-m$, apart from explicit exceptions, $ζ_w(-m)$ is the value of a binary form of degree $m$ at $(A_w,B_w)$ plus a correction term. The correction term vanishes when $f$ is irreducible over the rationals, but in general it makes $ζ_w(-m)$ irrational for rational $P$, $Q$, $w_0$, $w_1$; this corrects a closed formula in the literature. For an odd prime $p$, the values attached to the powers $w^{*k}$ satisfy congruences modulo powers of $p$ in the exponent $k$, both for primes that divide $P^2-4Q$ and for those that do not. These values are interpolated $p$-adically in $k$. When $Q=\pm1$ and $P$ is an integer, the sequences are the traces of $αθ_1^n$ for elements $α$ of the real quadratic field generated by $θ_1$, and $θ_1$ is a power of its fundamental unit.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40806v1'>2611.40806</a>\]&nbsp; **Fusion rules for group-theoretical fusion 2-categories**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Hanlin Lin, Qing-Rui Wang, Hao Zheng &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.CT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+<details><summary>Abstract</summary><p>We give a formula for the relative tensor product of two simple bimodules over $\mathbf{Vect}_H^ψ$ in $\mathbf{2Vect}_G^π$. For each simple summand, the formula specifies a double-coset representative, a stabilizer subgroup, and a two-cochain that trivializes the associator on that subgroup. We use decorated sets to record the bimodule structures and compute this cochain from the coherence isomorphisms of the universal balanced functor. For $G=C_2^3$, we compute the multiplication tables for simple objects in all 36 monoidal equivalence classes. We obtain nine distinct tables and identify the seven Morita equivalence classes. For 25 of the 36 classes, we give explicit models using 2-group-graded 2-vector spaces with a possible four-cocycle twist or 2-representations of finite 2-groups.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40795v1'>2611.40795</a>\]&nbsp; **Weighted error terms in lower bounds for totally $p$-adic integers**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Lukas Pottmeyer &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** Comments welcome
+
+<details><summary>Abstract</summary><p>We introduce a method for obtaining lower bounds for the heights of totally $p$-adic algebraic integers and units using weighted combinations of auxiliary polynomials. By combining the associated archimedean error terms, we obtain better estimates than those arising from using individual auxiliary polynomials. Our main application of these weighted height bounds is the calculation of a sharp lower bound for the height of totally $2$-adic algebraic integers, namely $\frac{1}{2}\log{2}$. Moreover, we show that this minimum is isolated: every such integer, apart from the elements of height zero and the four minimizers, has height at least $\frac{8}{15}\log{2}$.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40776v1'>2611.40776</a>\]&nbsp; **Lagrangian Algebras and Brauer-Picard Groupoids of Finite Tensor Categories**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Kenichi Shimizu, Harshit Yadav &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.QA &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 39 pages, comments welcome
+
+<details><summary>Abstract</summary><p>Let $\mathcal{C}$ be a finite tensor category over an algebraically closed field. We show that indecomposable exact $\mathcal{C}$-module categories correspond bijectively to Lagrangian algebras in the Drinfeld center $\mathcal{Z}(\mathcal{C})$, through the adjoint algebra of a module category. Under this bijection, unimodular module categories correspond to Frobenius algebras, and for pivotal $\mathcal{C}$, pivotal unimodular ones correspond to symmetric Frobenius algebras. We then prove that taking the Drinfeld center is a fully faithful pseudofunctor from the Brauer-Picard 2-groupoid of finite tensor categories to the 2-groupoid of braided finite tensor categories. In particular, we recover the isomorphism $\mathrm{BrPic}(\mathcal{C})\cong\mathrm{Aut}_{\otimes}^{\mathrm{br}}(\mathcal{Z}(\mathcal{C}))$ of Davydov and Nikshych, and its Picard analogue for braided $\mathcal{C}$. We also classify the finite tensor categories Morita equivalent to $\mathcal{C}$ by orbits of Lagrangian algebras. Finally, for $\mathcal{C}=\mathrm{Rep}(u_q(\mathfrak{g}))$ with $u_q(\mathfrak{g})$ a small quantum group at a suitable root of unity, we show that there are infinitely many $\mathrm{Aut}_{\otimes}(\mathcal{C})$-orbits of indecomposable exact $\mathcal{C}$-module categories, all with the same dual category.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2610.29911v2'>2610.29911</a>\]&nbsp; **Squarefree values of random polynomials are Gaussian mixtures**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Omer Simhi &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 62 pages, including the appendix. Substantially revised exposition and streamlined proofs, including a more direct reduction to the local probabilistic model. Main results unchanged
+
+<details><summary>Abstract</summary><p>Fix $d\ge1$ and choose a polynomial $P$ uniformly at random from the set of integer polynomials of degree $d$ whose coefficients have absolute value at most $H$. We study $E_{P}$, the error in the count of squarefree values $P\left(n\right)$ for $n\leq x$. In the range $x=H^{o\left(1\right)}$, we prove that $E_{P}\left(x\right)/x^{\frac{1}{4}}$ converges to a Gaussian mixture that is not itself Gaussian, $\sqrt{C\left(G\right)}Z$, where $G$ is the weak limit, as $H\rightarrow\infty$, of the prime-indexed vector $\left(P\bmod p^{2}\right)_{p}$, $C$ is a nonnegative function and $Z$ is an independent standard Gaussian. This answers a question of Sofos. Finally, in the appendix, we establish that $\log \mathbb{E}[C(G)^m]\asymp_d m^2/(\log m)^2$ as $m\to\infty$ and deduce $-\log\mathbb P\bigl(|\sqrt{C(G)}Z|>t\bigr) \asymp_d(\log t)^2(\log\log t)^2$ as $t\to\infty$.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2609.20740v2'>2609.20740</a>\]&nbsp; **Combinatorics of hyperplane arrangements and Witten zeta function at the origin**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Kam Cheong Au, Kazuhiro Onodera &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.CO &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** Added a few references
+
+<details><summary>Abstract</summary><p>We introduce a new method that brings the combinatorics of hyperplane arrangements into the study of representation zeta functions of compact Lie groups. For the Witten zeta function $ζ_Φ(s)$ associated with a root system $Φ$, our method yields elegant formulas for $ζ_Φ(0)$ and $ζ_Φ'(0)$ in terms of the exponents of various parabolic subsystems of $Φ$. Such formulas do not appear to be readily accessible through the conventional analytic techniques in the literature. More generally, the method applies to a broad family of conical zeta functions, expressing these two special values through the Möbius function of the intersection poset of the associated hyperplane arrangement.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40733v1'>2611.40733</a>\]&nbsp; **Cocompactness in $p$-adic period domains**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Vladyslav Shram &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.AG &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 18 pages
+
+<details><summary>Abstract</summary><p>Let $F$ be a non-archimedean local field and $L/F$ a complete non-archimedean extension. We show that for any connected reductive $F$-group $H$ and any projective $L$-variety $X$ endowed with an $H_L$-action and an ample rational $H_L$-linearization, the semistable locus $X^{\mathrm{ss},F}\subset X^\mathrm{an}$ defined by the Hilbert--Mumford inequalities for the $F$-rational one-parameter subgroups of $H$ is cocompact for the action of $H(F)$. As an application, the weakly admissible locus $\mathcal{F}(G,μ,b)^\mathrm{wa}$ attached to an arbitrary period datum $(G,\{μ\},[b])$ over a $p$-adic field $F$ is covered by the $J_b(F)$-translates of one compact subset. Furthermore, for a minuscule period datum, we prove that the admissible locus $\mathcal{F}(G,μ,b)^\mathrm{a}$ is covered by the $J_b(F)$-translates of one compact subset if and only if $\mathcal{F}(G,μ,b)^\mathrm{a}=\mathcal{F}(G,μ,b)^\mathrm{wa}$. In particular, this proves the cocompactness conjecture of Chen--Fargues--Shen (arXiv:1710.06935).</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2412.14792v3'>2412.14792</a>\]&nbsp; **The asymptotic estimation of prime ideals in imaginary quadratic fields and Chebyshev's bias**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Chen Lin, Chenhao Tang, Xuejun Guo &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 20 pages, revised in August 2026
+
+<details><summary>Abstract</summary><p>We study the asymptotic estimation of prime ideals that satisfy certain congruence and argument conditions in imaginary quadratic fields. We also discuss the phenomenon of Chebyshev's bias in the distribution of prime ideals among different residue classes.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40651v1'>2611.40651</a>\]&nbsp; **A Double Centralizer Theorem in Quantized Weyl Superalgebras and a First Fundamental Theorem for Quantum General Linear Supergroups**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Qianqi Wang &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.QA &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 32 pages
+
+<details><summary>Abstract</summary><p>We construct a quantized Weyl superalgebra $\mathscr{PD}_{r|s}^{k|l}$ as a deformed twisted tensor product of the quantized coordinate superalgebra $\mathscr{P}_{r|s}^{k|l}$ and the superalgebra $\mathscr{D}_{r|s}^{k|l}$ of constant-coefficient quantum differential operators. We establish a PBW basis for $\mathscr{PD}_{r|s}^{k|l}$ and show that it acts faithfully on $\mathscr{P}_{r|s}^{k|l}$. Let $\mathscr{L}$ and $\mathscr{R}$ be the images of $\mathbf{U}_q(\mathfrak{gl}_{k|l})$ and $\mathbf{U}_q(\mathfrak{gl}_{r|s})$ under their natural actions on $\mathscr{P}_{r|s}^{k|l}$. We prove that their intersections with $\mathscr{PD}_{r|s}^{k|l}$ are mutual supercentralizers in $\mathscr{PD}_{r|s}^{k|l}$, identify these intersections with the corresponding invariant subsuperalgebras, and show that they are generated by explicit quantum polarization operators. This establishes an operator commutant version of the first fundamental theorem of invariant theory for quantum general linear supergroups. More generally, we establish a first fundamental theorem for the action of $\mathbf{U}_q(\mathfrak{gl}_{r|s})$ on subsuperalgebras $\mathscr{A}_{p|t,p'|t',r|s}$ of $\mathscr{PD}_{r|s}^{k|l}$ by determining explicit generators for their invariant subsuperalgebras.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40645v1'>2611.40645</a>\]&nbsp; **Comparing $p$-adic representations and Langlands parameters by reduction to depth zero**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Manish Mishra &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 85 pages. Part of a series toward the local Langlands correspondence for tamely ramified groups. For tame Bernstein blocks with matching reduction data and non-singular reduced supercuspidal support, the paper lifts the Solleveld-Xu correspondence to positive depth. The author used ChatGPT in developing arguments and editing the exposition, as described in the acknowledgments
+
+<details><summary>Abstract</summary><p>We study how to attach an enhanced Langlands parameter to each irreducible representation in a tame Bernstein block. We pass to depth zero, where representations can be studied using finite reductive groups over the residue field. Suppose the reduced block has non-singular supercuspidal support in the sense of Solleveld and Xu. For fixed matching reduction data, we lift their depth-zero correspondence to a bijection between the irreducible representations in the original block and a block of rigidly enhanced Langlands parameters. This applies in positive depth and includes regular Bernstein blocks. The general reduction uses the twisted extended quotients proposed by Aubert, Baum, Plymen and Solleveld. In each quotient, an orbit of cuspidal data can carry several labels, one for each irreducible projective representation of its stabilizer with the prescribed multiplier. We show that reduction to depth zero preserves the stabilizer algebras on each side and the identifications of labels at conjugate points. When the reduced groups, supporting Levi subgroups and rigid inner twists are matched, a comparison of the stabilizer algebras at depth zero determines a unique compatible bijection between the original quotients. We give a finite trace criterion for deciding when a prescribed matching of some labels determines the rest.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40580v1'>2611.40580</a>\]&nbsp; **Parity biases for missing and present integers in partitions**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Julia Q. D. Du, Gurinder Singh &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 19 pages
+
+<details><summary>Abstract</summary><p>Bhoria, Eyyunni and Santra proved that, for each positive integer $k$, the total number of distinct positive integers not exceeding the largest part and occurring fewer than $k$ times in partitions of $n$ equals the total number of parts different from $k$. We establish an overpartition analogue in which the corresponding total is twice a statistic defined by the parity of the nonoverlined parts, together with an overlined-part contribution when $k$ is even. For $k=1$, we compare the parity distributions of missing integers and present parts. We prove an alternating parity bias for the number of parts greater than one in ordinary partitions, determine the resulting strict ordering of the four parity classes for $n>34$, and establish two congruences modulo $2$. For overpartitions, the difference between the numbers with an even and an odd number of nonoverlined even parts equals the number of overpartitions into odd parts. Combining explicit coefficient estimates with previously established positivity results, we obtain a strict ordering of the four overpartition parity classes for $n>27$.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40579v1'>2611.40579</a>\]&nbsp; **Pieri rules in the torus-equivariant $K$-homology of affine Grassmannians of type $A$**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Koushik Brahma &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.CO &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 24 pages
+
+<details><summary>Abstract</summary><p>In this paper, we give explicit Pieri rules in the Schubert structure-sheaf and boundary ideal-sheaf bases of the torus-equivariant $K$-homology of the affine Grassmannians of $SL_{n+1}$. We express both Pieri classes explicitly in terms of translation elements on signed coordinate characters using the star action on the $K$-theoretic Peterson algebra and polynomial interpolation. A classification of the elements below these translations in Bruhat order yields finite formulas for their coefficients in the affine $K$-nilHecke algebra. We prove signed positivity for the equivariant Pieri structure constants in the boundary ideal-sheaf basis. In non-equivariant $K$-homology, we obtain explicit binomial formulas for the structure constants in both Schubert bases.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2609.20201v3'>2609.20201</a>\]&nbsp; **Mellin transforms of powers of Möbius transformations and complete elliptic integrals**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** K. Srinivasa Raghava &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 31 pages. Substantially rewritten around reciprocal Möbius transformations. Adds Mellin exchange symmetry, a Landen-type transformation, and mixed logarithmic moments. Retains the quadratic sampling and period results
+
+<details><summary>Abstract</summary><p>We study Mellin integrals of powers of two reciprocal Möbius maps, one positive on the integration interval and one with an interior zero and pole. For the positive map, multiplying the transform by $\sin(πa)$ gives a function symmetric in the Mellin weight $a$ and the exponent. An expansion in Mittag-Leffler polynomials yields a transformation extending Landen's identity. At half weight the mixed second logarithmic moment of two singular maps depends only on the smaller pole. For a reciprocal quadratic ratio we give a recurrence with an explicit error bound for every even half-weight moment. At a nonzero reduced rational Mellin weight $p/q$ in $(-1,1)$, the function field of the generating series for integer exponents has generic degree $q^2$ and genus $(q-1)(q-2)/2$. We determine both cubic periods on the real interval between the singular parameters and evaluate quartic sampling periods in gamma values at a point of complex multiplication.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2506.10232v6'>2506.10232</a>\]&nbsp; **Computer-assisted proofs for the fourth algebraic transfer in certain generic degrees**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Dang Vo Phuc &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.AT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 26 pages. The aim of the present paper is to correct and restructure the author's earlier article, "On Singer's conjecture for the fourth algebraic transfer in certain generic degrees", published in Journal of Homotopy and Related Structures, Vol.19, pp.431--473 (2024)
+
+<details><summary>Abstract</summary><p>This paper restructures the author's earlier article in Journal of Homotopy and Related Structures to correct its erroneous invariant-dimension calculations for the fourth Singer algebraic transfer. More precisely, we determine the domain and image of the transfer in the degree families $2^{s+t+1}+2^{s+1}-3$ with $t\ne3$ and $2^{s+t}+2^s-2$ with $t\notin\{2,3,4\}$, where $s,t$ are positive integers. Divided-power spikes are basis elements dual to polynomial monomials whose exponents have the form $2^j-1$ for nonnegative integers $j$. Their translates under ${\rm GL}_4(\mathbb F_2)$, the group of invertible $4\times4$ matrices over the field with two elements, generate submodules of the Steenrod kernel, the subspace annihilated by all positive Steenrod squares. We present these submodules as quotients of sums of permutation modules on complete flags, which are chains in $\mathbb F_2^4$ containing one subspace of each dimension $0,1,2,3,4$. Identifying the relation spaces in these presentations gives explicit equivariant comparison isomorphisms. A recursion obtained by separating even and odd exponents in each variable reduces the comparisons to specified identities of finite-dimensional subspaces. These comparisons apply to both complete degree families, including the parameter values omitted from the transfer theorem. Duplication and partial flag embeddings also give theoretical comparisons in specified parameter ranges. As a consequence, Singer's injectivity conjecture holds in rank four in both degree families under the stated parameter restrictions. The cokernel is one-dimensional in homological degree $256$ and zero in every other degree in those ranges.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40553v1'>2611.40553</a>\]&nbsp; **Moments of Symmetric-Power Coefficients at Powers of Friable Integers**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Nanxiang Wang &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+<details><summary>Abstract</summary><p>Let \(f\) be a fixed normalized holomorphic cuspidal Hecke eigenform of level one. For fixed positive integers \(j,k,\ell\), we study the sum of \(λ_{\Sym^j f}(n^k)^\ell\) over the \(y\)-friable integers \(n\le x\). The prime-mean parameter is the multiplicity of the trivial representation in \((\Sym^k(\Sym^j\C^2))^{\otimes\ell}\), which gives an exact procedure for computing the logarithmic exponent. For even \(\ell\), we obtain an asymptotic formula for \(y\ge\exp\{A(\log\log x)^2\}\). For signed moments with positive prime mean, we obtain an additive main-term formula for \(y\ge\exp\{A(\log x\log\log x)^{2/3}\}\), where \(A\) is sufficiently large and depends on the fixed data. Two explicit odd moments have positive constants and therefore have a matching upper and lower order. For zero prime mean, an exponential-convolution argument gives exponential cancellation. We also treat ordinary moments of fixed holomorphic CM newforms: the even-moment parameter is \(\frac12\binom{2r}{r}\), and a Hecke zero-free region gives different friable ranges.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40550v1'>2611.40550</a>\]&nbsp; **On $p$-adic uniformization of Shimura varieties**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Xu Shen, Peihang Wu &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 73 pages, comments welcome!
+
+<details><summary>Abstract</summary><p>For any prime $p$, we construct basic $p$-adic uniformization for canonical integral models of Shimura varieties of abelian type with parahoric levels. As one of the key ingredients, in a general setup of Hodge-type case we prove a new CM lifting result for the basic loci of these Shimura varieties, especially when the related reductive group is non quasi-split at $p$. We discuss some applications to the local Langalnds correspondence, including compatibility between classical local $L$-parameters and the Fargues-Scholze parameters and Fargues' eigensheaf conjecture.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2606.11641v2'>2606.11641</a>\]&nbsp; **Singular Hochschild complex and Cartan matrix**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Yu Wang, Xuefang Duan, Xiaozhuan Liang &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 12 pages, We fix an error in Remark 3.12 and update the results according
+
+<details><summary>Abstract</summary><p>For a finite-dimensional Frobenius algebra $A$, the singular Hochschild homology $HH^{sg}_*(A)$ is isomorphic, as a graded vector space, to the Hochschild homology of the canonical dg enhancement of the singularity category of $A$. Independently, for a finite-dimensional basic algebra $A$ over an algebraically closed field $k$, with no Frobenius hypothesis, the $k$-dual of the complex computing this Hochschild homology is isomorphic to its shift by $-1$ if and only if the Cartan matrix $C_A$ is symmetric.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.31915v3'>2611.31915</a>\]&nbsp; **Zeros of the Riemann Zeta Function on the Critical Line via Bombieri and Murty-Zaharescu**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Zimeng Ye &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** The author was notified that the inequality in Section3 of this note had already been established by Youness Lamzouri in his 2026 preprint arXiv:2609.02882. The author was not aware of this result when the note was posted on arXiv. Since this proposition plays a crucial role in deriving the main result of the note, the author decides to withdraw it and does not intend to submit it for publication
+
+<details><summary>Abstract</summary><p>We provide a new proof that the Montgomery--Taylor constant is a lower bound for the proportion of zeros of the Riemann zeta function, or of any fixed Dirichlet \(L\)-function, that are simple and on the critical line. The proof is based on the papers of Bombieri and Murty--Zaharescu.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/1906.10354v3'>1906.10354</a>\]&nbsp; **The Quantum DELL System**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Peter Koroteev, Shamil Shakirov &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** hep-th &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 30 pages, 4 figures, additional calculations and references added
+
+<details><summary>Abstract</summary><p>We propose quantum Hamiltonians of the double elliptic many-body integrable system (DELL) and study its spectrum. These Hamiltonians are certain elliptic functions of coordinates and momenta. Our results provide quantization of the classical DELL system which was previously found in the string theory literature. The eigenfunctions for the N-body model are instanton partition functions of 6d SU(N) gauge theory with adjoint matter compactified on a torus with a codimension two defect. As a byproduct we discover new family of symmetric orthogonal polynomials which provide an elliptic generalization to Macdonald polynomials.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40490v1'>2611.40490</a>\]&nbsp; **Asymptotic independence of solution-free constraints over finite fields**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Arker Oke Soe, Victor Souza &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 29 pages
+
+<details><summary>Abstract</summary><p>If $L$ and $L'$ are two linear forms in least three variables and integer coefficients, we show that the constraints "$A$ has no solution to $L(x) = 0$" and "$A^{-1}$ has no solution to $L'(x) = 0$", are asymptotically independent for subsets $A$ of a finite field. More precisely, if $α$ and $β$ are respectively the largest densities of subsets of $\mathbb{F}_q$ with no solutions to $L(x) = 0$ and $L'(x) = 0$, then every set satisfying both the conditions mentioned above has density at most $αβ+ o(1)$ and the number of such set is $2^{(αβ+ o(1))q}$. We show a similar independence result for diagonal equations of the form $a_1 x_1^r + \dotsb + a_s x_s^r = 0$ and even multiplicative constraints such as "$A$ is product-free".</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40447v1'>2611.40447</a>\]&nbsp; **Explicit error bounds for fixed Möbius coefficients in Nyman--Beurling sums**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Ahmadreza Azimifard &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 4 pages
+
+<details><summary>Abstract</summary><p>We consider the squared error in approximating $1$ on $(0,1)$ with the fixed coefficients $μ(n)$ multiplying reciprocal fractional parts. The classical Möbius floor-sum identity gives an explicit lower bound $4(1-1/N)-4\log^2 N/(N-1)$ at every cutoff $N\ge2$. For the corrected atoms, the same argument gives $4(1-1/N)-4(H_N-1)^2/(N-H_N)$, where $H_N=\sum_{k\le N}1/k$. Both lower bounds tend to $4$ by elementary estimates. For the uncorrected sum the squared error exceeds $1$ for every $N\ge2$, and its minimum over all positive cutoffs is $γ+\log(2π)-2$ at $N=1$.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40438v1'>2611.40438</a>\]&nbsp; **Large-prime residue bounds for reciprocal fractional-part sums**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Ahmadreza Azimifard &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 4 pages
+
+<details><summary>Abstract</summary><p>We record an explicit bound for the unrestricted integer-witness maximum of $F_N(u)=\sum_{n\le N}μ(n)\{u/n\}$. The progression average for a reciprocal sawtooth and the Chinese remainder theorem give a weighted finite bound. For Möbius coefficients the same bound follows from Caceres's primitive-sawtooth decomposition. With $A_k=\sum_{m\le k}μ(m)/m$, the prime number theorem gives $\liminf_{N\to\infty}\frac{\log N}{N}\sup_{u\ge0}|F_N(u)| \ge \frac12\sum_{k\ge1}\frac{|A_k|}{k(k+1)} \ge \frac{109}{360}$, where the supremum is over nonnegative integers. We give a direct residue proof for rational coefficients and document its finite formalization in Lean.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2403.00760v5'>2403.00760</a>\]&nbsp; **Faulhaber's formula, Bernoulli numbers, power sums of natural numbers and totatives and the functional equation $f(x)+x^k=f(x+1)$**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Chai Wah Wu &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 10 pages
+
+<details><summary>Abstract</summary><p>In modern usage the Bernoulli numbers and Bernoulli polynomials follow Euler's approach and are defined using generating functions. Originally, they were derived by Bernoulli while characterizing Faulhaber's formula for the sum of consecutive powers. These equations have many consequences and applications in various areas of mathematics. We consider yet another application by studying the functional equation $f(x)+x^k=f(x+1)$ and show that a solution of this equation can be derived from Faulhaber's formula. We then use these results to study the totatives of n, i.e. numbers less than n that are coprime to n. In particular, we look at sums of powers of totatives of n that are less than n/2. We show that the sum of powers of this half of the totatives can also be expressed in the same structural form as the sum of powers of all totatives and provide explicit formulas for this sum. As an application of these results, we obtain a formula for the total area of all rectangles with coprime width and length and semiperimeter n.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40434v1'>2611.40434</a>\]&nbsp; **The infinitude of degree five solvable points on curves**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Mallory Dolorfino &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 18 pages, 8 page appendix. Comments welcome!
+
+<details><summary>Abstract</summary><p>Let $X$ be a curve over a number field $k.$ The philosophy of geometry controls arithmetic predicts that the infinitude of closed points on $X$ with a fixed property can be explained geometrically. The validity of this prediction has been studied for closed points of a fixed low degree, for primitive points, and for cyclic degree $3$ points. In this paper, we show that if the genus of $X$ is at least $12,$ then $X$ contains infinitely many degree $5$ solvable points if and only if there is a degree $5$ solvable morphism $X \to Y$ parameterizing them. More precisely, we show that all but finitely many degree $5$ solvable points on $X$ arise in this way. Additionally, we construct an example to show that the genus bound is sharp.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.00525v2'>2611.00525</a>\]&nbsp; **A power-saving asymptotic for a Möbius-weighted GCD quadratic form**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Ahmadreza Azimifard &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 6 pages, no figures
+
+<details><summary>Abstract</summary><p>For the Möbius-weighted quadratic form $T(N)=\sum_{m,n\leq N}μ(m)μ(n)(m,n)^2/(mn)$, we prove that $T(N)=cN+O_{\varepsilon}(N^{2/3+\varepsilon})$ for every $\varepsilon>0$, where $c>0$ is given by an absolutely convergent series of finite Möbius sums multiplied by a convergent Euler product. The proof combines the classical Jordan-totient decomposition of the GCD kernel with a mean-value estimate that is uniform in a coprimality parameter. Grouping the resulting squares according to $\lfloor N/d\rfloor$ gives the error term and a nonnegative series for $c$.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2312.17500v2'>2312.17500</a>\]&nbsp; **Quantum Geometry, Integrability, and Opers**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Peter Koroteev &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 20 pages, references added, the diamond picture updated
+
+<details><summary>Abstract</summary><p>This review article discusses recent progress in understanding of various families of integrable models in terms of algebraic geometry, representation theory, and physics. In particular, we address the connections between soluble many-body systems of Calogero-Ruijsenaars type, quantum spin chains, spaces of opers, representations of double affine Hecke algebras, enumerative counts to quiver varieties, to name just a few. We formulate several conjectures and open problems. This is a contribution to the proceedings of the conference on Elliptic Integrable Systems and Representation Theory, which was held in August 2023 at University of Tokyo.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40362v1'>2611.40362</a>\]&nbsp; **The q-Miura Transformation and Fundamental q-Characters**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Anton M. Zeitlin &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 106 pages
+
+<details><summary>Abstract</summary><p>Frenkel and Reshetikhin conjectured that under the $q$-Miura transformation the fundamental $q$-characters express the Steinberg coordinates as Laurent polynomials in shifted Miura variables. This transformation forgets the additional flag preserved by the connection of a Miura $q$-oper. We give a direct proof for every Coxeter element in simply laced type and extend it to all non-simply-laced types using Miura $(G,η,σ)$-opers, whose connections combine the spectral shift $u\mapstoηu$ with a diagram automorphism $σ$ of a simply laced group $G$, with the pair $(G,σ)$ prescribed by affine Langlands duality. For ordinary Miura $q$-opers on non-simply-laced groups, restriction from simply laced groups gives the folded fundamental $q$-characters. With the connection and the oper flag fixed, we use generalized Bäcklund transformations to vary the preserved flag that defines the Miura structure. On the space of universal Wronskians constructed here, the positive simple-root subgroups in each $σ$-orbit act with a common parameter. We embed the target module of the corresponding quantum screening operator in the field of rational functions on this space. Under this embedding, the operator acts on the Miura variables by differentiation at zero with respect to the common parameter. The Steinberg coordinates therefore pull back to elements of the common kernel, where their unique dominant terms identify them with the fundamental $q$-characters. Applications include a geometric realization of the Frenkel-Mukhin screening theorem, a lift of the Frenkel-Hernandez Weyl symmetry to universal Wronskians, and a criterion for holomorphy of the Steinberg coordinates in terms of the QQ-relations.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40359v1'>2611.40359</a>\]&nbsp; **On Siegel domains in $p$-adic period spaces**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Yoichi Mieda &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 38 pages
+
+<details><summary>Abstract</summary><p>We consider an analogue of a Siegel domain in the $p$-adic period space of Rapoport--Zink. It is a quasi-compact open subset of the admissible locus whose translates under the group action cover the entire admissible locus. We prove that there exists a Siegel domain if and only if the admissible locus coincides with the weakly admissible locus, as conjectured by Chen--Fargues--Shen.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.13446v2'>2611.13446</a>\]&nbsp; **Differential Monodromy, $q$-Opers, and Universal $(G,q)$-Wronskians**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Anton M. Zeitlin &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 111 pages, major revision
+
+<details><summary>Abstract</summary><p>We give a geometric formulation of the $q$DE/ODE/IM correspondence for families of differential operators associated with simple Lie algebras of ADE type. Under analytic hypotheses, shifted monodromy defines a $Z$-twisted $(G,q)$-oper. Its underlying $q$-connection is represented by the constant Cartan element $Z$ in the Frobenius frame at zero and has Steinberg form in the frame of solutions normalized by prescribed asymptotics in a sector at infinity. We identify the central connection between these frames with a universal meromorphic $(G,q)$-Wronskian. Its generalized minors give $Q$-functions satisfying the ADE $QQ$-relations. When $q$ is not a root of unity, we parametrize shifted monodromy by quantum-affine $q$-characters evaluated on shifted $Q$-ratios, using the same character formulas that describe normalized transfer-matrix eigenvalues. We verify the analytic hypotheses for generic untwisted Feigin-Frenkel-Hernandez (FFH) opers, thereby relating these affine opers to $Z$-twisted $(G,q)$-opers. We conclude by reviewing a construction from a forthcoming companion paper on the non-simply-laced correspondence. Fractional rotation of twisted vacuum FFH opers gives rise to a new class of difference opers, the $(G,η,σ)$-opers, whose connections combine the spectral shift $u\mapstoηu$ with a Dynkin diagram automorphism $σ$. The minors of their universal Wronskians satisfy the $QQ$-relations of the Langlands-dual quantum affine types.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2605.09738v3'>2605.09738</a>\]&nbsp; **Lacunary recurrences and 2-adic properties of Eisenstein series**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Liubomir Chiriac, Andrei Jorza &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+<details><summary>Abstract</summary><p>We study the rational coefficients that arise when the Eisenstein series $G_k$ is expressed as a polynomial in $G_4$ and $G_6$, proving a conjecture that gives an exact formula for their minimal 2-adic valuation in terms of the binary expansion of the weight. The proof uses lacunary recurrences for Eisenstein series and yields refined information about the first valuation levels. As an application, we prove irreducibility results for Faber polynomials associated to dyadic linear combinations of powers of Eisenstein series.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40285v1'>2611.40285</a>\]&nbsp; **Tableau shifts for graded multiplicities in the $(\mathrm{GL}_4,\mathrm{O}_4)$ Kostant-Rallis setting**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Andrew Frohmader, Jeb Willenbring &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 9 pages, 1 figure
+
+<details><summary>Abstract</summary><p>Wallach and Willenbring computed the graded multiplicities of irreducible $\mathrm{SO}_4$-representations in the coordinate ring of the nilpotent symmetric $4\times4$ matrices. Using a tableau formula for the symmetric pair $(\mathrm{GL}_4,\mathrm{O}_4)$, we construct two explicit injections that explain shift formulas for these multiplicities allowing us to give a tableau proof of the Wallach-Willenbring shift and a companion recurrence in a second direction on the dominant weight lattice of $\mathrm{SO}_4$. Iterating the recurrences gives a positive expression for the graded multiplicities.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2606.21817v3'>2606.21817</a>\]&nbsp; **Bounded elementary generation of SL_2: nearly the end**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** B. E. Kunyavskii, D. W. Morris, A. S. Rapinchuk &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.GR &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 20 pages. v2: minor corrections. v3: to appear in Bulletin of the London Mathematical Society
+
+<details><summary>Abstract</summary><p>Let $\mathcal{O}_S$ be the ring of $S$-integers of a global field $K$ of any characteristic, where $S$ is a finite set of valuations of $K$ (and $S$ contains all of the archimedean valuations if the characteristic is zero). We prove that if $|S| \ge 2$, then every unimodular $(2 \times 2)$-matrix over $\mathcal{O}_S$ is a product of $\leq 7$ elementary matrices. This nearly optimal bound essentially concludes the investigation of bounded elementary generation of $SL_2(\mathcal{O}_S)$ started over 50 years ago.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.07333v2'>2611.07333</a>\]&nbsp; **On explicit units in a family of cubic fields and the arithmetic of curves arising from powers of these units**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Iwao Kimura, Hikaru Umemoto &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 31 pages. v2: added Section 9.7 (Remark 9.12), a second proof of Theorem D determining the integral points of C_4 by elliptic logarithms, without quadratic Chabauty or regular models; standard notation is now defined before use. PARI/GP and SageMath scripts: https://github.com/iwaokimura/cubic-fields-unit-powers (v1.3)
+
+<details><summary>Abstract</summary><p>For an integer $b\neq0,1$ let $K_b$ be the cubic field generated by the unique real root of $x^3-3bx-b^3$, let $η_0$ be its fundamental unit, and let $η_b$ be the explicit unit studied in the companion paper (arXiv:2609.37389). Write $η_b=η_0^{n(b)}$. Deciding whether $n(b)$ is divisible by $q$ amounts to finding the integral points of a plane curve $C_q$ of degree $2q$. We prove that for every integer $q\ge1$ the curve $C_q$ is irreducible with $g(C_q)=\binom{q-1}{2}$, the genus of a smooth plane curve of degree $q$ rather than of degree $2q$. The proof is not a genus computation but a structural one: $C_q$ is the inverse image, under the $q$-power map of a two-dimensional torus, of the curve traced by the minimal polynomial of $η_b$ as $b$ varies, and the formula falls out of two applications of Riemann-Hurwitz in the resulting tower. As a consequence the problem splits into exactly three regimes: $q=2$ rational, $q=3$ elliptic, and $q\ge4$ of general type. In particular only finitely many $b$ have $q\mid n(b)$ for each $q\ge4$. A lower bound for linear forms in two logarithms gives $n(b)<6082138$ for every $b$, so $n(b)\in\{1,2\}$ for all but finitely many $b$, though not effectively. We add two computations: $n(b)$ is determined outright for $|b|\le10^{30}$, and the rational points of $C_4$ are determined by quadratic Chabauty, giving $4\mid n(b)\iff b\in\{-75,-3,5,96\}$. We state precisely which parts of the latter rest on certified arithmetic and which do not. Finally, we show that $K_b\cong K_{b'}$ with $b\neq b'$ holds for $\{b,b'\}=\{-1,5\}$, and otherwise only if one of the two parameters, $c$ say, satisfies $|c|>10^{30}$ and $n(c)$ is divisible by a prime $q\ge5$. There are only finitely many such pairs.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40262v1'>2611.40262</a>\]&nbsp; **Some bounds on the number of integer points in a ball or on a sphere**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Jiucheng Dai, Rishi Gujjar, Noah Stephens-Davidowitz &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+<details><summary>Abstract</summary><p>$\newcommand{\Z}{\mathbb{Z}} \renewcommand{\vec}{\mathbf} \newcommand{\R}{\mathbb{R}}$We present multiple upper and lower bounds on the number of integer lattice points in a ball or on a sphere in $d$ dimensions, specifically on the functions $$ r_d(m) := |\{ \vec{z} \in \Z^d \ : \ \|\vec{z}\|^2 = m\}| $$ and $$ N(d,m;\vec{t}) := |\{ \vec{z} \in \Z^d \ : \ \|\vec{z} - \vec{t}\|^2 \leq m\}| \; $$ for $\vec{t} := (t_1,\ldots, t_d) \in \R^d$. First, we present relatively simple upper and lower bounds on $r_d(m)$ of the form $$ \binom{m + αd - 1}{m} \; $$ for integers $m$ and some $α> 0$, as well as slightly more complicated generalizations that are \emph{quite} tight. These bounds are proven by a simple technique of showing that if such a bound holds for some small values of $d$, then it must hold for larger values of $d$. We then observe that such bounds hold for small values of $d$ using Jacobi's celebrated exact formulas for $r_d(m)$ for small even values of $d$. Second, for $m \geq 1$ we prove that $$ N(d,m;\vec{t}) = e^{-χ(m;\vec{t})} \inf_{τ> 0} e^{πτm} Θ(τ; \vec{t}) \; , $$ where $Θ(τ;\vec{t})$ is the $d$-dimensional theta function and the error term $χ(m;\vec{t}) $ satisfies $ 0 \leq χ(m;\vec{t}) \leq C\min\{\sqrt{d}, \sqrt{m} \log(d/m+2)\}$ for a small universal constant $C > 0$. We prove the latter result by revisiting Mazo and Odlyzko's beautiful proof that $0 \leq χ(αd; \vec{t}) \leq C_{α,δ} \sqrt{d}$ for an unspecified constant $C_{α, δ} > 0$, where $δ> 0$ is such that $\|\vec{t}\|^2 \leq (α- δ) d$. As a consequence, we resolve an open question of Mazo and Odlyzko.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40256v1'>2611.40256</a>\]&nbsp; **Joyce Transport on Elliptic Triples**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Wenyu Gao &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 34 pages, 1 figure
+
+<details><summary>Abstract</summary><p>We study a real family of stability conditions on $\mathcal{T}_C=D^b(\mathrm{Mor}(\mathrm{Coh}C))$ for an elliptic curve $C$ over a finite field. On the connected component containing this family, we determine the Lie subalgebra generated by the Joyce elements in the derived Hall algebra. At parameter zero, the coefficient of a nonzero triple in its Joyce element is equal to the derivative at zero of a polynomial that counts its flags of subobjects in its phase category. We use this method to determine all coefficients of morphisms between indecomposable sheaves in the same stable tube.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2610.10609v2'>2610.10609</a>\]&nbsp; **A Generalization of the Riemann Functional Equation with Three Variables**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** José Risomar Sousa &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** The domain of z has been extended to z>1. It has 26 pages
+
+<details><summary>Abstract</summary><p>The discovery that the generalized Riemann functional equation from the literature can be extended to real $b > 1$, by exploiting symmetries of a new formula for the Hurwitz zeta function with respect to the shift parameter $(b)$, led to the search for a similar relation for the Lerch $Φ$ function, $Φ(e^z,k,b)$, where a new formula is used as a starting point and the symmetries with respect to $b$ are exploited again. This search resulted in a generalization of the Riemann functional equation with three variables, whose domain is then extended to $b>1$, with the aid of a new self-contained Lerch $Φ$ formula, making the relation hold for all real $b$. As a secondary objective, we address the problem of obtaining the analytic continuation of a finite summation that appears in a formula for the Lerch $Φ$ function. Above all, this paper demonstrates, with clear elementary mathematics, how a functional equation can be derived.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2511.19164v2'>2511.19164</a>\]&nbsp; **Every $Q$-polynomial distance-regular graph is sharp over $\mathbb{R}$**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Blas Fernández, Jae-Ho Lee, Jongyook Park &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.CO &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 32 pages
+
+<details><summary>Abstract</summary><p>Let $Γ$ denote a distance-regular graph with vertex set $X$ and diameter $D \geq 3$. Fix a vertex $x \in X$. Let the field $\mathbb{F}$ be either $\mathbb{R}$ or $\mathbb{C}$. Let $\mathrm{Mat}_X(\mathbb{F})$ denote the $\mathbb{F}$-algebra of matrices whose rows and columns are indexed by $X$ and all entries in $\mathbb{F}$. The Terwilliger algebra $T^\mathbb{F} = T^\mathbb{F}(x)$ is the subalgebra of $\mathrm{Mat}_X(\mathbb{F})$ generated by the adjacency matrix $A$ of $Γ$ and the dual primitive idempotents $\{E_i^*\}_{i=0}^D$ of $Γ$ with respect to $x$. Let $\{E_i\}_{i=0}^D$ denote the primitive idempotents of $A$. Assume that the ordering $\{E_i\}_{i=0}^D$ is $Q$-polynomial. Let $W$ denote an irreducible $T^\mathbb{F}$-module. We say that $W$ is sharp over $\mathbb{F}$ whenever $\dim (E_r^* W) = 1$, where $r$ is the endpoint of $W$. It is known, by Nomura and Terwilliger (2008), that every irreducible $T^\mathbb{C}$-module is sharp. In this paper, we prove that every irreducible $T^\mathbb{R}$-module is sharp. Once this is established, we obtain four additional results: (i) if $W$ is an irreducible $T^\mathbb{R}$-module, then its complexification $W^\mathbb{C}= W \otimes_{\mathbb{R}} \mathbb{C}$ is an irreducible $T^\mathbb{C}$-module; (ii) two irreducible $T^\mathbb{R}$-modules $W_1$ and $W_2$ are isomorphic if and only if their complexifications $W_1^\mathbb{C}$ and $W_2^\mathbb{C}$ are isomorphic as $T^\mathbb{C}$-modules; (iii) if $\bigoplus_{i=1}^h \mathrm{Mat}_{n_i}(\mathbb{C})$ is the Wedderburn decomposition of $T^\mathbb{C}$, then $\bigoplus_{i=1}^h \mathrm{Mat}_{n_i}(\mathbb{R})$ is the Wedderburn decomposition of $T^\mathbb{R}$; (iv) each of the subalgebras $E_1^* T E_1^*$, $E_1 T E_1$, $E_D^* T E_D^*$, and $E_D T E_D$ is commutative and every element of these algebras is a symmetric matrix.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40206v1'>2611.40206</a>\]&nbsp; **A tower of reducible sets and new lower bounds for three-term progression-free sets in $\mathbb{F}_p^n$ and in the integers**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Christian Elsholtz, Arnd Roth &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.CO &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+<details><summary>Abstract</summary><p>We develop an inductive construction of non-mid-point reducible sets in tori of arbitrary dimension. It is a new type of lifting to higher dimensions, which can improve upon the density obtained by Cartesian products. Starting from a one-dimensional interval, the construction produces a tower of sets whose slice measures satisfy a linear recursion. We prove an additional exponential growth compared with the previous constructions. By the lifting principle of Elsholtz, Proske and Sauermann this yields three-term progression-free subsets of $(\Zm)^n$ of size $(cm)^{n-O(\log n)}$ with $c=0.554993$, for every fixed $m\ge2$, where $c=\sqrt{7/24}\approx0.5401$ was known. A quantitative version of the induction preserves the potentials that Elsholtz, Hunter, Proske and Sauermann use in Behrend's construction, up to arbitrarily small losses of volume. Consequently $r_3(N)\ge N\cdot2^{-(C+o(1))\sqrt{\log_2N}}$ with $C<2.60685$, improving the previous constant $2\sqrt{\log_2(24/7)}\approx2.6665$. A different removal order yields larger reducible sets in dimensions two and three, and improves the construction in dimension four. We also prove upper bounds for reducible sets and for the inductive construction.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40197v1'>2611.40197</a>\]&nbsp; **The golden ratio and the spacings of multiples modulo p**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Prashant Chaudhary, Kapil Khandelwal &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 46 pages. Code and data: https://doi.org/10.5281/zenodo.23194312. Companion paper: arXiv:2611.33046
+
+<details><summary>Abstract</summary><p>How evenly can the multiples of a unit modulo $p$ spread around $\mathbb{Z}/p\mathbb{Z}$ when every stage counts? For an integer $p\ge2$ and a unit $r$ modulo $p$, place $0,r,2r,\dots$ on $\mathbb{Z}/p\mathbb{Z}$ one at a time, and let $Φ(p,r)$ be the sum, over all $p$ stages, of $\binom{g}{2}$ over the arc lengths $g$. Here $p\,Φ(p,r)$ counts the empty periodic boxes of the lattice $\{(i,ir)\}$. We show that the minimum $m(p)$ of $Φ(p,r)$ over the units satisfies $\liminf m(p)/(p^2\log p)=C_{\mathrm g}$, where $C_{\mathrm g}=τ^2/(10\logτ)=0.544\ldots$ and $τ$ is the golden ratio; the Cauchy--Schwarz inequality alone gives the constant $1/2$. The proof is elementary and gives $Φ(p,r)\ge C_{\mathrm g}p^2\log(p/2)+p^2/8+p/4$ for every $p\ge2$ and every unit $r$, and the ratio $m(p)/(p^2\log p)$ tends to $C_{\mathrm g}$ along the Fibonacci numbers. Up to an error of $O(p^2\log p)$, $Φ(p,r)$ equals $p^2/6$ times the sum of the partial quotients of $r/p$, so $m(p)=O(p^2\log p)$ if and only if every $p$ has a unit whose partial quotients sum to $O(\log p)$. The liminf is not a limit: an elementary count shows that the ratio exceeds $C_{\mathrm g}$ by a fixed amount for almost all $p$. Computer-assisted certificates show that only $O((\log X)^{69})$ integers $p\le X$ have $m(p)\le C_{\mathrm g}p^2\log p$, and, together with theorems of Kan and of Pollicott and Vytnova, place the ratio between $0.54538$ and $0.584$ for a set of $p$ of density one. These are asymptotic statements: among $2\le p\le3000$ only $p=506$ has $m(p)>C_{\mathrm g}p^2\log p$. For coprime $p$ and $q$, a reciprocity law relates $Φ(p,q)$ and $Φ(q,p)$ through the mass of the numerical semigroup $\langle p,q\rangle$, and the three quantities form a binary quadratic form that transforms along the continued fraction of $q/p$.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40179v1'>2611.40179</a>\]&nbsp; **Consequences of "No Siegel zeros"**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-30 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Andrew Granville &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+<details><summary>Abstract</summary><p>We give a more precise and arguably easier version of OpenAI's proof that there are no Siegel zeros. We give uniform bounds on $ \sum_{ p\leq x } \frac{ (d/p) \log p}p$ and therefore that $ | \frac{L'}{L}(1,(d/\cdot)) | \leq \ \log |d|+\log\log |d| +O(1)$. We deduce that if $L(β,(d/\cdot))=0$ with $β\in \mathbb R$ then $ β\leq 1-\frac{c}{\log |d|}$ for any $c<1$; and show, in an elementary way, that $L(1,(d/\cdot))\ \ge\ \frac{c}{\log|d|} $ for any $c<1/5$. Finally we develop a preprint of Pollack \cite{poll} using ideas of Matomäki, Merikoski, and Teräväinen \cite{mmt} to give an elementary explicit Linnik's theorem; that there is a prime $p\equiv a\pmod Q$ with $p\le Q^{138}$. Claude helped with some of the more technical aspects.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2507.08642v2'>2507.08642</a>\]&nbsp; **Root stack valuative criterion for good moduli spaces**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Dori Bejleri, Giovanni Inchiostro, Matthew Satriano &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.AG &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** Comments are welcome! V2: minor corrections
+
+<details><summary>Abstract</summary><p>We prove a root stack valuative criterion for good moduli space maps and for gerbes for reductive groups under some mild assumptions on the residue characteristic. We give several applications to parahoric extension for torsors, rational points on stacks, gerbes and homogeneous spaces, and the geometry of fibrations.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40106v1'>2611.40106</a>\]&nbsp; **Solvable Groups with Square-Free Character Degree-Codegree GCDs**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Karam Aldahleh, Yong Yang &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.GR &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 13 pages, 0 figures
+
+<details><summary>Abstract</summary><p>For an irreducible character $χ$ of a finite group $G$, its codegree is $\mathrm{cod}(χ)=|G:\kerχ|/χ(1)$. We study finite solvable groups $G$ for which $\gcd(χ(1),\mathrm{cod}(χ))$ is square-free for every irreducible character $χ$. We characterize the nilpotent groups with this property and prove that the Fitting height and derived length are at most $5$ and $6$, respectively. Both bounds are sharp. Writing $\mathrm{F}(G)$ for the Fitting subgroup, we also show that the quotients $G/\mathrm{F}(G)$ have unbounded Prüfer rank.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40098v1'>2611.40098</a>\]&nbsp; **On systems of quadratic forms in many variables**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Wooyeon Kim, Kiseok Yeon &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 35 pages, all comments welcome!
+
+<details><summary>Abstract</summary><p>In this paper, we prove that a system of $R$ quadratic forms in at least $4R+1$ variables has a nonzero integer solution, provided that it defines a smooth complete intersection of codimension $R$ over $\mathbb{C}$ and is soluble over $\mathbb{R}$ and $\mathbb{Q}_p$ for all primes $p\leq (2R)^R$. Furthermore, we establish an asymptotic formula for the number of integer solutions of bounded height to such a system. More precisely, let $Q_1,\ldots,Q_R\in \mathbb{Z}[\mathbf{x}]$ be quadratic forms in $n$ variables, and define \begin{equation*} N(T):=\#\{\mathbf{x}\in [-T,T]^n\cap \mathbb{Z}^n:\ Q_1(\mathbf{x})=\cdots= Q_R(\mathbf{x})=0\}. \end{equation*} Let $\mathcal{Z}_{\mathbb{C}}\subset\mathbb{P}^{n-1}(\mathbb{C})$ be the projective variety defined by $Q_1=\cdots=Q_R=0$, and suppose that $\mathcal Z_{\mathbb{C}}$ is a smooth complete intersection of codimension $R$. Then, whenever $n\geq 4R+1$, one has the asymptotic formula \begin{equation*} N(T)=cT^{n-2R}+O(T^{n-2R-δ}),\ \text{as}\ T\rightarrow\infty, \end{equation*} for some $δ>0,$ where $c$ is the product of local densities. The variable bound $n\geq 4R+1$ represents the square-root cancellation threshold.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40082v1'>2611.40082</a>\]&nbsp; **Simultaneous Fermat pseudoprimes with two prime factors: rank-dependent logarithmic savings and sifted base-3 proportions**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Santiago Pineda Montoya, Johan Heriberto Rúa Muñoz, Jaiberth Porras Barrera, Edisson Gallego González &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 43 pages. Ancillary files contain the programs and reference outputs that reproduce all computations
+
+<details><summary>Abstract</summary><p>We count products of two distinct primes up to $X$ that pass the Fermat test in prescribed bases. For base 2 and for bases 2 and 3 we obtain rank-dependent logarithmic savings at the respective powers $X^{3/4}$ and $X^{2/3}$. Under the generalized Riemann hypothesis for the associated Kummer fields, the two-base bound improves to $O_\varepsilon(X^{13/20+\varepsilon})$ for every $\varepsilon>0$. A power saving below $3/4$ for the base-2 count, or for overpseudoprimes to base 2, is equivalent to the following estimate for some $δ,η>0$: the number of primes $p\le y$ for which 2 has multiplicative order at most $p^{1/2+δ}$ is $O(y^{1-η})$. On five fixed ratios of $q-1$ to $p-1$, we give exact base-3 criteria for prime pairs passing base 2. On every fixed reduced ratio $b/a>1$ with $a\le2$, the associated local conditions are asymptotically independent when $q$ is prime and its companion has no small prime factor. For the five specified ratios we obtain the same proportions for prime pairs under explicit prime-value conjectures. In the factored catalog up to $10^{16}$, six ratios account for 315497 of the 394131 simultaneous semiprimes.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40058v1'>2611.40058</a>\]&nbsp; **Pólya groups and capitulation in some real biquadratic number fields**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Said EL Madrari, Mohammed Taous, Abdelkader Zekhnini &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+<details><summary>Abstract</summary><p>The Pólya group, $\mathcal{P}_O(K)$, of a number field $K$ is the subgroup of its ideal class group $\mathrm{C}_K$ generated by the classes of the products of the maximal ideals of $K$ having the same absolute norm. $K$ is said to be a Pólya field if $\mathcal{P}_O(K)$ is trivial. In this note, we are interested in determining, using capitulation theory, the Pólya groups of some real biquadratic number fields $K=\mathbb{Q}(\sqrt{d_{1}},\sqrt{d_{2}})$, where $d_1$ and $d_2$ are two square-free real integers satisfying certain conditions. As a consequence, we deduce all such Pólya fields $K$, and the structure of their first cohomology group of units.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40046v1'>2611.40046</a>\]&nbsp; **Permutation representations of wreath products of finite groups**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Fabio Scarabotti &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+<details><summary>Abstract</summary><p>We introduce and study a broad class of permutation actions of wreath products $F\wr G$ of finite groups, constructed from a finite set $V$ equipped with a faithful transitive $G$-action, a surjective map $α\colon X\to A$ between finite sets, and a family of pairwise non-isomorphic transitive $F$-spaces $\{Y_a\}_{a\in A}$. Adopting a coordinate-free approach based on set compositions, we classify the $F\wr G$-orbits, determine their stabilizers and isomorphism classes, and describe the double-coset decompositions via iterated orbit partitions. Applying Clifford theory and the representation theory of wreath products, we decompose the associated permutation representations into irreducible constituents and construct explicit bases for their isotypic components. We establish necessary and sufficient conditions for multiplicity freeness, obtaining explicit formulas for the corresponding spherical functions and their orthogonality relations, as well as criteria for the resulting Gelfand pairs to be symmetric. Finally, we specialize our general framework to three major settings: Young permutation representations for wreath products $F\wr \mathsf{Sym}(V)$ via semistandard tableaux and Kostka numbers; complete centipede subtrees and $k$-insects in finite rooted $q$-ary trees under the action of $\Aut(\mathcal{T}_{q,h})$; and a new family of finite Gelfand pairs for the generalized symmetric group $\mathsf{C}_n\wr \mathsf{Sym}(V)$ whose spherical functions are expressed in terms of Hahn polynomials.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.40033v1'>2611.40033</a>\]&nbsp; **Fixed-point proportion of the geometric iterated Galois groups of Lattès maps**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Jorge Fariña-Asategui, Santiago Radi &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 13 pages
+
+<details><summary>Abstract</summary><p>Lattès maps, together with Chebyshev polynomials, are conjectured to be the only rational functions whose geometric iterated Galois groups have positive fixed-point proportion. Here, we explicitly compute the fixed-point proportion of the geometric iterated Galois group of a Lattès map, proving that it only depends on its degree and whether its postcritical orbits all intersect or not. In particular, we confirm that their fixed-point proportion is always positive.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2502.20611v2'>2502.20611</a>\]&nbsp; **Inductive construction of supercuspidal $L$-packets**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Raphaël Beuzart-Plessis, Michael Harris, Jack Thorne &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** Revised version for publication in the AMS proceedings of the conference "The legacy of John Tate, and beyond."
+
+<details><summary>Abstract</summary><p>Genestier--Lafforgue and Fargues--Scholze have constructed a semisimple local Langlands parameterization for reductive groups over equicharacteristic local fields. Assuming a version of the stable twisted trace formula for function fields, we prove the surjectivity of this parameterization for unramified quasi-split groups in characteristic not dividing the order of the Weyl group.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.39955v1'>2611.39955</a>\]&nbsp; **Cancellation Algebras and Groups Associated with Orbit Closures**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Bharat Adsul, Milind Sohoni, Subrahmanyam K Venkata &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+<details><summary>Abstract</summary><p>Let $γ(t)y\to z$ be a one-parameter degeneration in a finite-dimensional representation of an algebraic group $G$. Assume that $γ(t)$ is ample. We construct a descending chain of cancellation Lie algebras, from the ambient Lie algebra through the stabilizer of $z$ to the limiting stabilizer of $y$. We show that there is a corresponding filtration of the limiting orbit tangent space with successive quotients naturally isomorphic to quotients of the cancellation algebras as modules. Using jet stabilizers, we realize these algebras as Lie algebras of algebraic subgroups of the stabilizer of $z$. Examples involving matrix actions and binary forms illustrate the construction and its dependence on the path of degeneration.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.39944v1'>2611.39944</a>\]&nbsp; **The archimedean Ichino--Ikeda constant for $U(n-1,1)\supset U(n-2,1)$ and period relations of Grobner, Harris and Lin**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Fabian Januszewski &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+<details><summary>Abstract</summary><p>Grobner, Harris and Lin established a form of Deligne's conjecture on critical values of $L$-functions for a class of automorphic motives over CM fields under a certain regularity condition, a conjecture on the non-vanishing of twisted central $L$-values, and a hypothesis of rationality of archimedean integrals of Ichino--Ikeda type. Let $π$ be a discrete series representation of $U(n-1,1)$ and $σ$ a discrete series representation of $U(n-2,1)$ in the position considered by Grobner, Harris and Lin. We compute the local Ichino--Ikeda integral of $π\otimesσ^\vee$ on the minimal $K$-types. The integral equals the volume of the compact dual, divided by the dimension of a finite-dimensional representation and by an explicit product of rational functions of the infinitesimal character. As a consequence the product over the archimedean places of the normalized local integrals is algebraic, for the rational structures of Harris at a CM point and for the normalization of the measures of Grobner, Harris and Lin. This resolves the product form of the archimedean hypothesis of Grobner, Harris and Lin for suitable test vectors. Over imaginary quadratic fields we deduce, without the archimedean hypothesis, the relation between automorphic periods on which their result rests, at a given embedding and with a larger number field, assuming their non-vanishing conjecture and a condition on the de Rham structures along the induction of their proof. Over general CM fields the Petersson norms of de Rham rational forms differ by CM periods which we expect to be transcendental, and we obtain the relation for the periods of forms chosen along the induction, up to a factor determined by its base, under the same assumptions and a further condition there.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.39941v1'>2611.39941</a>\]&nbsp; **New integer sequence OEIS A392714 counts Wronskians, II. Computing within the permutation group algebra**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Kian C. Shah, Arthemy V. Kiselev &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RA &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** Expanded extract from arXiv:2605.11137 [math.CO]; Proc. 36th International Colloquium on Group Theoretical Methods in Physics (Valladolid, Spain, 13-17 July 2026); 16 pages, 1 figure, 4 tables; program code stored externally in Ref. [12]
+
+<details><summary>Abstract</summary><p>In the context of strongly homotopy Lie algebras, we study Wronskians as $N$-ary Lie brackets. Namely, let $w_j(x)\cdot\partial_x^p$ be differential operators with smooth coefficients and of strict order $p\in\mathbb{N}_{\geq 1}$ on the real line $\mathbb{R}$; by alternating $N=2p$ of them, we get $\mathrm{Alt}(w_1\partial_x^p,\ldots,w_N\partial_x^p)=c(p)\cdot\mathrm{Wronsk}(\{w_j\})\cdot\partial_x^p$. Every $σ\in\mathbb{S}_{N(=2p)}$ contributes with $(-)^σ\cdot(w_{σ(1)}\partial_x^p\circ\cdots\circ w_{σ(N-1)}\partial_x^p)(w_{σ(N)})$ to the r.h.s.; whenever we put $w_j:=x^{j-1}$, this is $(-)^σc(σ,p)\in\mathbb{Z}$, and the support of the map $σ\mapsto(-)^σc(σ,p)$ is the set $Φ_p$ of late-growing permutations. For instance, $Φ_{p=1}=\{\mathrm{id}\}$ and Lie brackets fix $c(p=1)=1$. We discover that computing $c(p>1)$ can be done fast in the permutation group algebra (indeed, by subtracting $\{\mathrm{id}-σ\}$ termwise). This algebraic approach not only gives us the exact values up to $p=7$ but also provides the lower bound $v_p(c(p))\geq p-1$ for the $p$-adic valuations of $c(p)$ at any prime $p$.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.39917v1'>2611.39917</a>\]&nbsp; **Universal quadratic forms have unbounded rank in every degree**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Pavlo Yatsyna &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 7 pages
+
+<details><summary>Abstract</summary><p>We prove that for every integer $d\ge2$ there are infinitely many totally real number fields of degree $d$ over which every universal quadratic form has rank at least a positive constant, depending only on $d$, times the fourth root of the discriminant. These fields are the subfields of degree $d$ of the cyclotomic fields of prime conductor $q\equiv1\pmod{2d}$.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.39908v1'>2611.39908</a>\]&nbsp; **Systems of cubic forms over $p$-adic fields**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Rainer Dietmann &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 5 pages
+
+<details><summary>Abstract</summary><p>We show that if $p \ge 5$ is a prime and $C_1, \ldots, C_r \in \mathbb{Q}_p[X_1, \ldots, X_n]$ are cubic forms with $n > \frac{72r^2}{1-\log 2/\log p}$, then the system $C_1=\ldots=C_r=0$ has a common non-trivial $p$-adic zero. This improves the previously known cubic dependence on $r$ to quadratic dependence, uniformly for all primes $p \ge 5$.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.39872v1'>2611.39872</a>\]&nbsp; **A Note on Representations of Finite Groups with a View Towards the Neukirch-Uchida Theorem**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Pavel Solomatin &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 19 pages, 1 diagram
+
+<details><summary>Abstract</summary><p>We prove two theorems on monomial representations of finite groups generalising results of de Smit. Both give conditions under which a subgroup $H$ of a finite group $G$ is determined up to conjugacy: the first by a single induced representation, the second by the permutation representations of $H$ and of the kernel of a character of $H$, or by the latter alone when this character has prime order. We then build a framework for theorems of Neukirch-Uchida type on the second result and on a lemma on regular layers, extending an approach of an earlier paper of the author. A profinite group whose isomorphic open subgroups have isomorphic permutation representations has all isomorphic open subgroups conjugate if it has enough Clifford characters, and every isomorphism between open subgroups is induced by conjugation if it has enough regular layers. Applied to the absolute Galois group of $\mathbb{Q}$, this gives new proofs of the Neukirch-Uchida theorem in its weak and strong forms.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.39867v1'>2611.39867</a>\]&nbsp; **Restricting representations of finite and p-adic reductive groups to unipotent subgroups**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Dongwen Liu, Dipendra Prasad &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+<details><summary>Abstract</summary><p>We formulate a conjecture about nonvanishing of $π_{N,ψ}$ , where $ψ: N \rightarrow {\mathbb C}^\times$ is any character of any unipotent subgroup N of a quasi-split connected reductive group G over a finite or nonarchimedean local field, and $π$ is any irreducible generic representation of G. In characteristic zero or sufficiently large positive characteristic, we prove the conjecture for $GL_n$ and for the Steinberg representation of any connected reductive group. We also consider the restriction of any irreducible representation of G to a maximal unipotent subgroup U , or to a maximal F-split connected solvable subgroup $B_0 = AU$, where A is a maximal F-split torus of G normalizing U . We formulate two conjectures about these restrictions in appropriate Grothendieck groups, for stable representations over local fields and uniform representations over finite fields.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.39863v1'>2611.39863</a>\]&nbsp; **The unit and spherical Hecke fundamental lemmas for the Friedberg--Jacquet comparison**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Zhengyu Mao, Chen Wan &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+<details><summary>Abstract</summary><p>We give a proof of the general rank fundamental lemma (of regular orbits) for the whole spherical Hecke algebra, for the Friedberg-Jacquet relative trace formula. The proof uses a new strategy of a family of Hankel transforms satisfying Fourier compatibility relation. The construction of the transforms uses Godement-Jacquet transform on the general linear group side, and the Langlands-Shahidi theory on the orthogonal group side. The proof also makes extensive use of functional analysis and establishes the spectral equality between local unramified Bessel distributions at the same time. We also discuss what other relative trace formulas can be proved using this method.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.39851v1'>2611.39851</a>\]&nbsp; **How many arithmetic modes recover the sign of a high derivative of a theta correlation?**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Wei Sun &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+<details><summary>Abstract</summary><p>Let \(\cH(τ,t)=2|ξ(\tfrac12+τ+\ii t)|^2\), and let \(\cH_N\) denote the truncation of its theta representation to pairs of positive integers \((m,n)\) with \(mn\le N\). Fix a nonempty compact height interval \(I\). For each fixed \(N\) and all sufficiently large \(p\), the \(2p\)-th \(τ\)-derivative at \(τ=0\) is negative for \(\cH_N\) and positive for \(\cH\) throughout \(I\). As \(p\to\infty\), the least cutoff \(N\) for which this derivative of \(\cH_{N'}\) is positive on \(I\) for every \(N'\ge N\) is asymptotic to \(0.6044658090\ldots\,p/\log p\). The law is uniform over intervals contained in \(|t|\le K\sqrt{p/\log p}\) for each fixed \(K>0\). Comparison with the omitted pairs \(m=1,\ n>N\) gives a real center whose ceiling is the exact cutoff outside a shrinking neighborhood of the integers. Within that neighborhood at most two adjacent candidates remain. One cutoff also makes a block of consecutive high derivatives of \(-\partial_τ\cH_N/τ\) with respect to \(τ^2\) strictly negative throughout \(0\leτ\le\tfrac12\), using the continuous extension at zero. All results are unconditional.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.39850v1'>2611.39850</a>\]&nbsp; **Local Square-Root Cancellation for Quartic Weyl Sums**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Guanyu Fang, Sian Fang, Victor Zhenyu Guo, Danqing He &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+<details><summary>Abstract</summary><p>We study local $L^p$ moments of quartic Weyl sums along $(t,t^2,t^3,t^4)$ over subintervals of $[N/2,N]$ on positive boxes $[0,N]\times[0,N^2]\times[0,N^a]\times[0,N^b]$. For $11\le p\le 12$, $a\ge b\ge 0$, and $a+b=p/2-3$, we prove $L^p$-averaged square-root cancellation up to an $N^\varepsilon$ loss, establishing the quartic moment-curve case of Demeter's conjecture on positive boxes. For $p=10$, $1\le a\le 2$, and $b=2-a$, we establish the corresponding tenth-moment bound uniformly in $a$, even though square-root cancellation fails on symmetric boxes when $b>0$. The proofs combine Poisson summation on rational arcs, curvature decomposition and rescaling, and small-cap decoupling for the quartic and cubic moment curves.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.39845v1'>2611.39845</a>\]&nbsp; **Arithmetic truncations of a theta correlation: Fourier positivity and localization of critical-line zeros**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Wei Sun &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+<details><summary>Abstract</summary><p>We truncate a weighted correlation of the Riemann theta kernel by retaining the pairs of theta indices with product at most \(N\). For each tilt \(0<τ\le\tfrac12\), every mode of the tilt derivative with index \(k\ge2\) has a strictly positive Fourier transform. For each fixed \(N\ge1\), the transform of the sum over \(1\le k\le N\) is negative for all sufficiently large \(\lvert t\rvert\). At tilt \(\tfrac12\) we locate the end of its first interval of Fourier nonnegativity at \(4N+(2/π)\log N+O(\log\log N)\). Assuming the Riemann hypothesis, the same two leading terms hold with error \(o(\log N)\), uniformly when the tilt ranges over a compact subinterval of \((0,\tfrac12]\). At zero tilt, the Fourier transform of each finite truncation is negative at every critical-line zero. For a fixed such zero of multiplicity \(m\), we locate both endpoints of the surrounding negative interval and show that its width has logarithm \(-πN/m+(5/(4m))\log N+o(\log N)\). This result is unconditional. The leading term for the width depends on the divisor weights of the omitted modes and the first nonzero derivative of \(ξ\) at the zero.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.39831v1'>2611.39831</a>\]&nbsp; **Density of shapes of periodic tori in arbitrary rank**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Nguyen-Thi Dang, Nihar Gargava, Jialun Li &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.DS &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 54 pages. Comments welcome
+
+<details><summary>Abstract</summary><p>Under the action of diagonal matrices $A \curvearrowright \mathrm{PGL}_{n+1}(\mathbb{R})/\mathrm{PGL}_{n+1}(\mathbb{Z})$, we consider the compact orbits. To each such orbit $F$, one can associate the shape point $\mathrm{sh}(F)\in\mathrm{PGL}_{n}(\mathbb{R})/\mathrm{PGL}_{n}(\mathbb{Z})$ corresponding to the lattice of periods of $F$ in the Lie algebra $\mathfrak{a}\simeq\mathbb{R}^{n}$ of $A$. We show that the set of shapes of compact orbits is dense in $\mathrm{PGL}_{n}(\mathbb{R})/\mathrm{PGL}_{n}(\mathbb{Z})$ for all $n\geq 3$. This extends our previous work for $n=2$.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.39815v1'>2611.39815</a>\]&nbsp; **A Kazhdan--Lusztig correspondence at admissible levels in type $A$**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Jianqi Liu, Xingting Wang &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.QA &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+<details><summary>Abstract</summary><p>Let $\ell=-N+p/v$ be an admissible level for $\hat{\mathfrak{sl}}_N$, and let $\mathcal{O}_{\ell,\mathrm{Ord}}$ be the category of ordinary modules over the simple affine vertex operator algebra $L_\ell(\mathfrak{sl}_N)$, with the Huang--Lepowsky--Zhang tensor product. In this paper, we prove that $\mathcal{O}_{\ell,\mathrm{Ord}}$ is ribbon equivalent to the semisimplification of the category of tilting modules for Lusztig's quantum group $U_q(\mathfrak{sl}_N)$ at the root of unity $q=e^{πiv/p}$. The equivalence sends each irreducible module $\hat{L}_\ell(λ)$ to the simple object $L_q(λ)$ with the same highest weight. This proves the correspondence conjectured by Creutzig--Huang--Yang in type~$A$ with the choice $q^{1/N}=e^{πiv/(Np)}$ for the quantum group braiding. For $p>N$, a recognition theorem for ribbon fusion categories with fusion rings isomorphic to that of $L_{p-N}(\mathfrak{sl}_N)$ reduces the proof to comparing the twist and self-braiding of $\hat{L}_\ell(ω_1)$ with those of $L_q(ω_1)$, which is achieved by computing the twist and the braiding eigenvalues from the bottom-degree Zhu algebra modules via the $\odot$-product.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.39776v1'>2611.39776</a>\]&nbsp; **On the Sum of the Reciprocals of $k$-Generalized Lucas Numbers**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Subhasis Panda &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 12 pages. Comments are welcome
+
+<details><summary>Abstract</summary><p>For $k\ge 2$, let $L^{(k)}$ denote the $k$-generalized Lucas sequence. We prove that, for every $n\ge 2$, the nearest integer to $\left(\sum\limits_{m=n}^{\infty}\frac{1}{L_m^{(k)}}\right)^{-1}$ is $L_n^{(k)}-L_{n-1}^{(k)}$, except when $n=2$ and $n=k+1$, where the nearest integer is $L_n^{(k)}-L_{n-1}^{(k)}-1$ and $L_n^{(k)}-L_{n-1}^{(k)}+1$, respectively.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.39764v1'>2611.39764</a>\]&nbsp; **A note on generators of coordinate rings**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Jari Desmet, Ayan Dey &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.RT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 8 pages + references. Comments welcome
+
+<details><summary>Abstract</summary><p>Given a connected simply connected simple complex Lie group $G$, it is known that the coordinate ring $\mathcal{O}(G)$ over $\mathbb{C}$ coincides with the Berenstein--Fomin--Zelevinsky cluster algebra when $G$ is not of type $F_4$. In this short note, we settle the final open case, $F_4$, by showing that $\mathcal{O}(F_4)$ is generated by generalized minors over $\mathbb{C}$.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.39747v1'>2611.39747</a>\]&nbsp; **Restricted linear congruences over finite-norm Dedekind domains**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Enci Wang &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+<details><summary>Abstract</summary><p>Let \(R\) be a Dedekind domain with the finite norm property, and let \(\mathfrak{m}_1,\dots,\mathfrak{m}_k\) be pairwise coprime non-zero ideals of \(R\). Set \(\mathfrak{m}=\mathfrak{m}_1\cdots\mathfrak{m}_k\). Given \(a_{ij},b_i\in R\) and ideals \(\mathfrak{T}_{ij}\mid\mathfrak{m}_i\) \((1\le i\le k,\ 1\le j\le n)\), we count the solutions \((x_1,\dots,x_n)\in (R/\mathfrak{m})^n\) of the system $$ \sum_{j=1}^{n}a_{ij}x_j\equiv b_i\pmod{\mathfrak{m}_i}\quad(1\le i\le k) $$ subject to the restrictions \((x_j)+\mathfrak{m}_i=\mathfrak{T}_{ij}\). Using generalized Ramanujan sums over ideals and the discrete Fourier transform of arithmetic functions, we obtain an explicit formula for the number of solutions. As a special case, we also derive an explicit product formula for a single restricted linear congruence with arbitrary coefficients.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.39734v1'>2611.39734</a>\]&nbsp; **A Proof of the Baruah-Sarma Congruence Conjecture for the Rogers-Ramanujan Continued Fraction**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Bing He &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** Comments are welcome
+
+<details><summary>Abstract</summary><p>Recently, Baruah and Sarma studied congruences satisfied by four infinite products closely related to the celebrated Rogers-Ramanujan continued fraction and proposed a conjecture consisting of three families of congruences. In this paper, we prove this conjecture. Our proof is modular: we realize the relevant quotients as modular functions, construct associated holomorphic modular forms, and apply a Sturm-type theorem. This approach differs from the methods used by Baruah and Sarma in their study of these products.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.39726v1'>2611.39726</a>\]&nbsp; **Quadratic Rational Transformations and Binomial Defining Equations over Finite Fields**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Hongfeng Wu, Li Zhu &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+<details><summary>Abstract</summary><p>Let $q=p^\ell\equiv1\pmod4$ and $n=2^h\ge8$. We count monic irreducible polynomials of degree $n$ over $\mathbb{F}_q$ whose roots can be transformed, by a rational function of degree at most two, into roots of irreducible binomials. A rigidity theorem shows that any two such rational functions at a fixed source root differ by a nonzero scalar multiplication or a scaled inversion. This determines the multiplicities in the count. The number of accessible polynomials is $q^3(q^2-1)/4$ plus an explicit sum of squares; it is nondecreasing in $h$ and eventually constant. Equality with the lower bound holds exactly when $p\equiv5\pmod8$ or $2^h\mid p+1$. For $q\equiv5\pmod8$ we also count split quadratic pullbacks of each binomial by branch type and classify the $\mathrm{PGL}_2(\mathbb{F}_q)$-orbits in the accessible set, with explicit representatives over $\mathbb{F}_5$.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.39721v1'>2611.39721</a>\]&nbsp; **A new proof of Merel's uniform boundedness theorem**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Jit Wu Yap &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+
+> **Comment:** 15 pages
+
+<details><summary>Abstract</summary><p>We give a new proof of Merel's uniform boundedness theorem for $p$-torsion points of elliptic curves for prime $p$. Our proof constructs holomorphic differentials on $X_0(p)$ from CM points with supersingular reduction at $p$, and show that their $p$-adic Chabuty--Coleman integrals vanish on $J_0(p)(\mathbb{Q})$. This vanishing follows from studying the action of Frobenius $\mathrm{Frob}_{\ell}$ at primes $\ell$ where an elliptic curve and a fixed CM elliptic curve are geometrically isomorphic after reduction. We then construct a rank zero quotient of the modular Jacobian $J_0(p)$ and verify the formal immersion criterion of Kamienny--Mazur. This new argument was discovered by GPT 6.2 Astra.</p></details>
+
+---
+
+### \[<a href='https://arxiv.org/abs/2611.32713v3'>2611.32713</a>\]&nbsp; **Dobrowolski-type lower bounds for canonical heights of polynomials of Frobenius type**
+
+
+ &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-11-29 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Jorge Mello &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
+
+<details><summary>Abstract</summary><p>Let $K$ be a number field and let $f\in\OK[x]$ be a monic polynomial of degree $d=p^r$ with $f\equiv x^d+c\pmod p$, such as $x^2+c$. We prove that every $α\in\Kbar$ of degree $D$ over $K$ with infinite orbit under $f$ satisfies $$\hh_f(α)\ \ge\ \frac{c_1}{D\log3D}\exp\bigl(-c_2\sqrt{\log3D}\bigr),$$ where $c_1,c_2>0$ depend only on $f$ and $K$. This implies $\hh_f(α)\ge D^{-1-o(1)}$, making progress towards the dynamical Lehmer conjecture. The polynomial $f$ need not be postcritically finite. For such polynomials, for instance $x^2+1$, no lower bound of polynomial decay in $D$ was previously known. For postcritically finite polynomials such as $x^2-1$, it improves the recent quadratic bound of Habegger and Schmidt. The method is motivated by Dobrowolski's proof on Lehmer's problem.</p></details>
 
