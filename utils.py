@@ -13,6 +13,9 @@ from easydict import EasyDict
 def remove_duplicated_spaces(text: str) -> str:
     return " ".join(text.split())
 
+with urllib.request.urlopen(url, timeout=150) as response:
+    response = response.read().decode('utf-8')
+
 def _request_arxiv_api(url: str) -> List[Dict[str, str]]:
     response = urllib.request.urlopen(url).read().decode('utf-8')
     feed = feedparser.parse(response)
@@ -41,13 +44,13 @@ def _request_arxiv_api(url: str) -> List[Dict[str, str]]:
 def request_paper_with_arXiv_api(keyword: str, max_results: int, link: str = "OR") -> List[Dict[str, str]]:
     assert link in ["OR", "AND"], "link should be 'OR' or 'AND'"
     keyword_query = "\"" + keyword + "\""
-    url = f"http://export.arxiv.org/api/query?search_query=ti:{keyword_query}+{link}+abs:{keyword_query}&max_results={max_results}&sortBy=lastUpdatedDate"
+    url = f"https://export.arxiv.org/api/query?search_query=ti:{keyword_query}+{link}+abs:{keyword_query}&max_results={max_results}&sortBy=lastUpdatedDate"
     url = urllib.parse.quote(url, safe="%/:=&?~#+!$,;'@()*[]")
     return _request_arxiv_api(url)
 
 def request_paper_by_category(categories: List[str], max_results: int) -> List[Dict[str, str]]:
     category_query = "+OR+".join([f"cat:{cat}" for cat in categories])
-    url = f"http://export.arxiv.org/api/query?search_query={category_query}&max_results={max_results}&sortBy=lastUpdatedDate"
+    url = f"https://export.arxiv.org/api/query?search_query={category_query}&max_results={max_results}&sortBy=lastUpdatedDate"
     url = urllib.parse.quote(url, safe="%/:=&?~#+!$,;'@()*[]")
     return _request_arxiv_api(url)
 
@@ -98,7 +101,7 @@ def generate_table(papers: List[Dict[str, str]], ignore_keys: List[str] = []) ->
         title = paper.get('Title', 'No Title')
         # 替换标题中的 \operatorname
         processed_title = re.sub(r'\\operatorname{(.*?)}', r'\\mathrm{\1}', title)
-        title_md = f"### \[{arxiv_id_md}\]&nbsp; **{processed_title}**"
+        title_md = rf"### \[{arxiv_id_md}\]&nbsp; **{processed_title}**"
 
         # --- 2. 元数据 ---
         date = paper.get('Date', '').split('T')[0]
