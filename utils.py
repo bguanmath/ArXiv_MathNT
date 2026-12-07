@@ -13,11 +13,9 @@ from easydict import EasyDict
 def remove_duplicated_spaces(text: str) -> str:
     return " ".join(text.split())
 
-with urllib.request.urlopen(url, timeout=150) as response:
-    response = response.read().decode('utf-8')
-
 def _request_arxiv_api(url: str) -> List[Dict[str, str]]:
-    response = urllib.request.urlopen(url).read().decode('utf-8')
+    with urllib.request.urlopen(url, timeout=150) as response:
+        response = response.read().decode('utf-8')
     feed = feedparser.parse(response)
     papers = []
     for entry in feed.entries:
