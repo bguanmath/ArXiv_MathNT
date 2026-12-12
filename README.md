@@ -1,7 +1,7 @@
 # Daily Papers
 The project automatically fetches the latest papers from arXiv.
 
-Last update: 2026-12-11
+Last update: 2026-12-12
 
 Displaying the latest papers from categories: math.NT, math.RT
 
@@ -351,7 +351,7 @@ Displaying the latest papers from categories: math.NT, math.RT
 
 ---
 
-### \[<a href='https://arxiv.org/abs/2612.16798v1'>2612.16798</a>\]&nbsp; **Hooley's hypothesis R*: uniform square-root cancellation via dipole energy, SL4-monodromy, and direct moment estimates**
+### \[<a href='https://arxiv.org/abs/2612.16798v1'>2612.16798</a>\]&nbsp; **Hooley's hypothesis R* Beyond the Pólya-Vinogradov Barrier: uniform square-root cancellation via dipole energy, SL4-monodromy, and direct moment estimates**
 
 
  &nbsp;&nbsp;|&nbsp;&nbsp;**Date:** 2026-12-10 &nbsp;&nbsp;|&nbsp;&nbsp; **Authors:** Hamed Ebadi &nbsp;&nbsp;|&nbsp;&nbsp; **Category:** math.NT &nbsp;&nbsp;|&nbsp;&nbsp; 
